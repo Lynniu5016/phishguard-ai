@@ -3,14 +3,20 @@
 檢查可疑的**電子郵件、簡訊／LINE 訊息、網址**，把生硬的資安數據（SPF/DKIM/DMARC、IP、網域、威脅情報）轉成**一般人看得懂的白話風險報告**，
 並依攻擊情境自動生成**視覺警示／教育圖卡**。
 
+| 想做什麼 | 打開這裡 |
+|---|---|
+| 隨時看成果（不用安裝） | **[GitHub Pages 展示版](https://lynniu5016.github.io/phishguard-ai/)**：預先分析好的 13 封示範信＋5 則簡訊範例，介面與完整版相同，但不能分析新內容 |
+| 實際貼訊息分析（不用安裝） | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Lynniu5016/phishguard-ai/blob/main/notebooks/PhishGuard_AI_Colab.ipynb)　按「全部執行」，約 5 分鐘後最後一格會給網頁網址 |
+| 在自己電腦跑完整版 | 見下方「快速開始」 |
+
 ```
  1. 輸入端            2. 特徵解析與文字生成                      3. 圖像生成與視覺化          4. 輸出呈現
  ┌──────────┐   ┌──────────────────────────────────┐   ┌────────────────────────┐   ┌──────────────┐
  │ .eml 上傳 │   │ SPF / DKIM / DMARC (標頭 + DNS)    │   │ LLM 萃取視覺要素          │   │ FastAPI +     │
  │ 簡訊/LINE │──▶│ Playwright 動態爬取 DOM 特徵        │──▶│ → 優化 Prompt            │──▶│ 網頁介面       │
- │ 可疑網址   │   │ VirusTotal API・RDAP/WHOIS         │   │ → Stable Diffusion      │   │ 文字報告       │
+ │ 可疑網址   │   │ VirusTotal API・RDAP/WHOIS         │   │ → Z-Image／SDXL-Turbo    │   │ 文字報告       │
  │ Phishing- │   │ 規則引擎評分 → LLM 推理白話報告      │   │ → Pillow 合成中文圖卡     │   │ + 視覺圖卡     │
- │ Pot 樣本   │   │ (Claude / Llama-Factory LoRA)     │   │ (無 GPU 時 SVG 圖卡)      │   │ + 歷史紀錄     │
+ │ Pot 樣本   │   │ (Gemini／Llama-Factory LoRA)       │   │ (無 GPU 時 SVG 圖卡)      │   │ + 歷史紀錄     │
  └──────────┘   └──────────────────────────────────┘   └────────────────────────┘   └──────────────┘
 ```
 
@@ -167,3 +173,11 @@ HF_HOME=$PWD/models .venv-flux/bin/python -c "from huggingface_hub import snapsh
 ```
 裝好後 `IMAGE_BACKEND=auto` 會自動改用它（約 5.9GB）；可用 `FLUX_SIZE`、`FLUX_CANDIDATES` 調整。
 想要更快可改下載 `mflux-community/flux2-klein-4b-mflux-q4`（約 4.6GB）並設 `FLUX_VARIANT=klein`；`FLUX_VARIANT=flux3` 則對應 `mflux-community/flux-3-image-klein-mflux-q4`。`FLUX_VARIANT=schnell` 可改用 FLUX.1-schnell，但要另外下載 `dhairyashil/FLUX.1-schnell-mflux-4bit`（約 9GB）。
+
+## 更新 GitHub Pages 展示版
+
+```bash
+python scripts/build_static_demo.py          # 重新分析示範信與簡訊範例，產生 build/site
+```
+
+再把 `build/site` 的內容推到 `gh-pages` 分支（GitHub 設定 → Pages → 來源選 `gh-pages`）。展示版用 `app/static/demo-shim.js` 把 API 請求改成讀取預先算好的 JSON，不需要伺服器。
