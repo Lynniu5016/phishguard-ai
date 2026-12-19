@@ -17,7 +17,7 @@
 ## 快速開始
 
 ```bash
-git clone <這個專案的 GitHub 網址> phishguard-ai
+git clone https://github.com/Lynniu5016/phishguard-ai.git
 cd phishguard-ai
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
