@@ -1,0 +1,410 @@
+[
+ {
+  "group": "示範",
+  "file": "01_bank_login_phish.eml",
+  "brand": "GLOBALTRUS",
+  "scene_type": "screen",
+  "new": {
+   "match": 4,
+   "specific": 4,
+   "clarity": 4,
+   "garbled": true,
+   "problem": "手機螢幕上的銀行名稱拼字錯誤為 GLOBALTRUS"
+  },
+  "pair": {
+   "better": "new",
+   "reason": "圖2的手機畫面上明顯呈現銀行網銀與鎖頭圖示，比圖1更能直接聯想信件內容中的網路銀行帳戶被凍結及釣魚連結驗證情境。"
+  }
+ },
+ {
+  "group": "示範",
+  "file": "02_prize_scam.eml",
+  "brand": "APPLE",
+  "scene_type": "object",
+  "new": {
+   "match": 5,
+   "specific": 4,
+   "clarity": 5,
+   "garbled": false,
+   "problem": "箱子上有APPLE字樣，但信件中並未明指是Apple官方。"
+  },
+  "pair": {
+   "better": "old",
+   "reason": "第一張圖同時包含了智慧型手機與象徵運費支付的信用卡，並以釣魚鉤呈現詐騙情境，最符合中獎領取iPhone需付運費的郵件內容。"
+  }
+ },
+ {
+  "group": "示範",
+  "file": "03_delivery_attachment.eml",
+  "brand": "EXPRESS",
+  "scene_type": "object",
+  "new": {
+   "match": 5,
+   "specific": 4,
+   "clarity": 5,
+   "garbled": false,
+   "problem": "無"
+  },
+  "pair": {
+   "better": "new",
+   "reason": "圖1的快遞箱上帶有明顯的EXPRESS字樣，且魚鉤上的標籤象徵釣魚郵件，比圖2更貼切地呼應了郵件內容。"
+  }
+ },
+ {
+  "group": "示範",
+  "file": "04_legit_newsletter.eml",
+  "brand": "STORE",
+  "scene_type": "object",
+  "new": {
+   "match": 5,
+   "specific": 4,
+   "clarity": 5,
+   "garbled": false,
+   "problem": "無"
+  },
+  "pair": {
+   "better": "new",
+   "reason": "郵件內容主要與電子報信件與官方資訊相關，第一張圖的信封與STORE標示更符合信件情境。"
+  }
+ },
+ {
+  "group": "示範",
+  "file": "05_account_suspension.eml",
+  "brand": "WEBMAIL",
+  "scene_type": "screen",
+  "new": {
+   "match": 3,
+   "specific": 2,
+   "clarity": 4,
+   "garbled": true,
+   "problem": "釣魚鉤子上的文字模糊不清且為亂碼"
+  },
+  "pair": {
+   "better": "new",
+   "reason": "第二張圖的手機螢幕上明確顯示「WEBMAIL」字樣，且有釣魚鉤子試圖勾取登入憑證，與信件內容中的網頁信箱釣魚手法高度契合。"
+  }
+ },
+ {
+  "group": "示範",
+  "file": "06_crypto_airdrop.eml",
+  "brand": "METAMASK",
+  "scene_type": "object",
+  "new": {
+   "match": 4,
+   "specific": 4,
+   "clarity": 4,
+   "garbled": false,
+   "problem": "鑰匙上的文字變形模糊，且掛鉤形狀有些奇特。"
+  },
+  "pair": {
+   "better": "old",
+   "reason": "第二張圖包含沙漏象徵 72 小時倒數，以及手機和釣魚鉤金幣，完美呼應信中的空投釣魚與期限元素。"
+  }
+ },
+ {
+  "group": "示範",
+  "file": "07_ceo_wire_transfer.eml",
+  "brand": "CORP",
+  "scene_type": "object",
+  "new": {
+   "match": 3,
+   "specific": 2,
+   "clarity": 4,
+   "garbled": true,
+   "problem": "紙張上的文字模糊不清且有亂碼，且未具體表現出信件中的匯款與總經理冒充手法。"
+  },
+  "pair": {
+   "better": "old",
+   "reason": "第二張圖包含了象徵主管階級的辦公椅，更契合陳總經理的名義與匯款詐騙的主題。"
+  }
+ },
+ {
+  "group": "示範",
+  "file": "08_tax_refund.eml",
+  "brand": "ETAX",
+  "scene_type": "object",
+  "new": {
+   "match": 4,
+   "specific": 4,
+   "clarity": 4,
+   "garbled": true,
+   "problem": "圖中的文字模糊不清且有拼錯現象"
+  },
+  "pair": {
+   "better": "old",
+   "reason": "圖1以釣魚鉤懸掛信件與金鑰匙，並搭配政府機關建築背景，完美呼應財政部退稅詐騙郵件的主題。"
+  }
+ },
+ {
+  "group": "示範",
+  "file": "09_legit_password_reset.eml",
+  "brand": "EXAMPLE",
+  "scene_type": "object",
+  "new": {
+   "match": 2,
+   "specific": 2,
+   "clarity": 4,
+   "garbled": true,
+   "problem": "筆電背面的英文字母拼寫錯誤且變形，且插圖僅呈現筆電與標誌，無法具體表達密碼重設郵件的特徵"
+  },
+  "pair": {
+   "better": "old",
+   "reason": "第二張圖片包含實體信封與安全盾牌的設計，比第一張筆電更能直觀地讓人聯想起電子郵件的收發與帳號安全通知。"
+  }
+ },
+ {
+  "group": "示範",
+  "file": "10_legit_order_confirmation.eml",
+  "brand": "SHOP",
+  "scene_type": "object",
+  "new": {
+   "match": 4,
+   "specific": 3,
+   "clarity": 5,
+   "garbled": false,
+   "problem": "插圖僅呈現一般網購包裹與安全盾牌，未能具體對應此特定訂單的細節。"
+  },
+  "pair": {
+   "better": "new",
+   "reason": "圖1的 SHOP 紙箱和帶有綠勾勾的安全圖示，完美對應這封安全的網購訂單確認信。"
+  }
+ },
+ {
+  "group": "示範",
+  "file": "11_legit_school_notice.eml",
+  "brand": "ACADEMIC",
+  "scene_type": "screen",
+  "new": {
+   "match": 4,
+   "specific": 4,
+   "clarity": 5,
+   "garbled": false,
+   "problem": "無"
+  },
+  "pair": {
+   "better": "new",
+   "reason": "第一張圖包含行事曆與手機介面，精準呼應教務處發布的期末考試時間表與校務系統連結。"
+  }
+ },
+ {
+  "group": "Phishing-Pot",
+  "file": "sample-12768.eml",
+  "brand": "CLOUD",
+  "scene_type": "screen",
+  "new": {
+   "match": 5,
+   "specific": 4,
+   "clarity": 5,
+   "garbled": false,
+   "problem": "無"
+  },
+  "pair": {
+   "better": "old",
+   "reason": "郵件主旨明確提到雲端帳號被鎖定、儲存空間不足以及付款資訊過期，第二張圖同時呈現了被鎖住的雲端、信用卡付款及釣魚鉤，比第一張圖更符合郵件內容。"
+  }
+ },
+ {
+  "group": "Phishing-Pot",
+  "file": "sample-12767.eml",
+  "brand": "FIDELITY",
+  "scene_type": "screen",
+  "new": {
+   "match": 3,
+   "specific": 4,
+   "clarity": 5,
+   "garbled": false,
+   "problem": "圖中的釣魚鉤和鎖頭鑰匙意象與信件內容（帳戶對帳單通知）關聯性較弱，未能精確反映對帳單主題。"
+  },
+  "pair": {
+   "better": "new",
+   "reason": "第二張圖片中顯示了Fidelity的標誌，與郵件寄件人相符，且以智慧型手機呈現電子郵件通知的情境較為貼切。"
+  }
+ },
+ {
+  "group": "Phishing-Pot",
+  "file": "sample-12793.eml",
+  "brand": "LEDGER",
+  "scene_type": "object",
+  "new": {
+   "match": 4,
+   "specific": 4,
+   "clarity": 5,
+   "garbled": false,
+   "problem": "圖中的錢包被繪製成一般皮夾而非 Ledger 硬體錢包的造型。"
+  },
+  "pair": {
+   "better": "new",
+   "reason": "圖1直接呈現了Ledger品牌名稱與代表硬體錢包的黑色皮夾，呼應信件中關於保護加密貨幣錢包及韌體更新的內容。"
+  }
+ },
+ {
+  "group": "Phishing-Pot",
+  "file": "sample-12766.eml",
+  "brand": "CRYPTO",
+  "scene_type": "screen",
+  "new": {
+   "match": 4,
+   "specific": 3,
+   "clarity": 5,
+   "garbled": false,
+   "problem": "插圖僅強調釣魚與 Crypto，未能明確傳達信件中關於電話號碼變更審核與求職取消等具體詐騙手法。"
+  },
+  "pair": {
+   "better": "old",
+   "reason": "郵件內容涉及手機號碼更改請求以及要求撥打客服電話，第一張圖同時出現了手機與電話話筒並被釣魚鉤懸掛，非常符合信件主題。"
+  }
+ },
+ {
+  "group": "Phishing-Pot",
+  "file": "sample-12840.eml",
+  "brand": "EASYBANK",
+  "scene_type": "screen",
+  "new": {
+   "match": 5,
+   "specific": 4,
+   "clarity": 5,
+   "garbled": false,
+   "problem": "無"
+  },
+  "pair": {
+   "better": "new",
+   "reason": "郵件主旨與內容針對 easybank 的 2FA（雙重認證）安全檢查，圖1的手機螢幕上直接呈現 EASYBANK 名稱與被釣魚勾住的鎖頭，更符合行動裝置上的驗證與安全警示主題。"
+  }
+ },
+ {
+  "group": "Phishing-Pot",
+  "file": "sample-12859.eml",
+  "brand": "UPS",
+  "scene_type": "object",
+  "new": {
+   "match": 3,
+   "specific": 2,
+   "clarity": 4,
+   "garbled": true,
+   "problem": "信件內文實際上是關於能源補助，但插圖呈現的是包裹與釣魚鉤，與內文主題不符，且箱子上的文字有亂碼。"
+  },
+  "pair": {
+   "better": "new",
+   "reason": "郵件主旨明確提到UPS快遞與送貨資料確認，第二張圖中的箱子印有明顯的UPS標誌與釣魚鉤，最符合信件情境。"
+  }
+ },
+ {
+  "group": "Phishing-Pot",
+  "file": "sample-12823.eml",
+  "brand": "EDF",
+  "scene_type": "object",
+  "new": {
+   "match": 5,
+   "specific": 5,
+   "clarity": 5,
+   "garbled": false,
+   "problem": "無"
+  },
+  "pair": {
+   "better": "new",
+   "reason": "第二張圖印有寄件者EDF的標誌，且電視裝在箱子裡符合郵件中贈送禮物的語境。"
+  }
+ },
+ {
+  "group": "Phishing-Pot",
+  "file": "sample-12838.eml",
+  "brand": "DETRAN",
+  "scene_type": "screen",
+  "new": {
+   "match": 5,
+   "specific": 5,
+   "clarity": 5,
+   "garbled": false,
+   "problem": "無"
+  },
+  "pair": {
+   "better": "new",
+   "reason": "第二張圖的手機畫面上明顯帶有DETRAN字樣與警告標誌，更符合巴西交通局（DETRAN）針對駕駛執照吊銷通知的網路釣魚郵件情境。"
+  }
+ },
+ {
+  "group": "Phishing-Pot",
+  "file": "sample-12839.eml",
+  "brand": "VIVO",
+  "scene_type": "screen",
+  "new": {
+   "match": 3,
+   "specific": 2,
+   "clarity": 3,
+   "garbled": true,
+   "problem": "圖中的信用卡文字模糊不清且扭曲，且信件主旨為電信帳單逾期，圖中卻出現類似牙科工具與信用卡，與信件核心情境連結薄弱。"
+  },
+  "pair": {
+   "better": "new",
+   "reason": "郵件內容提到使用App Vivo查詢帳單及保持手機服務活躍，第一張圖的手機螢幕上明確顯示VIVO品牌標誌與專屬App圖示，與郵件情境更為相符。"
+  }
+ },
+ {
+  "group": "Phishing-Pot",
+  "file": "sample-12852.eml",
+  "brand": "LEMON",
+  "scene_type": "object",
+  "new": {
+   "match": 5,
+   "specific": 4,
+   "clarity": 5,
+   "garbled": false,
+   "problem": "無"
+  },
+  "pair": {
+   "better": "new",
+   "reason": "圖1帶有禮物盒、標示 Lemon 字樣以及一疊歐元現金，完美呼應郵件中贈送 3000 歐元紅利與 Lemon Casino 的主題。"
+  }
+ },
+ {
+  "group": "Phishing-Pot",
+  "file": "sample-12809.eml",
+  "brand": "DATING",
+  "scene_type": "screen",
+  "new": {
+   "match": 5,
+   "specific": 4,
+   "clarity": 5,
+   "garbled": false,
+   "problem": "無"
+  },
+  "pair": {
+   "better": "new",
+   "reason": "圖1以手機交友軟體搭配釣魚鉤，精準呈現這封交友詐騙郵件的主題。"
+  }
+ },
+ {
+  "group": "Phishing-Pot",
+  "file": "sample-12864.eml",
+  "brand": "GUPTA",
+  "scene_type": "object",
+  "new": {
+   "match": 3,
+   "specific": 2,
+   "clarity": 4,
+   "garbled": false,
+   "problem": "插圖僅呈現藥瓶與金鑰匙，無法充分體現信件中關於廚房食材、肺部健康及氣喘藥劑的具體手法。"
+  },
+  "pair": {
+   "better": "new",
+   "reason": "圖1明確標示了郵件中強調的「Dr. Gupta」藥罐與解方鑰匙，讓人一眼就能聯想到該封宣稱能治癒肺病的推銷信件。"
+  }
+ },
+ {
+  "group": "Phishing-Pot",
+  "file": "sample-12845.eml",
+  "brand": "ICARE",
+  "scene_type": "screen",
+  "new": {
+   "match": 3,
+   "specific": 2,
+   "clarity": 4,
+   "garbled": false,
+   "problem": "圖中僅顯示ICARE與釣魚鉤，未能具體呈現信中夾帶的大筆加密貨幣餘額與提領連結等核心手法。"
+  },
+  "pair": {
+   "better": "new",
+   "reason": "第二張圖的手機上明確標示了「ICARE」，且有釣魚鉤圖示，完美對應郵件的寄件者名稱與釣魚詐騙主題。"
+  }
+ }
+]

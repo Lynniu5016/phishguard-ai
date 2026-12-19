@@ -1,0 +1,9 @@
+### 以 OpenAI 相容 API 提供微調後模型，PhishGuard 透過 LLM_BASE_URL 呼叫
+### 執行：API_PORT=8001 llamafactory-cli api finetune/qwen2.5_lora_api.yaml
+### .env 設定：LLM_PROVIDER=openai_compatible  LLM_BASE_URL=http://127.0.0.1:8001/v1  LLM_MODEL=phishguard-lora
+model_name_or_path: Qwen/Qwen2.5-3B-Instruct
+adapter_name_or_path: finetune/saves/qwen2.5-3b-phishguard-lora
+template: qwen
+finetuning_type: lora
+infer_backend: huggingface
+trust_remote_code: true

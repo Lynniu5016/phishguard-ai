@@ -1,0 +1,506 @@
+[
+ {
+  "file": "sample-12767",
+  "brand": "FIDELITY",
+  "prompt_specific": {
+   "B": 5,
+   "A": 2
+  },
+  "prompt_reason": "描述一明確包含「FIDELITY」品牌字樣與金融登入憑證的釣魚特徵，能精準連結此郵件，而描述二指定無文字且僅具通用的網路釣魚意象。",
+  "adherence": {
+   "A": [
+    4,
+    4
+   ],
+   "B": [
+    4,
+    4
+   ]
+  },
+  "garbled": {
+   "A": [
+    false,
+    true
+   ],
+   "B": [
+    true,
+    true
+   ]
+  },
+  "missing": {
+   "A": [
+    [],
+    [
+     "綠色蠟封位置不在信封正中央"
+    ]
+   ],
+   "B": [
+    [],
+    []
+   ]
+  },
+  "pairs": [
+   {
+    "seed_idx": 0,
+    "better": "B",
+    "reason": "圖1手機畫面上明確顯示「FIDELITY」字樣與信件內容，更能直接對應冒充富達投資的釣魚郵件。",
+    "B_specific": 4,
+    "B_clarity": 4,
+    "A_specific": 1,
+    "A_clarity": 4
+   },
+   {
+    "seed_idx": 1,
+    "better": "B",
+    "reason": "圖2在手機螢幕上明確標示「FIDELITY」字樣，能精準對應冒充富達投資帳戶結算單的詐騙主題。",
+    "A_specific": 2,
+    "A_clarity": 5,
+    "B_specific": 4,
+    "B_clarity": 5
+   }
+  ]
+ },
+ {
+  "file": "sample-12793",
+  "brand": "LEDGER",
+  "prompt_specific": {
+   "B": 5,
+   "A": 3
+  },
+  "prompt_reason": "描述一明確包含「LEDGER」字樣與釣魚鉤意象，能精準連結此品牌的釣魚郵件；描述二指定無文字，僅能展現通用的硬體錢包釣魚手法。",
+  "adherence": {
+   "A": [
+    4,
+    3
+   ],
+   "B": [
+    4,
+    4
+   ]
+  },
+  "garbled": {
+   "A": [
+    false,
+    false
+   ],
+   "B": [
+    true,
+    false
+   ]
+  },
+  "missing": {
+   "A": [
+    [
+     "釣魚線"
+    ],
+    [
+     "啞光黑加密貨幣硬體錢包"
+    ]
+   ],
+   "B": [
+    [],
+    []
+   ]
+  },
+  "pairs": [
+   {
+    "seed_idx": 0,
+    "better": "B",
+    "reason": "圖2明確展示了 Ledger 硬體錢包與比特幣，能直接對應假冒 Ledger 的加密貨幣釣魚郵件。",
+    "A_specific": 2,
+    "A_clarity": 3,
+    "B_specific": 5,
+    "B_clarity": 4
+   },
+   {
+    "seed_idx": 1,
+    "better": "B",
+    "reason": "圖2清楚呈現了 Ledger 虛擬貨幣硬體錢包與釣魚鉤，能讓讀者直接連結至冒充 Ledger 的硬體更新詐騙郵件。",
+    "A_specific": 2,
+    "A_clarity": 4,
+    "B_specific": 5,
+    "B_clarity": 5
+   }
+  ]
+ },
+ {
+  "file": "sample-12839",
+  "brand": "VIVO",
+  "prompt_specific": {
+   "B": 5,
+   "A": 2
+  },
+  "prompt_reason": "描述一明確包含 VIVO 品牌名稱與逾期帳單警告，能精準對應此郵件；描述二禁止出現文字且偏向通用釣魚概念，辨識度較低。",
+  "adherence": {
+   "A": [
+    5,
+    5
+   ],
+   "B": [
+    2,
+    3
+   ]
+  },
+  "garbled": {
+   "A": [
+    false,
+    false
+   ],
+   "B": [
+    true,
+    true
+   ]
+  },
+  "missing": {
+   "A": [
+    [],
+    []
+   ],
+   "B": [
+    [
+     "銀色魚鉤",
+     "數位手機訊號圖示"
+    ],
+    [
+     "銀色魚鉤（圖中誤畫為金屬筆/金屬棒）",
+     "被鉤走的數位手機訊號條"
+    ]
+   ]
+  },
+  "pairs": [
+   {
+    "seed_idx": 0,
+    "better": "B",
+    "reason": "圖2手機螢幕上清晰顯示被冒充的電信品牌「VIVO」，比圖1更具特定性與辨識度。",
+    "A_specific": 3,
+    "A_clarity": 5,
+    "B_specific": 5,
+    "B_clarity": 5
+   },
+   {
+    "seed_idx": 1,
+    "better": "B",
+    "reason": "圖1明確呈現了Vivo品牌名稱與標誌性的紫色介面，比圖2更能直接連結冒充Vivo電信帳單的釣魚郵件。",
+    "B_specific": 4,
+    "B_clarity": 5,
+    "A_specific": 3,
+    "A_clarity": 5
+   }
+  ]
+ },
+ {
+  "file": "sample-12766",
+  "brand": "CRYPTO",
+  "prompt_specific": {
+   "A": 2,
+   "B": 4
+  },
+  "prompt_reason": "描述二包含明確的「CRYPTO」字樣與手機安全警告畫面，能精準連結至假冒 Crypto.com 的安全通知郵件，而描述一過於抽象通用。",
+  "adherence": {
+   "A": [
+    5,
+    5
+   ],
+   "B": [
+    4,
+    4
+   ]
+  },
+  "garbled": {
+   "A": [
+    false,
+    false
+   ],
+   "B": [
+    true,
+    true
+   ]
+  },
+  "missing": {
+   "A": [
+    [],
+    []
+   ],
+   "B": [
+    [],
+    [
+     "魚鉤未精確鉤住密碼輸入欄位"
+    ]
+   ]
+  },
+  "pairs": [
+   {
+    "seed_idx": 0,
+    "better": "B",
+    "reason": "第二張圖透過手機畫面與釣魚鉤子表現帳號安全性警示，比第一張圖的房屋更能對應郵件內容。",
+    "A_specific": 2,
+    "A_clarity": 3,
+    "B_specific": 4,
+    "B_clarity": 4
+   },
+   {
+    "seed_idx": 1,
+    "better": "B",
+    "reason": "第二張圖透過手機畫面的警告標示與黑卡設計，較能呼應郵件中關於帳號安全審查與釣魚詐騙的情境。",
+    "A_specific": 2,
+    "A_clarity": 4,
+    "B_specific": 4,
+    "B_clarity": 4
+   }
+  ]
+ },
+ {
+  "file": "sample-12823",
+  "brand": "EDF",
+  "prompt_specific": {
+   "A": 2,
+   "B": 4
+  },
+  "prompt_reason": "第二段描述包含了EDF品牌名稱與電視圖示，比第一段更能讓人聯想起該封詐騙郵件的內容。",
+  "adherence": {
+   "A": [
+    5,
+    4
+   ],
+   "B": [
+    4,
+    4
+   ]
+  },
+  "garbled": {
+   "A": [
+    false,
+    false
+   ],
+   "B": [
+    true,
+    true
+   ]
+  },
+  "missing": {
+   "A": [
+    [],
+    [
+     "空白的塑膠識別證懸掛在旁邊作為額外誘餌"
+    ]
+   ],
+   "B": [
+    [
+     "紅色 claim 按鈕文字拼錯為 CLAN"
+    ],
+    [
+     "木桌未完全呈現於畫面深處（被截斷）"
+    ]
+   ]
+  },
+  "pairs": [
+   {
+    "seed_idx": 0,
+    "better": "B",
+    "reason": "第一張圖結合了釣魚鉤子與手機畫面上的EDF標誌及獎品圖示，更能精準呼應郵件中以EDF名義贈送電視的詐騙手法。",
+    "B_specific": 4,
+    "B_clarity": 4,
+    "A_specific": 3,
+    "A_clarity": 3
+   },
+   {
+    "seed_idx": 1,
+    "better": "B",
+    "reason": "第二張圖清晰呈現EDF、釣魚鉤以及電視贈品的元素，比第一張更能明確對應郵件內容。",
+    "A_specific": 2,
+    "A_clarity": 3,
+    "B_specific": 5,
+    "B_clarity": 4
+   }
+  ]
+ },
+ {
+  "file": "sample-12838",
+  "brand": "DETRAN",
+  "prompt_specific": {
+   "B": 4,
+   "A": 2
+  },
+  "prompt_reason": "描述1有明顯的DETRAN標誌與警告，較能呼應信件內容；描述2則缺少具體的機構識別與釣魚手法暗示。",
+  "adherence": {
+   "A": [
+    3,
+    4
+   ],
+   "B": [
+    4,
+    4
+   ]
+  },
+  "garbled": {
+   "A": [
+    true,
+    false
+   ],
+   "B": [
+    false,
+    false
+   ]
+  },
+  "missing": {
+   "A": [
+    [
+     "heavy steel chains wrapping the driver license card",
+     "fishing hook",
+     "fishing line"
+    ],
+    [
+     "重鋼鍊（圖中為金屬鏈環而非包裹的重鋼鍊）"
+    ]
+   ],
+   "B": [
+    [],
+    [
+     "未完全呈現穿透螢幕的視覺效果"
+    ]
+   ]
+  },
+  "pairs": [
+   {
+    "seed_idx": 0,
+    "better": "B",
+    "reason": "第二張圖清晰呈現手機釣魚詐騙，並帶有DETRAN字樣與警告標誌，完美對應信件內容。",
+    "A_specific": 3,
+    "A_clarity": 2,
+    "B_specific": 5,
+    "B_clarity": 5
+   },
+   {
+    "seed_idx": 1,
+    "better": "B",
+    "reason": "圖1直接結合手機與DETRAN字樣以及釣魚意象，能一眼看出是針對這封假冒交通局通知的詐騙郵件。",
+    "B_specific": 4,
+    "B_clarity": 5,
+    "A_specific": 2,
+    "A_clarity": 3
+   }
+  ]
+ },
+ {
+  "file": "01_bank_login_phish",
+  "brand": "GLOBAL",
+  "prompt_specific": {
+   "A": 3,
+   "B": 4
+  },
+  "prompt_reason": "兩者皆呈現釣魚手法，但第二張圖包含品牌文字與手機銀行App介面，更能直接對應網路銀行釣魚郵件的情境。",
+  "adherence": {
+   "A": [
+    4,
+    4
+   ],
+   "B": [
+    5,
+    4
+   ]
+  },
+  "garbled": {
+   "A": [
+    true,
+    false
+   ],
+   "B": [
+    true,
+    true
+   ]
+  },
+  "missing": {
+   "A": [
+    [
+     "掛在鎖頭上或附近的額外鉤子"
+    ],
+    [
+     "釣魚鉤並未實際勾住信用卡或金鑰，而是懸在上方"
+    ]
+   ],
+   "B": [
+    [],
+    []
+   ]
+  },
+  "pairs": [
+   {
+    "seed_idx": 0,
+    "better": "A",
+    "reason": "圖1結合了銀行建築、帳戶凍結的鎖頭與釣魚勾子，畫面清晰且能精準對應詐騙郵件的主題與手法。",
+    "A_specific": 4,
+    "A_clarity": 5,
+    "B_specific": 4,
+    "B_clarity": 3
+   },
+   {
+    "seed_idx": 1,
+    "better": "B",
+    "reason": "圖1的手機畫面帶有GLOBAL標誌與釣魚鉤子釣起信用卡，更能呼應郵件中要求更新信用卡與帳戶驗證的情境。",
+    "B_specific": 4,
+    "B_clarity": 4,
+    "A_specific": 3,
+    "A_clarity": 4
+   }
+  ]
+ },
+ {
+  "file": "07_ceo_wire_transfer",
+  "brand": "CEO",
+  "prompt_specific": {
+   "B": 4,
+   "A": 2
+  },
+  "prompt_reason": "描述1透過手機的CEO緊急轉帳通知與現金釣魚手法完美呼應信件內容，描述2僅有釣魚與保險箱鑰匙，缺乏針對此郵件詐騙手法的具體辨識度。",
+  "adherence": {
+   "A": [
+    5,
+    5
+   ],
+   "B": [
+    5,
+    4
+   ]
+  },
+  "garbled": {
+   "A": [
+    false,
+    false
+   ],
+   "B": [
+    false,
+    true
+   ]
+  },
+  "missing": {
+   "A": [
+    [],
+    []
+   ],
+   "B": [
+    [],
+    []
+   ]
+  },
+  "pairs": [
+   {
+    "seed_idx": 0,
+    "better": "B",
+    "reason": "圖一直接呈現CEO身分與金錢匯款詐騙的關聯，比圖二更具針對性。",
+    "B_specific": 4,
+    "B_clarity": 4,
+    "A_specific": 2,
+    "A_clarity": 3
+   },
+   {
+    "seed_idx": 1,
+    "better": "B",
+    "reason": "第二張圖結合了CEO字樣的手機與被釣魚鉤住的金錢，非常貼切地表達了冒充總經理進行緊急匯款詐騙的主題。",
+    "A_specific": 3,
+    "A_clarity": 4,
+    "B_specific": 5,
+    "B_clarity": 5
+   }
+  ]
+ }
+]

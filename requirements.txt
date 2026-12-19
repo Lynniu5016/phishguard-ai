@@ -1,0 +1,28 @@
+# --- 核心 ---
+fastapi>=0.110
+uvicorn[standard]>=0.27
+python-multipart>=0.0.9
+pydantic>=2.5
+httpx>=0.26
+beautifulsoup4>=4.12
+tldextract>=5.1
+python-dotenv>=1.0
+pillow>=10.0          # 可疑處標註圖、中文圖卡合成（核心功能，不能只放在選用的圖像套件）
+
+# --- macOS 限定（選用）：用內建 Vision 讀 QR Code、檢查插圖文字；其他系統自動略過 ---
+pyobjc-framework-Vision>=10; sys_platform == "darwin"
+pyobjc-framework-Quartz>=10; sys_platform == "darwin"
+
+# --- 郵件驗證 (SPF / DKIM / DMARC 即時驗證) ---
+dnspython>=2.4
+pyspf>=2.0.14
+dkimpy>=1.1
+
+# --- 動態爬蟲 ---
+playwright>=1.40
+
+# --- LLM ---
+anthropic>=0.40
+
+# --- 測試 ---
+pytest>=7.4

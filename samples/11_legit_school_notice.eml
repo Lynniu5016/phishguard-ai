@@ -1,0 +1,18 @@
+Received: from mail.example.net (mail.example.net [93.184.216.50]) by
+ mx.example.com; Mon, 07 Dec 2026 09:00:00 +0800
+Authentication-Results: mx.example.com; spf=pass smtp.mailfrom=example.net;
+ dkim=pass header.d=example.net; dmarc=pass header.from=example.net
+Return-Path: <academic@example.net>
+From: =?utf-8?b?5pWZ5YuZ6JmV?= <academic@example.net>
+To: user@example.com
+Subject: =?utf-8?b?5pyf5pyr6ICD6Kmm5pmC6ZaT6KGo5YWs5ZGK?=
+Date: Mon, 07 Dec 2026 09:12:33 +0800
+Message-ID: <11_legit_school_notice@demo.phishguard>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: base64
+MIME-Version: 1.0
+
+5ZCE5L2N5ZCM5a245aW977yaCuacrOWtuOacn+acn+acq+iAg+Wwh+aWvCAxLzUg6IezIDEvOSDo
+iInooYzvvIzogIPloLToiIfmmYLplpPooajlt7LlhazlkYrmlrzmoKHli5nns7vntbHvvJpodHRw
+czovL3BvcnRhbC5leGFtcGxlLm5ldC9leGFtCuiri+WQjOWtuOaPkOaXqeeiuuiqje+8jOelneiA
+g+ippumghuWIqeOAggrmlZnli5nomZUK

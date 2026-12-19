@@ -1,0 +1,18 @@
+Authentication-Results: mx.example.com; spf=pass
+ smtp.mailfrom=examp1e-corp.com; dkim=none; dmarc=none
+From: =?utf-8?b?6Zmz57i957aT55CG?= <ceo.chen@examp1e-corp.com>
+To: user@example.com
+Reply-To: ceo.chen.office@gmail-secure-mail.com
+Subject: =?utf-8?b?5oCl5Lu277ya5LuK5aSp5LiL54+t5YmN6KuL5Yyv5qy+57Wm5paw5L6b?=
+ =?utf-8?b?5oeJ5ZWG?=
+Date: Mon, 07 Dec 2026 09:12:33 +0800
+Message-ID: <07_ceo_wire_transfer@demo.phishguard>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: base64
+MIME-Version: 1.0
+
+5L2g5aW977yM5oiR5q2j5Zyo6ZaL5pyD5LiN5pa55L6/5o6l6Zu76Kmx44CC5LuK5aSp5LiL54+t
+5YmN6KuL5YWI5Yyv5qy+IE5UJDQ4MCwwMDAg57Wm5paw55qE5L6b5oeJ5ZWG77yM5biz5oi26LOH
+5paZ5aaC5LiL77yM5Yyv5qy+5a6M5oiQ5b6M5Zue5L+h5ZGK6Ki05oiR77yM6YCZ5Lu25LqL6KuL
+5YWI5LiN6KaB6Lef5YW25LuW5Lq66Kqq44CCCumKgOihjO+8muafkOafkOmKgOihjArmiLblkI3v
+vJpHbG9iYWwgVHJhZGUgTHRkLgrpmbPnuL0K

@@ -1,0 +1,34 @@
+Authentication-Results: mx.example.com; spf=fail
+ smtp.mailfrom=bulk-send-24.xyz; dkim=none; dmarc=fail
+ header.from=docusign-notice.cc
+Return-Path: <mailer@bulk-send-24.xyz>
+From: DocuSign =?utf-8?b?6Zu75a2Q57C9572y?= <sign@docusign-notice.cc>
+To: user@example.com
+Subject: =?utf-8?b?5oKo5pyJ5LiA5Lu95ZCI57SE5b6F57C9572y77yI6KuL5pa85LuK5pel?=
+ =?utf-8?b?5a6M5oiQ77yJ?=
+Date: Mon, 07 Dec 2026 09:12:33 +0800
+Message-ID: <13_html_attachment_login@demo.phishguard>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============7942156081431294599=="
+
+--===============7942156081431294599==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: base64
+
+5oKo5aW977yM6ZmE5Lu254K66ZyA6KaB5oKo57C9572y55qE5ZCI57SE77yM6KuL6ZaL5ZWf6ZmE
+5Lu25Lim55m75YWl5Lul5qqi6KaW5paH5Lu244CCCg==
+
+--===============7942156081431294599==
+Content-Type: text/html
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment;
+ filename*=utf-8''%E5%90%88%E7%B4%84_%E5%BE%85%E7%B0%BD%E7%BD%B2.pdf.html
+MIME-Version: 1.0
+
+PGh0bWw+PGJvZHk+PGgzPkRvY3VTaWduPC9oMz48Zm9ybSBhY3Rpb249Imh0dHBzOi8vY29sbGVj
+dC5idWxrLXNlbmQtMjQueHl6L3AiIG1ldGhvZD0icG9zdCI+RW1haWwgPGlucHV0IG5hbWU9ImUi
+PiBQYXNzd29yZCA8aW5wdXQgdHlwZT0icGFzc3dvcmQiIG5hbWU9InAiPjxidXR0b24+VmlldyBk
+b2N1bWVudDwvYnV0dG9uPjwvZm9ybT48c2NyaXB0PnZhciB1PWF0b2IoImFIUjBjSE02THk5amIy
+eHNaV04wTG1KMWJHc3RjMlZ1WkMweU5DNTRlWG89Iik7PC9zY3JpcHQ+PC9ib2R5PjwvaHRtbD4=
+
+--===============7942156081431294599==--

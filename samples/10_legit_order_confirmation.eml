@@ -1,0 +1,20 @@
+Received: from smtp.example.org (smtp.example.org [93.184.215.14]) by
+ mx.example.com; Mon, 07 Dec 2026 15:30:00 +0800
+Authentication-Results: mx.example.com; spf=pass smtp.mailfrom=example.org;
+ dkim=pass header.d=example.org; dmarc=pass (p=QUARANTINE)
+ header.from=example.org
+Return-Path: <bounce@example.org>
+From: "Example Shop" <order@example.org>
+To: user@example.com
+Subject: =?utf-8?b?6KiC5ZauICMyMDI2MTIwNy0wMDQyIOW3suaIkOeriw==?=
+Date: Mon, 07 Dec 2026 09:12:33 +0800
+Message-ID: <10_legit_order_confirmation@demo.phishguard>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: base64
+MIME-Version: 1.0
+
+5oSf6Kyd5oKo55qE6KiC6LO877yB6KiC5Zau57eo6JmfIDIwMjYxMjA3LTAwNDLvvIzph5HpoY0g
+TlQkMSwyODDvvIzlt7Lkvb/nlKjkv6HnlKjljaHku5jmrL7miJDlip/vvIzpoJDoqIggMTIvMTAg
+6YCB6YGU44CCCuioguWWruaYjue0sO+8mmh0dHBzOi8vd3d3LmV4YW1wbGUub3JnL29yZGVycy8y
+MDI2MTIwNy0wMDQyCuWmguacieWVj+mhjOiri+mAj+mBjuWumOe2suWuouacjeS4reW/g+iBr+e5
+q+aIkeWAkeOAggo=

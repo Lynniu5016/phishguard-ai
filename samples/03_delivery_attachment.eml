@@ -1,0 +1,35 @@
+Received: from relay.express-parcel-notice.online ([103.75.190.11]) by
+ mx.example.com; Mon, 07 Dec 2026 11:20:00 +0800
+Authentication-Results: mx.example.com; spf=pass
+ smtp.mailfrom=express-parcel-notice.online; dkim=pass
+ header.d=express-parcel-notice.online; dmarc=none
+Return-Path: <noreply@express-parcel-notice.online>
+From: "Express Logistics" <noreply@express-parcel-notice.online>
+To: user@example.com
+Subject: =?utf-8?b?5oKo55qE5YyF6KO56YWN6YCB5aSx5pWXIC0g6KuL56K66KqN5Zyw5Z2A?=
+ =?utf-8?b?5Lim6KOc57mz6YGL6LK7?=
+Date: Mon, 07 Dec 2026 09:12:33 +0800
+Message-ID: <03_delivery_attachment@demo.phishguard>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============8455201868212566413=="
+
+--===============8455201868212566413==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: base64
+
+5oKo55qE5YyF6KO55Zug5Zyw5Z2A5LiN5a6M5pW054Sh5rOV6YWN6YCB77yM6KuL6ZaL5ZWf6ZmE
+5Lu25Lit55qE6YWN6YCB5Zau56K66KqN6LOH5paZ77yM5oiW6YCP6YGO5Lul5LiL6YCj57WQ6KOc
+57mzIE5UJDM1IOmBi+iyu++8mgpodHRwczovL2JpdC5seS8zeFBhcmNlbEZpeAroi6UgMjQg5bCP
+5pmC5YWn5pyq6JmV55CG77yM5YyF6KO55bCH6YCA5Zue5a+E5Lu25Lq644CCCg==
+
+--===============8455201868212566413==
+Content-Type: text/html
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment;
+ filename*=utf-8''%E9%85%8D%E9%80%81%E5%96%AE_Delivery_Form.html
+MIME-Version: 1.0
+
+PGh0bWw+PGJvZHk+PHNjcmlwdD5sb2NhdGlvbj0naHR0cDovL2V4cHJlc3MtcGFyY2VsLW5vdGlj
+ZS5vbmxpbmUvcGF5Jzwvc2NyaXB0PjwvYm9keT48L2h0bWw+
+
+--===============8455201868212566413==--

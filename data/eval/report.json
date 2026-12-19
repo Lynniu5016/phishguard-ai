@@ -1,0 +1,2443 @@
+{
+ "created_at": "2026-12-17 18:06",
+ "settings": {
+  "rdap": false,
+  "pot_limit": 100
+ },
+ "demo_phishing": 9,
+ "metrics": {
+  "total": 113,
+  "errors": 0,
+  "phishing": 109,
+  "legit": 4,
+  "tp": 104,
+  "fn": 5,
+  "fp": 0,
+  "tn": 4,
+  "detection_rate": 95.4,
+  "false_positive_rate": 0.0,
+  "precision": 100.0,
+  "accuracy": 95.6,
+  "avg_score_phishing": 71.4,
+  "avg_score_legit": 2.2,
+  "avg_seconds": 0.037,
+  "levels": {
+   "phishing": {
+    "高": 66,
+    "中": 38,
+    "低": 5
+   },
+   "legit": {
+    "低": 4
+   }
+  },
+  "attacks": {
+   "假發票／付款詐騙": 36,
+   "一般可疑釣魚手法": 25,
+   "偽造中獎通知": 21,
+   "假冒帳號/雲端服務登入頁": 7,
+   "假冒銀行登入頁": 5,
+   "未發現明顯威脅": 5,
+   "加密貨幣詐騙": 3,
+   "帳號停用恐嚇": 3,
+   "假冒物流包裹通知": 3,
+   "惡意附件投遞": 1
+  },
+  "top_indicators": [
+   [
+    "顯示名稱與寄件網域無關",
+    92
+   ],
+   [
+    "網站未使用 HTTPS 加密連線",
+    82
+   ],
+   [
+    "寄件網域沒有 DMARC 防護",
+    82
+   ],
+   [
+    "Return-Path 與 From 網域不一致",
+    73
+   ],
+   [
+    "連結文字與實際網址不符",
+    41
+   ],
+   [
+    "社交工程話術：製造急迫感",
+    39
+   ],
+   [
+    "社交工程話術：要求付款或匯款",
+    36
+   ],
+   [
+    "寄件網域夾雜隨機數字",
+    35
+   ],
+   [
+    "回覆地址與寄件人網域不同",
+    34
+   ],
+   [
+    "郵件完全沒有寄件者驗證",
+    24
+   ],
+   [
+    "社交工程話術：中獎／獎勵誘餌",
+    23
+   ],
+   [
+    "SPF 驗證未通過（軟性失敗）",
+    20
+   ]
+  ]
+ },
+ "llm": null,
+ "rows": [
+  {
+   "file": "01_bank_login_phish.eml",
+   "group": "示範樣本",
+   "label": "phishing",
+   "level": "高",
+   "score": 100,
+   "attack": "假冒銀行登入頁",
+   "flagged": true,
+   "seconds": 0.07,
+   "subject": "【重要通知】您的網路銀行帳戶已被凍結，請於24小時內完成驗證",
+   "indicators": [
+    "DMARC 驗證未通過",
+    "回覆地址與寄件人網域不同",
+    "顯示名稱冒用品牌",
+    "連結文字與實際網址不符",
+    "網域中出現品牌/敏感字詞 bank, secure, verify，但不一定是官方網域",
+    "網域中出現品牌/敏感字詞 bank, secure, verify，但不一定是官方網域",
+    "SPF 驗證未通過",
+    "DKIM 驗證未通過",
+    "Return-Path 與 From 網域不一致",
+    "社交工程話術：製造急迫感",
+    "社交工程話術：要求登入或提供帳密",
+    "網站未使用 HTTPS 加密連線",
+    "使用常被濫用的頂級網域 .top",
+    "網站未使用 HTTPS 加密連線",
+    "使用常被濫用的頂級網域 .top"
+   ]
+  },
+  {
+   "file": "02_prize_scam.eml",
+   "group": "示範樣本",
+   "label": "phishing",
+   "level": "高",
+   "score": 72,
+   "attack": "偽造中獎通知",
+   "flagged": true,
+   "seconds": 0.02,
+   "subject": "恭喜您中獎！點擊領取 iPhone 獎品",
+   "indicators": [
+    "DMARC 驗證未通過",
+    "SPF 驗證未通過（軟性失敗）",
+    "社交工程話術：製造急迫感",
+    "社交工程話術：要求登入或提供帳密",
+    "社交工程話術：中獎／獎勵誘餌",
+    "網站未使用 HTTPS 加密連線",
+    "使用常被濫用的頂級網域 .xyz"
+   ]
+  },
+  {
+   "file": "03_delivery_attachment.eml",
+   "group": "示範樣本",
+   "label": "phishing",
+   "level": "高",
+   "score": 62,
+   "attack": "惡意附件投遞",
+   "flagged": true,
+   "seconds": 0.02,
+   "subject": "您的包裹配送失敗 - 請確認地址並補繳運費",
+   "indicators": [
+    "高風險附件類型",
+    "HTML 附件藏有假網頁手法",
+    "社交工程話術：製造急迫感",
+    "使用短網址服務，隱藏真正的目的地",
+    "寄件網域沒有 DMARC 防護",
+    "社交工程話術：包裹物流話術"
+   ]
+  },
+  {
+   "file": "04_legit_newsletter.eml",
+   "group": "示範樣本",
+   "label": "legit",
+   "level": "低",
+   "score": 0,
+   "attack": "未發現明顯威脅",
+   "flagged": false,
+   "seconds": 0.01,
+   "subject": "Example Store 十二月電子報",
+   "indicators": []
+  },
+  {
+   "file": "05_account_suspension.eml",
+   "group": "示範樣本",
+   "label": "phishing",
+   "level": "中",
+   "score": 53,
+   "attack": "假冒帳號/雲端服務登入頁",
+   "flagged": true,
+   "seconds": 0.15,
+   "subject": "信箱容量已滿 98%，您的帳號將於今日停用",
+   "indicators": [
+    "郵件完全沒有寄件者驗證",
+    "社交工程話術：製造急迫感",
+    "社交工程話術：要求登入或提供帳密",
+    "網站未使用 HTTPS 加密連線",
+    "使用常被濫用的頂級網域 .site",
+    "寄件網域沒有 DMARC 防護",
+    "社交工程話術：冒充 IT／信箱管理"
+   ]
+  },
+  {
+   "file": "06_crypto_airdrop.eml",
+   "group": "示範樣本",
+   "label": "phishing",
+   "level": "中",
+   "score": 49,
+   "attack": "加密貨幣詐騙",
+   "flagged": true,
+   "seconds": 0.02,
+   "subject": "您有 2,500 USDT 空投尚未領取",
+   "indicators": [
+    "郵件完全沒有寄件者驗證",
+    "社交工程話術：中獎／獎勵誘餌",
+    "社交工程話術：加密貨幣相關",
+    "使用常被濫用的頂級網域 .click",
+    "網域中出現品牌/敏感字詞 wallet，但不一定是官方網域",
+    "寄件網域沒有 DMARC 防護"
+   ]
+  },
+  {
+   "file": "07_ceo_wire_transfer.eml",
+   "group": "示範樣本",
+   "label": "phishing",
+   "level": "中",
+   "score": 58,
+   "attack": "假發票／付款詐騙",
+   "flagged": true,
+   "seconds": 0.03,
+   "subject": "急件：今天下班前請匯款給新供應商",
+   "indicators": [
+    "回覆地址與寄件人網域不同",
+    "要求匯款／付款，且回信被導向外部信箱",
+    "寄件網域疑似用數字冒充字母",
+    "社交工程話術：要求付款或匯款",
+    "寄件網域沒有 DMARC 防護"
+   ]
+  },
+  {
+   "file": "08_tax_refund.eml",
+   "group": "示範樣本",
+   "label": "phishing",
+   "level": "高",
+   "score": 81,
+   "attack": "假發票／付款詐騙",
+   "flagged": true,
+   "seconds": 0.02,
+   "subject": "【退稅通知】您有一筆 NT$3,268 綜所稅退稅尚未領取",
+   "indicators": [
+    "DMARC 驗證未通過",
+    "SPF 驗證未通過",
+    "Return-Path 與 From 網域不一致",
+    "社交工程話術：製造急迫感",
+    "社交工程話術：要求登入或提供帳密",
+    "社交工程話術：中獎／獎勵誘餌",
+    "社交工程話術：要求付款或匯款",
+    "使用短網址服務，隱藏真正的目的地"
+   ]
+  },
+  {
+   "file": "09_legit_password_reset.eml",
+   "group": "示範樣本",
+   "label": "legit",
+   "level": "低",
+   "score": 0,
+   "attack": "未發現明顯威脅",
+   "flagged": false,
+   "seconds": 0.02,
+   "subject": "您剛才申請了密碼重設",
+   "indicators": []
+  },
+  {
+   "file": "10_legit_order_confirmation.eml",
+   "group": "示範樣本",
+   "label": "legit",
+   "level": "低",
+   "score": 9,
+   "attack": "未發現明顯威脅",
+   "flagged": false,
+   "seconds": 0.01,
+   "subject": "訂單 #20261207-0042 已成立",
+   "indicators": [
+    "社交工程話術：要求付款或匯款"
+   ]
+  },
+  {
+   "file": "11_legit_school_notice.eml",
+   "group": "示範樣本",
+   "label": "legit",
+   "level": "低",
+   "score": 0,
+   "attack": "未發現明顯威脅",
+   "flagged": false,
+   "seconds": 0.01,
+   "subject": "期末考試時間表公告",
+   "indicators": []
+  },
+  {
+   "file": "12_qr_code_mfa.eml",
+   "group": "示範樣本",
+   "label": "phishing",
+   "level": "高",
+   "score": 99,
+   "attack": "假冒帳號/雲端服務登入頁",
+   "flagged": true,
+   "seconds": 0.23,
+   "subject": "【緊急】您的多重驗證 (MFA) 將於 24 小時內失效",
+   "indicators": [
+    "DMARC 驗證未通過",
+    "信件圖片裡藏有 QR Code 連結",
+    "疑似仿冒 Microsoft 的官方網域 microsoft.com：rnicrosoft 用相似字元（如 0/o、1/l、rn/m）冒充 microsoft",
+    "網域中出現品牌/敏感字詞 login，但不一定是官方網域",
+    "SPF 驗證未通過（軟性失敗）",
+    "社交工程話術：製造急迫感",
+    "使用常被濫用的頂級網域 .top"
+   ]
+  },
+  {
+   "file": "13_html_attachment_login.eml",
+   "group": "示範樣本",
+   "label": "phishing",
+   "level": "高",
+   "score": 81,
+   "attack": "假冒帳號/雲端服務登入頁",
+   "flagged": true,
+   "seconds": 0.02,
+   "subject": "您有一份合約待簽署（請於今日完成）",
+   "indicators": [
+    "DMARC 驗證未通過",
+    "附件偽裝副檔名",
+    "HTML 附件藏有假網頁手法",
+    "SPF 驗證未通過",
+    "寄件網域疑似仿冒 DocuSign",
+    "Return-Path 與 From 網域不一致"
+   ]
+  },
+  {
+   "file": "sample-12864.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "高",
+   "score": 71,
+   "attack": "帳號停用恐嚇",
+   "flagged": true,
+   "seconds": 0.03,
+   "subject": "# Forget inhalers: Dr. Gupta reveals 30-second kitchen lung reset ritual",
+   "indicators": [
+    "回覆地址與寄件人網域不同",
+    "社交工程話術：製造急迫感",
+    "網站未使用 HTTPS 加密連線",
+    "使用常被濫用的頂級網域 .site",
+    "使用常被濫用的頂級網域 .site",
+    "使用常被濫用的頂級網域 .site",
+    "顯示名稱與寄件網域無關",
+    "社交工程話術：冒充 IT／信箱管理"
+   ]
+  },
+  {
+   "file": "sample-12863.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "中",
+   "score": 53,
+   "attack": "一般可疑釣魚手法",
+   "flagged": true,
+   "seconds": 0.02,
+   "subject": "# Drivers! Here's how to only pay for what you need.",
+   "indicators": [
+    "回覆地址與寄件人網域不同",
+    "郵件完全沒有寄件者驗證",
+    "使用常被濫用的頂級網域 .site",
+    "使用常被濫用的頂級網域 .site",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12862.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "高",
+   "score": 71,
+   "attack": "一般可疑釣魚手法",
+   "flagged": true,
+   "seconds": 0.02,
+   "subject": "🛡️ You can protect your vehicle for as low as $99/mo!",
+   "indicators": [
+    "回覆地址與寄件人網域不同",
+    "Return-Path 與 From 網域不一致",
+    "網站未使用 HTTPS 加密連線",
+    "使用常被濫用的頂級網域 .site",
+    "網站未使用 HTTPS 加密連線",
+    "使用常被濫用的頂級網域 .site",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12861.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "高",
+   "score": 80,
+   "attack": "一般可疑釣魚手法",
+   "flagged": true,
+   "seconds": 0.02,
+   "subject": "🚲 Maak kans op een gloednieuwe Gazelle E-bike!",
+   "indicators": [
+    "回覆地址與寄件人網域不同",
+    "Return-Path 與 From 網域不一致",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12860.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "高",
+   "score": 80,
+   "attack": "一般可疑釣魚手法",
+   "flagged": true,
+   "seconds": 0.02,
+   "subject": "🚲 Maak kans op een gloednieuwe Gazelle E-bike!",
+   "indicators": [
+    "回覆地址與寄件人網域不同",
+    "Return-Path 與 From 網域不一致",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12859.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "高",
+   "score": 100,
+   "attack": "偽造中獎通知",
+   "flagged": true,
+   "seconds": 0.03,
+   "subject": "🔥 Wichtiger Hinweis: Bestätigen Sie Ihre Lieferdaten vor einer endgültigen Storn",
+   "indicators": [
+    "回覆地址與寄件人網域不同",
+    "顯示名稱冒用品牌",
+    "Return-Path 與 From 網域不一致",
+    "郵件完全沒有寄件者驗證",
+    "社交工程話術：要求登入或提供帳密",
+    "社交工程話術：中獎／獎勵誘餌",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "寄件網域沒有 DMARC 防護"
+   ]
+  },
+  {
+   "file": "sample-12858.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "中",
+   "score": 58,
+   "attack": "偽造中獎通知",
+   "flagged": true,
+   "seconds": 0.03,
+   "subject": "🔥 500% Bonus + 200 Freispiele für Neukunden",
+   "indicators": [
+    "社交工程話術：中獎／獎勵誘餌",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12857.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "中",
+   "score": 58,
+   "attack": "偽造中獎通知",
+   "flagged": true,
+   "seconds": 0.03,
+   "subject": "🔥 500% Bonus + 200 Freispiele für Neukunden",
+   "indicators": [
+    "社交工程話術：中獎／獎勵誘餌",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12856.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "中",
+   "score": 49,
+   "attack": "偽造中獎通知",
+   "flagged": true,
+   "seconds": 0.03,
+   "subject": "🔥 225 FREE SPINS + 525 % BONUS — KEINE EINZAHLUNG NÖTIG!",
+   "indicators": [
+    "社交工程話術：中獎／獎勵誘餌",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12855.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "高",
+   "score": 100,
+   "attack": "偽造中獎通知",
+   "flagged": true,
+   "seconds": 0.03,
+   "subject": "🔋📊 U kunt nu weer profiteren van de gedaalde energietarieven en mogelijk tot dui",
+   "indicators": [
+    "連結文字與實際網址不符",
+    "連結文字與實際網址不符",
+    "郵件完全沒有寄件者驗證",
+    "社交工程話術：中獎／獎勵誘餌",
+    "網站未使用 HTTPS 加密連線",
+    "使用常被濫用的頂級網域 .online",
+    "網站未使用 HTTPS 加密連線",
+    "使用常被濫用的頂級網域 .online",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關",
+    "網址長度異常（142 字元）",
+    "網址長度異常（142 字元）"
+   ]
+  },
+  {
+   "file": "sample-12854.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "高",
+   "score": 71,
+   "attack": "假冒銀行登入頁",
+   "flagged": true,
+   "seconds": 0.02,
+   "subject": "🔄 Get a personal loan to consolidate your debt",
+   "indicators": [
+    "回覆地址與寄件人網域不同",
+    "Return-Path 與 From 網域不一致",
+    "網站未使用 HTTPS 加密連線",
+    "使用常被濫用的頂級網域 .site",
+    "網站未使用 HTTPS 加密連線",
+    "使用常被濫用的頂級網域 .site",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12853.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "中",
+   "score": 31,
+   "attack": "偽造中獎通知",
+   "flagged": true,
+   "seconds": 0.21,
+   "subject": "💰 Herzlichen Glückwunsch! € 3.000 wurden auf Ihrem Konto aktiviert.",
+   "indicators": [
+    "社交工程話術：中獎／獎勵誘餌",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12852.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "中",
+   "score": 49,
+   "attack": "偽造中獎通知",
+   "flagged": true,
+   "seconds": 0.7,
+   "subject": "💰 Herzlichen Glückwunsch! € 3.000 wurden auf Ihrem Konto aktiviert.",
+   "indicators": [
+    "社交工程話術：中獎／獎勵誘餌",
+    "網站架設在免費/雲端代管平台（googleapis.com），攻擊者常用來快速架設仿冒頁且不易被封鎖",
+    "網域中出現品牌/敏感字詞 google，但不一定是官方網域",
+    "網站架設在免費/雲端代管平台（googleapis.com），攻擊者常用來快速架設仿冒頁且不易被封鎖",
+    "網域中出現品牌/敏感字詞 google，但不一定是官方網域",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12851.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "高",
+   "score": 100,
+   "attack": "偽造中獎通知",
+   "flagged": true,
+   "seconds": 0.07,
+   "subject": "🎰💸Het is tijd om je eigen vermogen op te bouwen en plezier te hebben.💰🎲",
+   "indicators": [
+    "連結文字與實際網址不符",
+    "連結文字與實際網址不符",
+    "郵件完全沒有寄件者驗證",
+    "社交工程話術：中獎／獎勵誘餌",
+    "網站未使用 HTTPS 加密連線",
+    "使用常被濫用的頂級網域 .online",
+    "網站未使用 HTTPS 加密連線",
+    "使用常被濫用的頂級網域 .online",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關",
+    "網址長度異常（142 字元）",
+    "網址長度異常（142 字元）"
+   ]
+  },
+  {
+   "file": "sample-12850.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "中",
+   "score": 40,
+   "attack": "偽造中獎通知",
+   "flagged": true,
+   "seconds": 0.2,
+   "subject": "🎉Sie haben gewonnen! Sichern Sie sich Ihren Bonus von 3.000 €!",
+   "indicators": [
+    "寄件網域夾雜隨機數字",
+    "社交工程話術：中獎／獎勵誘餌",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12849.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "中",
+   "score": 58,
+   "attack": "偽造中獎通知",
+   "flagged": true,
+   "seconds": 0.03,
+   "subject": "🎃 Lust auf Geschenke? Ihre Gratisproben warten!",
+   "indicators": [
+    "社交工程話術：中獎／獎勵誘餌",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12848.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "高",
+   "score": 70,
+   "attack": "偽造中獎通知",
+   "flagged": true,
+   "seconds": 0.02,
+   "subject": "🎁 Win een cadeaukaart van Albert Heijn of kies zelf iets leuks met één van de 10",
+   "indicators": [
+    "郵件完全沒有寄件者驗證",
+    "社交工程話術：中獎／獎勵誘餌",
+    "網站未使用 HTTPS 加密連線",
+    "使用常被濫用的頂級網域 .online",
+    "網站未使用 HTTPS 加密連線",
+    "使用常被濫用的頂級網域 .online",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關",
+    "網址長度異常（142 字元）",
+    "網址長度異常（142 字元）"
+   ]
+  },
+  {
+   "file": "sample-12847.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "高",
+   "score": 80,
+   "attack": "假冒帳號/雲端服務登入頁",
+   "flagged": true,
+   "seconds": 0.03,
+   "subject": "🎁 500€ Kaufland warten – jetzt bestätigen!",
+   "indicators": [
+    "回覆地址與寄件人網域不同",
+    "Return-Path 與 From 網域不一致",
+    "郵件完全沒有寄件者驗證",
+    "社交工程話術：要求登入或提供帳密",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12846.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "低",
+   "score": 18,
+   "attack": "未發現明顯威脅",
+   "flagged": false,
+   "seconds": 0.02,
+   "subject": "株式会社アイ・ピー・エスにお問合せいただきまして有難うございます。",
+   "indicators": [
+    "網站架設在免費/雲端代管平台（legra.ph），攻擊者常用來快速架設仿冒頁且不易被封鎖",
+    "網站架設在免費/雲端代管平台（legra.ph），攻擊者常用來快速架設仿冒頁且不易被封鎖"
+   ]
+  },
+  {
+   "file": "sample-12845.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "中",
+   "score": 40,
+   "attack": "加密貨幣詐騙",
+   "flagged": true,
+   "seconds": 0.02,
+   "subject": "アイケア \"お問い合わせ\"",
+   "indicators": [
+    "Return-Path 與 From 網域不一致",
+    "社交工程話術：加密貨幣相關",
+    "網站架設在免費/雲端代管平台（telegra.ph），攻擊者常用來快速架設仿冒頁且不易被封鎖",
+    "網站架設在免費/雲端代管平台（telegra.ph），攻擊者常用來快速架設仿冒頁且不易被封鎖",
+    "寄件網域沒有 DMARC 防護"
+   ]
+  },
+  {
+   "file": "sample-12844.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "中",
+   "score": 48,
+   "attack": "假冒物流包裹通知",
+   "flagged": true,
+   "seconds": 0.02,
+   "subject": "⚠️‼️IMPORTANT‼️⚠️ FINAL NOTICE: File deletion scheduled",
+   "indicators": [
+    "回覆地址與寄件人網域不同",
+    "郵件完全沒有寄件者驗證",
+    "社交工程話術：製造急迫感",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關",
+    "社交工程話術：包裹物流話術"
+   ]
+  },
+  {
+   "file": "sample-12843.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "高",
+   "score": 66,
+   "attack": "假冒物流包裹通知",
+   "flagged": true,
+   "seconds": 0.02,
+   "subject": "⚠️‼️IMPORTANT‼️⚠️ Critical Storage Alert",
+   "indicators": [
+    "回覆地址與寄件人網域不同",
+    "郵件完全沒有寄件者驗證",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關",
+    "社交工程話術：包裹物流話術"
+   ]
+  },
+  {
+   "file": "sample-12842.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "高",
+   "score": 80,
+   "attack": "偽造中獎通知",
+   "flagged": true,
+   "seconds": 0.03,
+   "subject": "⚠️ Geen geldig energielabel? Dit kan gevolgen hebben bij verkoop",
+   "indicators": [
+    "回覆地址與寄件人網域不同",
+    "Return-Path 與 From 網域不一致",
+    "郵件完全沒有寄件者驗證",
+    "社交工程話術：中獎／獎勵誘餌",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12841.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "高",
+   "score": 80,
+   "attack": "一般可疑釣魚手法",
+   "flagged": true,
+   "seconds": 0.03,
+   "subject": "• Jouw mening is €500 waard bij Lidl!",
+   "indicators": [
+    "回覆地址與寄件人網域不同",
+    "SPF 驗證未通過（軟性失敗）",
+    "Return-Path 與 From 網域不一致",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12840.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "中",
+   "score": 36,
+   "attack": "假冒銀行登入頁",
+   "flagged": true,
+   "seconds": 0.02,
+   "subject": "Überprüfung Ihrer Zwei-Faktor-Authentifizierung",
+   "indicators": [
+    "顯示名稱冒用品牌",
+    "社交工程話術：要求登入或提供帳密",
+    "使用短網址服務，隱藏真正的目的地"
+   ]
+  },
+  {
+   "file": "sample-12839.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "高",
+   "score": 62,
+   "attack": "一般可疑釣魚手法",
+   "flagged": true,
+   "seconds": 0.03,
+   "subject": "Último aviso: fatura Vivo em atraso. Evite suspensão da linha. Protocolo 5046375",
+   "indicators": [
+    "連結文字與實際網址不符",
+    "網址含有 @ 符號，瀏覽器實際會前往 @ 之後的網域",
+    "郵件完全沒有寄件者驗證",
+    "網站架設在免費/雲端代管平台（run.app），攻擊者常用來快速架設仿冒頁且不易被封鎖",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12838.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "中",
+   "score": 53,
+   "attack": "一般可疑釣魚手法",
+   "flagged": true,
+   "seconds": 0.02,
+   "subject": "Última chance para evitar suspensão da CNH - Regularize imediatamente! ID: 23560",
+   "indicators": [
+    "網址含有 @ 符號，瀏覽器實際會前往 @ 之後的網域",
+    "寄件網域夾雜隨機數字",
+    "郵件完全沒有寄件者驗證",
+    "網站架設在免費/雲端代管平台（run.app），攻擊者常用來快速架設仿冒頁且不易被封鎖",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12837.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "高",
+   "score": 98,
+   "attack": "偽造中獎通知",
+   "flagged": true,
+   "seconds": 0.03,
+   "subject": "phishing@pot, wir vergeben deinen NETTO Gutschein an einen anderen Teilnehmer",
+   "indicators": [
+    "回覆地址與寄件人網域不同",
+    "Return-Path 與 From 網域不一致",
+    "郵件完全沒有寄件者驗證",
+    "社交工程話術：要求登入或提供帳密",
+    "社交工程話術：中獎／獎勵誘餌",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12836.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "高",
+   "score": 98,
+   "attack": "偽造中獎通知",
+   "flagged": true,
+   "seconds": 0.03,
+   "subject": "phishing@pot, wir vergeben deinen NETTO Gutschein an einen anderen Teilnehmer",
+   "indicators": [
+    "回覆地址與寄件人網域不同",
+    "Return-Path 與 From 網域不一致",
+    "郵件完全沒有寄件者驗證",
+    "社交工程話術：要求登入或提供帳密",
+    "社交工程話術：中獎／獎勵誘餌",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12835.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "中",
+   "score": 44,
+   "attack": "一般可疑釣魚手法",
+   "flagged": true,
+   "seconds": 0.02,
+   "subject": "phishing@pot, réclamez votre Panier Alimentaire E.Leclerc",
+   "indicators": [
+    "Return-Path 與 From 網域不一致",
+    "寄件網域夾雜隨機數字",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12834.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "中",
+   "score": 53,
+   "attack": "一般可疑釣魚手法",
+   "flagged": true,
+   "seconds": 0.02,
+   "subject": "phishing@pot, réclamez votre Panier Alimentaire E.Leclerc",
+   "indicators": [
+    "Return-Path 與 From 網域不一致",
+    "寄件網域夾雜隨機數字",
+    "郵件完全沒有寄件者驗證",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12833.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "中",
+   "score": 44,
+   "attack": "一般可疑釣魚手法",
+   "flagged": true,
+   "seconds": 0.02,
+   "subject": "phishing@pot, réclamez votre Panier Alimentaire E.Leclerc",
+   "indicators": [
+    "Return-Path 與 From 網域不一致",
+    "寄件網域夾雜隨機數字",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12832.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "中",
+   "score": 53,
+   "attack": "一般可疑釣魚手法",
+   "flagged": true,
+   "seconds": 0.02,
+   "subject": "phishing@pot, réclamez votre Panier Alimentaire E.Leclerc",
+   "indicators": [
+    "SPF 驗證未通過（軟性失敗）",
+    "Return-Path 與 From 網域不一致",
+    "寄件網域夾雜隨機數字",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12831.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "中",
+   "score": 44,
+   "attack": "一般可疑釣魚手法",
+   "flagged": true,
+   "seconds": 0.02,
+   "subject": "phishing@pot, réclamez votre Panier Alimentaire E.Leclerc",
+   "indicators": [
+    "Return-Path 與 From 網域不一致",
+    "寄件網域夾雜隨機數字",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12830.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "中",
+   "score": 53,
+   "attack": "一般可疑釣魚手法",
+   "flagged": true,
+   "seconds": 0.02,
+   "subject": "phishing@pot, réclamez votre Panier Alimentaire E.Leclerc",
+   "indicators": [
+    "SPF 驗證未通過",
+    "Return-Path 與 From 網域不一致",
+    "寄件網域夾雜隨機數字",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12829.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "中",
+   "score": 53,
+   "attack": "一般可疑釣魚手法",
+   "flagged": true,
+   "seconds": 0.02,
+   "subject": "phishing@pot, réclamez votre Panier Alimentaire E.Leclerc",
+   "indicators": [
+    "Return-Path 與 From 網域不一致",
+    "寄件網域夾雜隨機數字",
+    "郵件完全沒有寄件者驗證",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12828.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "中",
+   "score": 44,
+   "attack": "一般可疑釣魚手法",
+   "flagged": true,
+   "seconds": 0.02,
+   "subject": "phishing@pot, réclamez votre Panier Alimentaire E.Leclerc",
+   "indicators": [
+    "SPF 驗證未通過",
+    "Return-Path 與 From 網域不一致",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12827.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "中",
+   "score": 44,
+   "attack": "一般可疑釣魚手法",
+   "flagged": true,
+   "seconds": 0.02,
+   "subject": "phishing@pot, réclamez votre Panier Alimentaire E.Leclerc",
+   "indicators": [
+    "SPF 驗證未通過",
+    "Return-Path 與 From 網域不一致",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12826.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "中",
+   "score": 44,
+   "attack": "一般可疑釣魚手法",
+   "flagged": true,
+   "seconds": 0.02,
+   "subject": "phishing@pot, réclamez votre Panier Alimentaire E.Leclerc",
+   "indicators": [
+    "SPF 驗證未通過",
+    "Return-Path 與 From 網域不一致",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12825.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "中",
+   "score": 53,
+   "attack": "一般可疑釣魚手法",
+   "flagged": true,
+   "seconds": 0.02,
+   "subject": "phishing@pot, réclamez votre Panier Alimentaire E.Leclerc",
+   "indicators": [
+    "SPF 驗證未通過",
+    "Return-Path 與 From 網域不一致",
+    "寄件網域夾雜隨機數字",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12824.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "中",
+   "score": 53,
+   "attack": "一般可疑釣魚手法",
+   "flagged": true,
+   "seconds": 0.02,
+   "subject": "phishing@pot, réclamez votre Panier Alimentaire E.Leclerc",
+   "indicators": [
+    "SPF 驗證未通過（軟性失敗）",
+    "Return-Path 與 From 網域不一致",
+    "寄件網域夾雜隨機數字",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12823.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "中",
+   "score": 53,
+   "attack": "偽造中獎通知",
+   "flagged": true,
+   "seconds": 0.02,
+   "subject": "phishing@pot, Votre TV LED LG 55 pouces vous attend 🎁",
+   "indicators": [
+    "Return-Path 與 From 網域不一致",
+    "寄件網域夾雜隨機數字",
+    "社交工程話術：中獎／獎勵誘餌",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12822.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "高",
+   "score": 62,
+   "attack": "偽造中獎通知",
+   "flagged": true,
+   "seconds": 0.03,
+   "subject": "phishing@pot, Dernière Chance de Réclamer Votre Cadeau Gratuit !",
+   "indicators": [
+    "SPF 驗證未通過",
+    "Return-Path 與 From 網域不一致",
+    "寄件網域夾雜隨機數字",
+    "社交工程話術：中獎／獎勵誘餌",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12821.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "高",
+   "score": 62,
+   "attack": "偽造中獎通知",
+   "flagged": true,
+   "seconds": 0.02,
+   "subject": "phishing@pot, Commande #[48754-13] confirmée",
+   "indicators": [
+    "SPF 驗證未通過（軟性失敗）",
+    "Return-Path 與 From 網域不一致",
+    "寄件網域夾雜隨機數字",
+    "社交工程話術：中獎／獎勵誘餌",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12820.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "中",
+   "score": 44,
+   "attack": "偽造中獎通知",
+   "flagged": true,
+   "seconds": 0.02,
+   "subject": "phishing@pot, Commande #[48754-13] confirmée",
+   "indicators": [
+    "Return-Path 與 From 網域不一致",
+    "社交工程話術：中獎／獎勵誘餌",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12819.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "中",
+   "score": 53,
+   "attack": "偽造中獎通知",
+   "flagged": true,
+   "seconds": 0.02,
+   "subject": "phishing@pot, Commande #[17897-13] confirmée",
+   "indicators": [
+    "SPF 驗證未通過",
+    "Return-Path 與 From 網域不一致",
+    "社交工程話術：中獎／獎勵誘餌",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12818.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "中",
+   "score": 53,
+   "attack": "偽造中獎通知",
+   "flagged": true,
+   "seconds": 0.02,
+   "subject": "phishing@pot, Commande #[17897-13] confirmée",
+   "indicators": [
+    "Return-Path 與 From 網域不一致",
+    "寄件網域夾雜隨機數字",
+    "社交工程話術：中獎／獎勵誘餌",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12817.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "低",
+   "score": 13,
+   "attack": "未發現明顯威脅",
+   "flagged": false,
+   "seconds": 0.02,
+   "subject": "phishing@pot Neuer Termin bei Doctolib",
+   "indicators": [
+    "連結先經過轉址程式，真正的目的地被隱藏",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12816.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "低",
+   "score": 13,
+   "attack": "未發現明顯威脅",
+   "flagged": false,
+   "seconds": 0.02,
+   "subject": "phishing@pot Neuer Termin bei Doctolib",
+   "indicators": [
+    "連結先經過轉址程式，真正的目的地被隱藏",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12815.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "低",
+   "score": 13,
+   "attack": "未發現明顯威脅",
+   "flagged": false,
+   "seconds": 0.02,
+   "subject": "phishing@pot Ihr Rituals Advent Calendar ist bereit",
+   "indicators": [
+    "連結先經過轉址程式，真正的目的地被隱藏",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12814.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "中",
+   "score": 48,
+   "attack": "假冒帳號/雲端服務登入頁",
+   "flagged": true,
+   "seconds": 0.03,
+   "subject": "lmportant Message!",
+   "indicators": [
+    "網域中出現品牌/敏感字詞 google，但不一定是官方網域",
+    "Return-Path 與 From 網域不一致",
+    "社交工程話術：要求登入或提供帳密",
+    "網址長度異常（128 字元）",
+    "網址長度異常（193 字元）",
+    "網址長度異常（221 字元）"
+   ]
+  },
+  {
+   "file": "sample-12813.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "中",
+   "score": 35,
+   "attack": "假冒帳號/雲端服務登入頁",
+   "flagged": true,
+   "seconds": 0.02,
+   "subject": "lmportant Message!",
+   "indicators": [
+    "Return-Path 與 From 網域不一致",
+    "社交工程話術：要求登入或提供帳密",
+    "網域中出現品牌/敏感字詞 google，但不一定是官方網域",
+    "網址長度異常（128 字元）",
+    "網址長度異常（221 字元）"
+   ]
+  },
+  {
+   "file": "sample-12812.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "高",
+   "score": 62,
+   "attack": "假冒銀行登入頁",
+   "flagged": true,
+   "seconds": 0.02,
+   "subject": "account suspended | ID: mf9x7KlEN1CFw1B6a3-52",
+   "indicators": [
+    "SPF 驗證未通過（軟性失敗）",
+    "Return-Path 與 From 網域不一致",
+    "寄件網域夾雜隨機數字",
+    "社交工程話術：製造急迫感",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12811.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "中",
+   "score": 39,
+   "attack": "假冒帳號/雲端服務登入頁",
+   "flagged": true,
+   "seconds": 0.02,
+   "subject": "Zin in een leuk avontuurtje?",
+   "indicators": [
+    "回覆地址與寄件人網域不同",
+    "社交工程話術：要求登入或提供帳密",
+    "顯示名稱與寄件網域無關",
+    "網址長度異常（127 字元）",
+    "網址長度異常（127 字元）"
+   ]
+  },
+  {
+   "file": "sample-12810.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "中",
+   "score": 30,
+   "attack": "一般可疑釣魚手法",
+   "flagged": true,
+   "seconds": 0.02,
+   "subject": "Zin in een bijzondere connectie?",
+   "indicators": [
+    "回覆地址與寄件人網域不同",
+    "顯示名稱與寄件網域無關",
+    "網址長度異常（127 字元）",
+    "網址長度異常（127 字元）"
+   ]
+  },
+  {
+   "file": "sample-12809.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "低",
+   "score": 12,
+   "attack": "未發現明顯威脅",
+   "flagged": false,
+   "seconds": 0.02,
+   "subject": "Ze wil je vanavond zien…",
+   "indicators": [
+    "顯示名稱與寄件網域無關",
+    "網址長度異常（127 字元）",
+    "網址長度異常（127 字元）"
+   ]
+  },
+  {
+   "file": "sample-12808.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "高",
+   "score": 71,
+   "attack": "假發票／付款詐騙",
+   "flagged": true,
+   "seconds": 0.02,
+   "subject": "Your cloud storage suspend",
+   "indicators": [
+    "回覆地址與寄件人網域不同",
+    "要求匯款／付款，且回信被導向外部信箱",
+    "社交工程話術：製造急迫感",
+    "社交工程話術：要求付款或匯款",
+    "網站未使用 HTTPS 加密連線",
+    "顯示名稱與寄件網域無關",
+    "網址長度異常（265 字元）"
+   ]
+  },
+  {
+   "file": "sample-12807.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "高",
+   "score": 89,
+   "attack": "一般可疑釣魚手法",
+   "flagged": true,
+   "seconds": 0.03,
+   "subject": "Your Weight-Loss Journey Doesn't Have to Be Scary 👻",
+   "indicators": [
+    "回覆地址與寄件人網域不同",
+    "連結文字與實際網址不符",
+    "Return-Path 與 From 網域不一致",
+    "網站未使用 HTTPS 加密連線",
+    "使用常被濫用的頂級網域 .site",
+    "網站未使用 HTTPS 加密連線",
+    "使用常被濫用的頂級網域 .site",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12806.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "高",
+   "score": 100,
+   "attack": "一般可疑釣魚手法",
+   "flagged": true,
+   "seconds": 0.02,
+   "subject": "Your Weight-Loss Journey Doesn't Have to Be Scary 👻",
+   "indicators": [
+    "回覆地址與寄件人網域不同",
+    "連結文字與實際網址不符",
+    "Return-Path 與 From 網域不一致",
+    "網站未使用 HTTPS 加密連線",
+    "使用常被濫用的頂級網域 .shop",
+    "網站未使用 HTTPS 加密連線",
+    "使用常被濫用的頂級網域 .shop",
+    "網站未使用 HTTPS 加密連線",
+    "使用常被濫用的頂級網域 .shop",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12805.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "高",
+   "score": 100,
+   "attack": "一般可疑釣魚手法",
+   "flagged": true,
+   "seconds": 0.02,
+   "subject": "Your Weight-Loss Journey Doesn't Have to Be Scary 👻",
+   "indicators": [
+    "回覆地址與寄件人網域不同",
+    "連結文字與實際網址不符",
+    "Return-Path 與 From 網域不一致",
+    "郵件完全沒有寄件者驗證",
+    "網站未使用 HTTPS 加密連線",
+    "使用常被濫用的頂級網域 .live",
+    "網站未使用 HTTPS 加密連線",
+    "使用常被濫用的頂級網域 .live",
+    "網站未使用 HTTPS 加密連線",
+    "使用常被濫用的頂級網域 .live",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12804.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "高",
+   "score": 98,
+   "attack": "一般可疑釣魚手法",
+   "flagged": true,
+   "seconds": 0.03,
+   "subject": "Your Weight-Loss Journey Doesn't Have to Be Scary 👻",
+   "indicators": [
+    "回覆地址與寄件人網域不同",
+    "連結文字與實際網址不符",
+    "Return-Path 與 From 網域不一致",
+    "郵件完全沒有寄件者驗證",
+    "網站未使用 HTTPS 加密連線",
+    "使用常被濫用的頂級網域 .site",
+    "網站未使用 HTTPS 加密連線",
+    "使用常被濫用的頂級網域 .site",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12803.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "高",
+   "score": 71,
+   "attack": "一般可疑釣魚手法",
+   "flagged": true,
+   "seconds": 0.02,
+   "subject": "Your New Bathroom Starts with West Shore Home",
+   "indicators": [
+    "回覆地址與寄件人網域不同",
+    "Return-Path 與 From 網域不一致",
+    "網站未使用 HTTPS 加密連線",
+    "使用常被濫用的頂級網域 .site",
+    "網站未使用 HTTPS 加密連線",
+    "使用常被濫用的頂級網域 .site",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12802.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "高",
+   "score": 98,
+   "attack": "假發票／付款詐騙",
+   "flagged": true,
+   "seconds": 0.03,
+   "subject": "Your Fall Endurance Auto Protection Offer - $300 Off Any New Plan",
+   "indicators": [
+    "回覆地址與寄件人網域不同",
+    "要求匯款／付款，且回信被導向外部信箱",
+    "連結文字與實際網址不符",
+    "Return-Path 與 From 網域不一致",
+    "社交工程話術：要求付款或匯款",
+    "使用常被濫用的頂級網域 .site",
+    "使用常被濫用的頂級網域 .site",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12801.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "高",
+   "score": 89,
+   "attack": "假發票／付款詐騙",
+   "flagged": true,
+   "seconds": 0.02,
+   "subject": "Your Fall Endurance Auto Protection Offer - $300 Off Any New Plan",
+   "indicators": [
+    "回覆地址與寄件人網域不同",
+    "要求匯款／付款，且回信被導向外部信箱",
+    "社交工程話術：要求付款或匯款",
+    "網站未使用 HTTPS 加密連線",
+    "使用常被濫用的頂級網域 .site",
+    "網站未使用 HTTPS 加密連線",
+    "使用常被濫用的頂級網域 .site",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12800.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "高",
+   "score": 100,
+   "attack": "假發票／付款詐騙",
+   "flagged": true,
+   "seconds": 0.03,
+   "subject": "Your Fall Endurance Auto Protection Offer - $300 Off Any New Plan",
+   "indicators": [
+    "回覆地址與寄件人網域不同",
+    "要求匯款／付款，且回信被導向外部信箱",
+    "連結文字與實際網址不符",
+    "社交工程話術：要求付款或匯款",
+    "網站未使用 HTTPS 加密連線",
+    "使用常被濫用的頂級網域 .site",
+    "網站未使用 HTTPS 加密連線",
+    "使用常被濫用的頂級網域 .site",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12799.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "高",
+   "score": 100,
+   "attack": "假發票／付款詐騙",
+   "flagged": true,
+   "seconds": 0.03,
+   "subject": "Your Fall Endurance Auto Protection Offer - $300 Off Any New Plan",
+   "indicators": [
+    "回覆地址與寄件人網域不同",
+    "要求匯款／付款，且回信被導向外部信箱",
+    "連結文字與實際網址不符",
+    "Return-Path 與 From 網域不一致",
+    "郵件完全沒有寄件者驗證",
+    "社交工程話術：要求付款或匯款",
+    "網站未使用 HTTPS 加密連線",
+    "使用常被濫用的頂級網域 .site",
+    "網站未使用 HTTPS 加密連線",
+    "使用常被濫用的頂級網域 .site",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12798.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "高",
+   "score": 100,
+   "attack": "假發票／付款詐騙",
+   "flagged": true,
+   "seconds": 0.03,
+   "subject": "Your Fall Endurance Auto Protection Offer - $300 Off Any New Plan",
+   "indicators": [
+    "回覆地址與寄件人網域不同",
+    "要求匯款／付款，且回信被導向外部信箱",
+    "連結文字與實際網址不符",
+    "Return-Path 與 From 網域不一致",
+    "郵件完全沒有寄件者驗證",
+    "社交工程話術：要求付款或匯款",
+    "網站未使用 HTTPS 加密連線",
+    "使用常被濫用的頂級網域 .site",
+    "網站未使用 HTTPS 加密連線",
+    "使用常被濫用的頂級網域 .site",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12797.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "高",
+   "score": 100,
+   "attack": "假發票／付款詐騙",
+   "flagged": true,
+   "seconds": 0.03,
+   "subject": "Your Fall Endurance Auto Protection Offer - $300 Off Any New Plan",
+   "indicators": [
+    "回覆地址與寄件人網域不同",
+    "要求匯款／付款，且回信被導向外部信箱",
+    "連結文字與實際網址不符",
+    "Return-Path 與 From 網域不一致",
+    "郵件完全沒有寄件者驗證",
+    "社交工程話術：要求付款或匯款",
+    "使用常被濫用的頂級網域 .site",
+    "使用常被濫用的頂級網域 .site",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12796.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "高",
+   "score": 80,
+   "attack": "帳號停用恐嚇",
+   "flagged": true,
+   "seconds": 0.02,
+   "subject": "Your Fall Endurance Auto Protection Offer - $300 Off Any New Plan",
+   "indicators": [
+    "回覆地址與寄件人網域不同",
+    "Return-Path 與 From 網域不一致",
+    "社交工程話術：製造急迫感",
+    "網站未使用 HTTPS 加密連線",
+    "使用常被濫用的頂級網域 .shop",
+    "網站未使用 HTTPS 加密連線",
+    "使用常被濫用的頂級網域 .shop",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12795.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "高",
+   "score": 80,
+   "attack": "帳號停用恐嚇",
+   "flagged": true,
+   "seconds": 0.02,
+   "subject": "Your Fall Endurance Auto Protection Offer - $300 Off Any New Plan",
+   "indicators": [
+    "回覆地址與寄件人網域不同",
+    "Return-Path 與 From 網域不一致",
+    "社交工程話術：製造急迫感",
+    "網站未使用 HTTPS 加密連線",
+    "使用常被濫用的頂級網域 .site",
+    "網站未使用 HTTPS 加密連線",
+    "使用常被濫用的頂級網域 .site",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12794.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "高",
+   "score": 89,
+   "attack": "假發票／付款詐騙",
+   "flagged": true,
+   "seconds": 0.02,
+   "subject": "Your Dream Bathroom in Just 1 Day*",
+   "indicators": [
+    "回覆地址與寄件人網域不同",
+    "要求匯款／付款，且回信被導向外部信箱",
+    "Return-Path 與 From 網域不一致",
+    "郵件完全沒有寄件者驗證",
+    "社交工程話術：要求付款或匯款",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12793.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "中",
+   "score": 36,
+   "attack": "加密貨幣詐騙",
+   "flagged": true,
+   "seconds": 0.02,
+   "subject": "Your Device Needs An Urgent Update",
+   "indicators": [
+    "顯示名稱冒用品牌",
+    "社交工程話術：製造急迫感",
+    "社交工程話術：加密貨幣相關"
+   ]
+  },
+  {
+   "file": "sample-12792.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "高",
+   "score": 98,
+   "attack": "假發票／付款詐騙",
+   "flagged": true,
+   "seconds": 0.03,
+   "subject": "Your Cloud ID has been locked. Your photos and videos will be removed!...",
+   "indicators": [
+    "連結文字與實際網址不符",
+    "連結文字與實際網址不符",
+    "Return-Path 與 From 網域不一致",
+    "寄件網域夾雜隨機數字",
+    "社交工程話術：製造急迫感",
+    "社交工程話術：要求付款或匯款",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12791.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "高",
+   "score": 100,
+   "attack": "假發票／付款詐騙",
+   "flagged": true,
+   "seconds": 0.03,
+   "subject": "Your Cloud ID has been locked. Your photos and videos will be removed!...",
+   "indicators": [
+    "連結文字與實際網址不符",
+    "連結文字與實際網址不符",
+    "SPF 驗證未通過（軟性失敗）",
+    "Return-Path 與 From 網域不一致",
+    "寄件網域夾雜隨機數字",
+    "社交工程話術：製造急迫感",
+    "社交工程話術：要求付款或匯款",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12790.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "高",
+   "score": 98,
+   "attack": "假發票／付款詐騙",
+   "flagged": true,
+   "seconds": 0.03,
+   "subject": "Your Cloud ID has been locked. Your photos and videos will be removed!...",
+   "indicators": [
+    "連結文字與實際網址不符",
+    "連結文字與實際網址不符",
+    "SPF 驗證未通過（軟性失敗）",
+    "Return-Path 與 From 網域不一致",
+    "社交工程話術：製造急迫感",
+    "社交工程話術：要求付款或匯款",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12789.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "高",
+   "score": 98,
+   "attack": "假發票／付款詐騙",
+   "flagged": true,
+   "seconds": 0.03,
+   "subject": "Your Cloud ID has been locked. Your photos and videos will be removed!...",
+   "indicators": [
+    "連結文字與實際網址不符",
+    "連結文字與實際網址不符",
+    "Return-Path 與 From 網域不一致",
+    "寄件網域夾雜隨機數字",
+    "社交工程話術：製造急迫感",
+    "社交工程話術：要求付款或匯款",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12788.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "高",
+   "score": 98,
+   "attack": "假發票／付款詐騙",
+   "flagged": true,
+   "seconds": 0.03,
+   "subject": "Your Cloud ID has been locked. Your photos and videos will be removed!...",
+   "indicators": [
+    "連結文字與實際網址不符",
+    "連結文字與實際網址不符",
+    "Return-Path 與 From 網域不一致",
+    "寄件網域夾雜隨機數字",
+    "社交工程話術：製造急迫感",
+    "社交工程話術：要求付款或匯款",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12787.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "高",
+   "score": 98,
+   "attack": "假發票／付款詐騙",
+   "flagged": true,
+   "seconds": 0.03,
+   "subject": "Your Cloud ID has been locked. Your photos and videos will be removed!...",
+   "indicators": [
+    "連結文字與實際網址不符",
+    "連結文字與實際網址不符",
+    "Return-Path 與 From 網域不一致",
+    "寄件網域夾雜隨機數字",
+    "社交工程話術：製造急迫感",
+    "社交工程話術：要求付款或匯款",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12786.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "高",
+   "score": 100,
+   "attack": "假發票／付款詐騙",
+   "flagged": true,
+   "seconds": 0.03,
+   "subject": "Your Cloud ID has been locked. Your photos and videos will be removed!...",
+   "indicators": [
+    "連結文字與實際網址不符",
+    "連結文字與實際網址不符",
+    "SPF 驗證未通過（軟性失敗）",
+    "Return-Path 與 From 網域不一致",
+    "寄件網域夾雜隨機數字",
+    "社交工程話術：製造急迫感",
+    "社交工程話術：要求付款或匯款",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12785.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "高",
+   "score": 100,
+   "attack": "假發票／付款詐騙",
+   "flagged": true,
+   "seconds": 0.03,
+   "subject": "Your Cloud ID has been locked. Your photos and videos will be removed!...",
+   "indicators": [
+    "連結文字與實際網址不符",
+    "連結文字與實際網址不符",
+    "SPF 驗證設定錯誤",
+    "Return-Path 與 From 網域不一致",
+    "寄件網域夾雜隨機數字",
+    "社交工程話術：製造急迫感",
+    "社交工程話術：要求付款或匯款",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12784.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "高",
+   "score": 100,
+   "attack": "假發票／付款詐騙",
+   "flagged": true,
+   "seconds": 0.03,
+   "subject": "Your Cloud ID has been locked. Your photos and videos will be removed!...",
+   "indicators": [
+    "連結文字與實際網址不符",
+    "連結文字與實際網址不符",
+    "SPF 驗證未通過（軟性失敗）",
+    "Return-Path 與 From 網域不一致",
+    "寄件網域夾雜隨機數字",
+    "社交工程話術：製造急迫感",
+    "社交工程話術：要求付款或匯款",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12783.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "高",
+   "score": 98,
+   "attack": "假發票／付款詐騙",
+   "flagged": true,
+   "seconds": 0.03,
+   "subject": "Your Cloud ID has been locked. Your photos and videos will be removed!...",
+   "indicators": [
+    "連結文字與實際網址不符",
+    "連結文字與實際網址不符",
+    "Return-Path 與 From 網域不一致",
+    "寄件網域夾雜隨機數字",
+    "社交工程話術：製造急迫感",
+    "社交工程話術：要求付款或匯款",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12782.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "高",
+   "score": 98,
+   "attack": "假發票／付款詐騙",
+   "flagged": true,
+   "seconds": 0.03,
+   "subject": "Your Cloud ID has been locked. Your photos and videos will be removed!...",
+   "indicators": [
+    "連結文字與實際網址不符",
+    "連結文字與實際網址不符",
+    "Return-Path 與 From 網域不一致",
+    "寄件網域夾雜隨機數字",
+    "社交工程話術：製造急迫感",
+    "社交工程話術：要求付款或匯款",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12781.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "高",
+   "score": 98,
+   "attack": "假發票／付款詐騙",
+   "flagged": true,
+   "seconds": 0.03,
+   "subject": "Your Cloud ID has been locked. Your photos and videos will be removed!...",
+   "indicators": [
+    "連結文字與實際網址不符",
+    "連結文字與實際網址不符",
+    "Return-Path 與 From 網域不一致",
+    "寄件網域夾雜隨機數字",
+    "社交工程話術：製造急迫感",
+    "社交工程話術：要求付款或匯款",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12780.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "高",
+   "score": 98,
+   "attack": "假發票／付款詐騙",
+   "flagged": true,
+   "seconds": 0.03,
+   "subject": "Your Cloud ID has been locked. Your photos and videos will be removed!...",
+   "indicators": [
+    "連結文字與實際網址不符",
+    "連結文字與實際網址不符",
+    "SPF 驗證未通過（軟性失敗）",
+    "Return-Path 與 From 網域不一致",
+    "社交工程話術：製造急迫感",
+    "社交工程話術：要求付款或匯款",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12779.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "高",
+   "score": 100,
+   "attack": "假發票／付款詐騙",
+   "flagged": true,
+   "seconds": 0.03,
+   "subject": "Your Cloud ID has been locked. Your photos and videos will be removed!...",
+   "indicators": [
+    "連結文字與實際網址不符",
+    "連結文字與實際網址不符",
+    "SPF 驗證未通過（軟性失敗）",
+    "Return-Path 與 From 網域不一致",
+    "寄件網域夾雜隨機數字",
+    "社交工程話術：製造急迫感",
+    "社交工程話術：要求付款或匯款",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12778.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "高",
+   "score": 98,
+   "attack": "假發票／付款詐騙",
+   "flagged": true,
+   "seconds": 0.03,
+   "subject": "Your Cloud ID has been locked. Your photos and videos will be removed!...",
+   "indicators": [
+    "連結文字與實際網址不符",
+    "連結文字與實際網址不符",
+    "Return-Path 與 From 網域不一致",
+    "寄件網域夾雜隨機數字",
+    "社交工程話術：製造急迫感",
+    "社交工程話術：要求付款或匯款",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12777.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "高",
+   "score": 98,
+   "attack": "假發票／付款詐騙",
+   "flagged": true,
+   "seconds": 0.03,
+   "subject": "Your Cloud ID has been locked. Your photos and videos will be removed!...",
+   "indicators": [
+    "連結文字與實際網址不符",
+    "連結文字與實際網址不符",
+    "Return-Path 與 From 網域不一致",
+    "寄件網域夾雜隨機數字",
+    "社交工程話術：製造急迫感",
+    "社交工程話術：要求付款或匯款",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12776.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "高",
+   "score": 98,
+   "attack": "假發票／付款詐騙",
+   "flagged": true,
+   "seconds": 0.03,
+   "subject": "Your Cloud ID has been locked. Your photos and videos will be removed!...",
+   "indicators": [
+    "連結文字與實際網址不符",
+    "連結文字與實際網址不符",
+    "Return-Path 與 From 網域不一致",
+    "寄件網域夾雜隨機數字",
+    "社交工程話術：製造急迫感",
+    "社交工程話術：要求付款或匯款",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12775.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "高",
+   "score": 98,
+   "attack": "假發票／付款詐騙",
+   "flagged": true,
+   "seconds": 0.03,
+   "subject": "Your Cloud ID has been locked. Your photos and videos will be removed!...",
+   "indicators": [
+    "連結文字與實際網址不符",
+    "連結文字與實際網址不符",
+    "Return-Path 與 From 網域不一致",
+    "寄件網域夾雜隨機數字",
+    "社交工程話術：製造急迫感",
+    "社交工程話術：要求付款或匯款",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12774.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "高",
+   "score": 98,
+   "attack": "假發票／付款詐騙",
+   "flagged": true,
+   "seconds": 0.03,
+   "subject": "Your Cloud ID has been locked. Your photos and videos will be removed!...",
+   "indicators": [
+    "連結文字與實際網址不符",
+    "連結文字與實際網址不符",
+    "SPF 驗證未通過（軟性失敗）",
+    "Return-Path 與 From 網域不一致",
+    "社交工程話術：製造急迫感",
+    "社交工程話術：要求付款或匯款",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12773.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "高",
+   "score": 100,
+   "attack": "假發票／付款詐騙",
+   "flagged": true,
+   "seconds": 0.03,
+   "subject": "Your Cloud ID has been locked. Your photos and videos will be removed!...",
+   "indicators": [
+    "連結文字與實際網址不符",
+    "連結文字與實際網址不符",
+    "SPF 驗證未通過（軟性失敗）",
+    "Return-Path 與 From 網域不一致",
+    "寄件網域夾雜隨機數字",
+    "社交工程話術：製造急迫感",
+    "社交工程話術：要求付款或匯款",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12772.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "高",
+   "score": 98,
+   "attack": "假發票／付款詐騙",
+   "flagged": true,
+   "seconds": 0.03,
+   "subject": "Your Cloud ID has been locked. Your photos and videos will be removed!...",
+   "indicators": [
+    "連結文字與實際網址不符",
+    "連結文字與實際網址不符",
+    "SPF 驗證未通過（軟性失敗）",
+    "Return-Path 與 From 網域不一致",
+    "社交工程話術：製造急迫感",
+    "社交工程話術：要求付款或匯款",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12771.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "高",
+   "score": 98,
+   "attack": "假發票／付款詐騙",
+   "flagged": true,
+   "seconds": 0.03,
+   "subject": "Your Cloud ID has been locked. Your photos and videos will be removed!...",
+   "indicators": [
+    "連結文字與實際網址不符",
+    "連結文字與實際網址不符",
+    "SPF 驗證未通過（軟性失敗）",
+    "Return-Path 與 From 網域不一致",
+    "社交工程話術：製造急迫感",
+    "社交工程話術：要求付款或匯款",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12770.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "高",
+   "score": 100,
+   "attack": "假發票／付款詐騙",
+   "flagged": true,
+   "seconds": 0.03,
+   "subject": "Your Cloud ID has been locked. Your photos and videos will be removed!...",
+   "indicators": [
+    "連結文字與實際網址不符",
+    "連結文字與實際網址不符",
+    "SPF 驗證未通過（軟性失敗）",
+    "Return-Path 與 From 網域不一致",
+    "寄件網域夾雜隨機數字",
+    "社交工程話術：製造急迫感",
+    "社交工程話術：要求付款或匯款",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12769.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "高",
+   "score": 98,
+   "attack": "假發票／付款詐騙",
+   "flagged": true,
+   "seconds": 0.03,
+   "subject": "Your Cloud ID has been locked. Your photos and videos will be removed!...",
+   "indicators": [
+    "連結文字與實際網址不符",
+    "連結文字與實際網址不符",
+    "SPF 驗證未通過（軟性失敗）",
+    "Return-Path 與 From 網域不一致",
+    "社交工程話術：製造急迫感",
+    "社交工程話術：要求付款或匯款",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12768.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "高",
+   "score": 100,
+   "attack": "假發票／付款詐騙",
+   "flagged": true,
+   "seconds": 0.03,
+   "subject": "Your Cloud ID has been locked. Your photos and videos will be removed!...",
+   "indicators": [
+    "連結文字與實際網址不符",
+    "連結文字與實際網址不符",
+    "SPF 驗證未通過（軟性失敗）",
+    "Return-Path 與 From 網域不一致",
+    "寄件網域夾雜隨機數字",
+    "社交工程話術：製造急迫感",
+    "社交工程話術：要求付款或匯款",
+    "網站未使用 HTTPS 加密連線",
+    "網站未使用 HTTPS 加密連線",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  },
+  {
+   "file": "sample-12767.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "中",
+   "score": 51,
+   "attack": "假冒物流包裹通知",
+   "flagged": true,
+   "seconds": 0.03,
+   "subject": "Your Account Statement Is Available",
+   "indicators": [
+    "連結文字與實際網址不符",
+    "社交工程話術：要求登入或提供帳密",
+    "顯示名稱與寄件網域無關",
+    "社交工程話術：包裹物流話術",
+    "網址長度異常（182 字元）",
+    "網址長度異常（182 字元）",
+    "網址長度異常（182 字元）",
+    "網址長度異常（176 字元）"
+   ]
+  },
+  {
+   "file": "sample-12766.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "中",
+   "score": 36,
+   "attack": "假冒銀行登入頁",
+   "flagged": true,
+   "seconds": 0.03,
+   "subject": "Your Account Phone Number Request Is Under Review. CDC#0473022852",
+   "indicators": [
+    "連結文字與實際網址不符",
+    "連結文字與實際網址不符"
+   ]
+  },
+  {
+   "file": "sample-12765.eml",
+   "group": "Phishing-Pot",
+   "label": "phishing",
+   "level": "高",
+   "score": 100,
+   "attack": "假發票／付款詐騙",
+   "flagged": true,
+   "seconds": 0.03,
+   "subject": "You may qualify for this limited-time offer",
+   "indicators": [
+    "回覆地址與寄件人網域不同",
+    "要求匯款／付款，且回信被導向外部信箱",
+    "連結文字與實際網址不符",
+    "Return-Path 與 From 網域不一致",
+    "郵件完全沒有寄件者驗證",
+    "社交工程話術：製造急迫感",
+    "社交工程話術：要求付款或匯款",
+    "網站未使用 HTTPS 加密連線",
+    "使用常被濫用的頂級網域 .cyou",
+    "網站未使用 HTTPS 加密連線",
+    "使用常被濫用的頂級網域 .cyou",
+    "寄件網域沒有 DMARC 防護",
+    "顯示名稱與寄件網域無關"
+   ]
+  }
+ ]
+}

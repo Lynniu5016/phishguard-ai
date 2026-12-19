@@ -1,0 +1,234 @@
+[
+ {
+  "file": "sample-12767",
+  "path": "data/phishing_pot/sample-12767.eml",
+  "headline": "假冒富達投資帳戶對帳單通知",
+  "summary": "這封信聲稱您的富達投資（Fidelity）帳戶對帳單已準備好，並附上連結誘騙您點擊。經檢查，寄件者信箱與官方不符，且信中夾雜可疑的第三方網址，企圖誘騙您登入帳號以竊取密碼。",
+  "A": {
+   "prompt": "a big shiny silver fishing hook on a fishing line pulling a heavy iron key with a digital code tag out of a sealed white envelope with a green wax seal in the center, a miniature dark green financial building with glass panels in the background, blank unlabeled objects, no text, clean modern 3d render, realistic materials, soft global illumination, plain background, red background",
+   "story": "這是一封假冒富達投資發送月結單通知的釣魚信件，畫面中銀色魚鉤藉由對帳單的誘餌勾走了象徵帳號密碼的鑰匙。",
+   "raw": {
+    "lure": "a sealed white envelope with a green wax seal",
+    "disguise": "a miniature dark green financial building with glass panels",
+    "pressure": "",
+    "target": "a heavy iron key with a digital code tag"
+   },
+   "images": [
+    "scratchpad/relax/sample-12767_A_1234.png",
+    "scratchpad/relax/sample-12767_A_98765.png"
+   ]
+  },
+  "B": {
+   "prompt": "A D realistic rendering illustration featuring a smartphone screen displaying a fake financial document portal with the brand text 'FIDELITY' on top. A metallic silver fish hook hangs near the screen, hooking a glowing login credential card. The scene uses dark navy and gold colors, set against a clean studio background with soft lighting, representing a credential phishing trap., clean modern 3d render, realistic materials, soft global illumination, plain background, red background",
+   "story": "這張插圖描繪了假冒富達投資的對帳單通知郵件，利用銀色魚鉤勾走使用者的帳號密碼，警告使用者小心金融釣魚陷阱。",
+   "brand": "FIDELITY",
+   "images": [
+    "scratchpad/relax/sample-12767_B_1234.png",
+    "scratchpad/relax/sample-12767_B_98765.png"
+   ]
+  }
+ },
+ {
+  "file": "sample-12793",
+  "path": "data/phishing_pot/sample-12793.eml",
+  "headline": "假冒 Ledger 虛擬貨幣錢包急件更新",
+  "summary": "這是一封假冒 Ledger 官方名義的釣魚郵件，宣稱您的加密貨幣硬體錢包需要緊急更新韌體。信中附上惡意連結，企圖誘騙您輸入私鑰或連接錢包以竊取資產。",
+  "A": {
+   "prompt": "a big shiny silver fishing hook on a fishing line pulling a small open treasure chest overflowing with glowing digital tokens out of a sleek matte black hardware crypto wallet in the center, a miniature dark industrial tech office building in the background, blank unlabeled objects, no text, clean modern 3d render, realistic materials, soft global illumination, plain background, red background",
+   "story": "這張圖描繪了一封假冒 Ledger 虛擬貨幣錢包的急件更新信，以韌體過期為由並設定更新期限，試圖用銀色魚鉤從加密錢包中勾走使用者的數位資產。",
+   "raw": {
+    "lure": "a sleek matte black hardware crypto wallet",
+    "disguise": "a miniature dark industrial tech office building",
+    "pressure": "a digital calendar page marked with a red circle",
+    "target": "a small open treasure chest overflowing with glowing digital tokens"
+   },
+   "images": [
+    "scratchpad/relax/sample-12793_A_1234.png",
+    "scratchpad/relax/sample-12793_A_98765.png"
+   ]
+  },
+  "B": {
+   "prompt": "A realistic D render of a dark sleek hardware wallet resting on a reflective dark surface. Above it, a sharp metallic silver fishing hook is descending, snagging and pulling away glowing digital cryptocurrency coins. The wallet screen displays the text 'LEDGER' clearly. The lighting is dramatic with orange warning glows, capturing a phishing attack stealing digital assets., clean modern 3d render, realistic materials, soft global illumination, plain background, red background",
+   "story": "這張圖描繪了攻擊者利用假冒的 Ledger 韌體更新通知，透過釣魚手法試圖勾走使用者加密貨幣資產的危險情境。",
+   "brand": "LEDGER",
+   "images": [
+    "scratchpad/relax/sample-12793_B_1234.png",
+    "scratchpad/relax/sample-12793_B_98765.png"
+   ]
+  }
+ },
+ {
+  "file": "sample-12839",
+  "path": "data/phishing_pot/sample-12839.eml",
+  "headline": "假冒電信公司催繳電费帳單",
+  "summary": "這是一封假冒巴西 Vivo 電信的釣魚郵件，聲稱您的帳單已過期並即將停機，誘騙您點擊假連結來竊取個人資料或帳號。",
+  "A": {
+   "prompt": "a big shiny silver fishing hook on a fishing line pulling a blue credit card with a gold chip out of a blue smartphone in the center, a miniature purple telecommunications building in the background, blank unlabeled objects, no text, clean modern 3d render, realistic materials, soft global illumination, plain background, red background",
+   "story": "這張圖描繪了一封假冒 Vivo 電信公司的催繳通知信，以數位帳單逾期與即將停機為由施壓，並用銀色魚鉤從手機畫面中勾走信用卡的危險情境。",
+   "raw": {
+    "lure": "a blue smartphone displaying a glowing digital bill",
+    "disguise": "a miniature purple telecommunications building",
+    "pressure": "a padlock wrapped in chains",
+    "target": "a blue credit card with a gold chip"
+   },
+   "images": [
+    "scratchpad/relax/sample-12839_A_1234.png",
+    "scratchpad/relax/sample-12839_A_98765.png"
+   ]
+  },
+  "B": {
+   "prompt": "A realistic D render showing a glowing purple smartphone screen displaying the word VIVO and an overdue bill alert. A sharp silver fishhook is emerging from the screen, pulling away a digital phone signal bar. The background is a dark minimalist desk surface with soft purple studio lighting., clean modern 3d render, realistic materials, soft global illumination, plain background, red background",
+   "story": "這張圖描繪了假冒 Vivo 電信以帳單逾期將停機為由，用釣魚陷阱勾走用戶通訊權益的詐騙手法。",
+   "brand": "VIVO",
+   "images": [
+    "scratchpad/relax/sample-12839_B_1234.png",
+    "scratchpad/relax/sample-12839_B_98765.png"
+   ]
+  }
+ },
+ {
+  "file": "sample-12766",
+  "path": "data/phishing_pot/sample-12766.eml",
+  "headline": "假冒帳號安全通知與求職信混淆攻擊",
+  "summary": "這是一封手法混亂的釣魚信，前半段假裝帳號電話號碼被更改來製造恐慌與留下假客服電話，後半段卻夾雜求職取消通知，並隱藏了指向外部視訊會議的釣魚或詐騙連結。寄件者名稱使用特殊字元干擾辨識。",
+  "A": {
+   "prompt": "a big shiny silver fishing hook on a fishing line pulling a blank plastic identity card out of a black smartphone in the center, a miniature blue telecommunication building with an antenna in the background, blank unlabeled objects, no text, clean modern 3d render, realistic materials, soft global illumination, plain background, red background",
+   "story": "這封信假冒帳號安全通知，以更改電話號碼審查中為由誘導撥打詐騙電話並企圖竊取個人資訊。",
+   "raw": {
+    "lure": "a black smartphone displaying an incoming call screen with a phone number",
+    "disguise": "a miniature blue telecommunication building with an antenna",
+    "pressure": "a glowing red telephone icon flashing rapidly",
+    "target": "a blank plastic ID card"
+   },
+   "images": [
+    "scratchpad/relax/sample-12766_A_1234.png",
+    "scratchpad/relax/sample-12766_A_98765.png"
+   ]
+  },
+  "B": {
+   "prompt": "A D realistic rendering of a smartphone floating in a dark room, displaying a security warning screen with a red exclamation icon. A shiny silver fishhook hangs down from the top, hooking onto a password input field on the screen. A dark matte plastic card with the word \"CRYPTO\" printed in white sits beneath the phone. Only five main objects are visible in the scene with clean lighting., clean modern 3d render, realistic materials, soft global illumination, plain background, red background",
+   "story": "這張圖描繪了駭客利用假冒的帳號安全通知與求職信混淆攻擊，透過誘餌魚鉤企圖竊取使用者的帳號密碼。",
+   "brand": "CRYPTO",
+   "images": [
+    "scratchpad/relax/sample-12766_B_1234.png",
+    "scratchpad/relax/sample-12766_B_98765.png"
+   ]
+  }
+ },
+ {
+  "file": "sample-12823",
+  "path": "data/phishing_pot/sample-12823.eml",
+  "headline": "假冒能源公司送大獎詐騙",
+  "summary": "這是一封假冒法國電力公司（EDF）名義發送的釣魚郵件，宣稱您可以免費獲得一台 55 吋 LG 電視，藉此誘騙您點擊危險連結以取得個人資料或金錢。",
+  "A": {
+   "prompt": "a smartphone with a blank glowing screen hanging from a big shiny silver fishing hook on a fishing line in the center, a blank plastic identity card dangling beside it as extra bait, a miniature blue electric utility building with a lightning bolt symbol in the background, blank unlabeled objects, no text, clean modern 3d render, realistic materials, soft global illumination, plain background, red background",
+   "story": "這張圖描繪了一封假冒電力公司EDF名義、以免費贈送LG 55吋電視及省電優惠為誘餌的釣魚郵件，正透過魚鉤試圖引誘受害者並竊取個資。",
+   "raw": {
+    "lure": "a large black flat screen television glowing brightly",
+    "disguise": "a miniature blue electric utility building with a lightning bolt symbol",
+    "pressure": "a burning red hourglass with white sand",
+    "target": "a blank plastic ID card"
+   },
+   "images": [
+    "scratchpad/relax/sample-12823_A_1234.png",
+    "scratchpad/relax/sample-12823_A_98765.png"
+   ]
+  },
+  "B": {
+   "prompt": "A D realistic rendering scene showing a glossy dark blue smartphone on a wooden desk. The glowing screen displays the brand name \"EDF\" at the top, a vibrant yellow television icon, and a large red claim button. A sleek silver fishing hook hovers menacingly above the screen, dangling a glowing golden TV icon as bait., clean modern 3d render, realistic materials, soft global illumination, plain background, red background",
+   "story": "這張插圖描繪了冒充 EDF 的免費電視釣魚信件，用銀色魚鉤和誘人獎品誘騙受害者上鉤。",
+   "brand": "EDF",
+   "images": [
+    "scratchpad/relax/sample-12823_B_1234.png",
+    "scratchpad/relax/sample-12823_B_98765.png"
+   ]
+  }
+ },
+ {
+  "file": "sample-12838",
+  "path": "data/phishing_pot/sample-12838.eml",
+  "headline": "假冒監理站駕照吊扣警告",
+  "summary": "這是一封假冒交通監理單位的釣魚信件，聲稱您的駕照即將遭到吊銷，企圖利用恐慌心理誘使您點擊惡意連結。信中網址藏有詐騙陷阱，千萬不要按指示操作。",
+  "A": {
+   "prompt": "a red plastic driver license card wrapped in heavy steel chains hanging from a big shiny silver fishing hook on a fishing line in the center, a miniature yellow government building with a dome in the background, blank unlabeled objects, no text, clean modern 3d render, realistic materials, soft global illumination, plain background, red background",
+   "story": "這張圖描繪了攻擊者利用假冒監理站發出的駕照吊扣警告，透過期限壓力和駕照被鎖住的狀態，企圖從受害者身上勾走個人身分資料。",
+   "raw": {
+    "lure": "a red plastic driver license card wrapped in heavy steel chains",
+    "disguise": "a miniature yellow government building with a dome",
+    "pressure": "a dark grey sandglass running out of sand",
+    "target": "a blank plastic ID card"
+   },
+   "images": [
+    "scratchpad/relax/sample-12838_A_1234.png",
+    "scratchpad/relax/sample-12838_A_98765.png"
+   ]
+  },
+  "B": {
+   "prompt": "A D realistic rendering illustration showing a smartphone floating in the dark. The phone screen glows with yellow and black colors, displaying a prominent text \"DETRAN\" and a red suspension warning icon. A polished silver fishhook is hanging from above, piercing through the smartphone screen to steal personal data. Minimalist style, five main objects, dramatic lighting., clean modern 3d render, realistic materials, soft global illumination, plain background, red background",
+   "story": "這張圖描繪監理站駕照吊銷的詐騙信件，以銀色魚鉤刺破手機螢幕代表個資遭到竊取。",
+   "brand": "DETRAN",
+   "images": [
+    "scratchpad/relax/sample-12838_B_1234.png",
+    "scratchpad/relax/sample-12838_B_98765.png"
+   ]
+  }
+ },
+ {
+  "file": "01_bank_login_phish",
+  "path": "samples/01_bank_login_phish.eml",
+  "headline": "假冒全球信託銀行帳戶凍結通知",
+  "summary": "這是一封高度危險的假銀行通知信，聲稱您的帳戶已被凍結並要求在 24 小時內驗證。信件利用假造的寄件身分與釣魚網址，企圖竊取您的網路銀行帳號密碼與信用卡資料。",
+  "A": {
+   "prompt": "a big shiny silver fishing hook on a fishing line pulling a blue credit card with a gold chip and a golden key out of a padlock wrapped in heavy iron chains in the center, a miniature blue bank building with glowing pillars in the background, blank unlabeled objects, no text, clean modern 3d render, realistic materials, soft global illumination, plain background, red background",
+   "story": "假冒全球信託銀行以帳戶遭凍結為由進行威脅，並在限時壓力下試圖用魚鉤勾走受害者的信用卡與密碼。",
+   "raw": {
+    "lure": "a padlock wrapped in heavy iron chains",
+    "disguise": "a miniature blue bank building with glowing pillars",
+    "pressure": "a melting red hourglass standing on cold stone",
+    "target": "a blue credit card with a gold chip and a golden key"
+   },
+   "images": [
+    "scratchpad/relax/01_bank_login_phish_A_1234.png",
+    "scratchpad/relax/01_bank_login_phish_A_98765.png"
+   ]
+  },
+  "B": {
+   "prompt": "A D realistic rendering showing a dark glowing smartphone displaying a banking app interface with the brand text \"GLOBAL\" at the top. A shiny metallic fishing hook hovers near the screen, attempting to steal a glowing credit card floating out of the device. The background is a dark, out-of-focus room with subtle red warning ambient light., clean modern 3d render, realistic materials, soft global illumination, plain background, red background",
+   "story": "這張插圖描繪了假冒銀行帳戶凍結的釣魚攻擊，利用釣魚鉤試圖從手機中偷走受害者的信用卡與帳密資訊。",
+   "brand": "GLOBAL",
+   "images": [
+    "scratchpad/relax/01_bank_login_phish_B_1234.png",
+    "scratchpad/relax/01_bank_login_phish_B_98765.png"
+   ]
+  }
+ },
+ {
+  "file": "07_ceo_wire_transfer",
+  "path": "samples/07_ceo_wire_transfer.eml",
+  "headline": "假冒總經理急件匯款詐騙",
+  "summary": "這是一封假冒公司總經理的詐騙郵件，利用開會不便接電話為由，要求你在今天下班前緊急匯款給新供應商，並要求保密。信件寄件者網域使用了魚目混珠的字元，且回信地址被偷偷導向外部的免費信箱。",
+  "A": {
+   "prompt": "a big shiny silver fishing hook on a fishing line pulling a company bank vault key made of brass out of a sealed envelope with a red wax seal in the center, an empty black executive leather chair in the background, blank unlabeled objects, no text, clean modern 3d render, realistic materials, soft global illumination, plain background, red background",
+   "story": "這張圖描繪了冒充陳總經理的詐騙信件，利用下班前匯款新供應商與要求保密的壓力，透過銀色魚鉤試圖從公司帳戶中勾走資金。",
+   "raw": {
+    "lure": "bundles of cash wrapped in a paper band",
+    "disguise": "an empty black executive leather chair",
+    "pressure": "a dark hourglass running out of sand",
+    "target": "a company bank vault key made of brass"
+   },
+   "images": [
+    "scratchpad/relax/07_ceo_wire_transfer_A_1234.png",
+    "scratchpad/relax/07_ceo_wire_transfer_A_98765.png"
+   ]
+  },
+  "B": {
+   "prompt": "A D realistic rendering showing a sleek dark smartphone lying flat on a wooden desk, displaying a bright red urgent transfer alert on its screen with the text \"CEO\". A shiny silver fishhook is hooking out a stack of cash wrapped with a paper band from the phone screen, representing financial theft. The scene uses warm desk lighting with three main objects: the smartphone, the silver fishhook, and the stack of cash., clean modern 3d render, realistic materials, soft global illumination, plain background, red background",
+   "story": "這張插圖描繪了假冒總經理的緊急匯款詐騙，利用誘餌與時間壓力將公司資金釣走。",
+   "brand": "CEO",
+   "images": [
+    "scratchpad/relax/07_ceo_wire_transfer_B_1234.png",
+    "scratchpad/relax/07_ceo_wire_transfer_B_98765.png"
+   ]
+  }
+ }
+]

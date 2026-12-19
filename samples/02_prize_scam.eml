@@ -1,0 +1,22 @@
+Received: from smtp.lucky-reward-center.xyz ([45.95.169.12]) by
+ mx.example.com; Mon, 07 Dec 2026 10:01:00 +0800
+Authentication-Results: mx.example.com; spf=softfail
+ smtp.mailfrom=lucky-reward-center.xyz; dkim=none; dmarc=fail
+ header.from=lucky-reward-center.xyz
+Return-Path: <notice@lucky-reward-center.xyz>
+From:
+ =?utf-8?b?5bm46YGL5oq9542O5rS75YuV5Lit5b+D?= <notice@lucky-reward-center.xyz>
+To: user@example.com
+Subject: =?utf-8?b?5oGt5Zac5oKo5Lit542O77yB6bue5pOK6aCY5Y+WIGlQaG9uZSDnjY4=?=
+ =?utf-8?b?5ZOB?=
+Date: Mon, 07 Dec 2026 09:12:33 +0800
+Message-ID: <02_prize_scam@demo.phishguard>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: base64
+MIME-Version: 1.0
+
+5oGt5Zac77yB5oKo5bey6KKr5oq95Lit54K65pys5pyI5bm46YGL5b6X542O6ICF77yM542y5b6X
+5pyA5paw5pm65oWn5Z6L5omL5qmf5LiA5pSv44CC6KuL5pa8IDQ4IOWwj+aZguWFp+m7nuaTiumA
+o+e1kOWhq+Wvq+WAi+S6uuizh+aWmeS4puaUr+S7mCA5OSDlhYPpgYvosrvpoJjlj5bnjY7lk4Hv
+vJoKaHR0cDovL2x1Y2t5LXJld2FyZC1jZW50ZXIueHl6L2NsYWltP3U9Nzc4MQrpmZDmmYLmtLvl
+i5XvvIzpgL7mnJ/oppblkIzmlL7mo4TjgIIK

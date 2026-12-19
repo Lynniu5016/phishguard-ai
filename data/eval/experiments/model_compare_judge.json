@@ -1,0 +1,1034 @@
+[
+ {
+  "file": "01_bank_login_phish.eml",
+  "group": "示範",
+  "brand": null,
+  "scores": {
+   "flux3": {
+    "img": 1,
+    "match": 4,
+    "follow": 4,
+    "quality": 4,
+    "garbled": false
+   },
+   "krea2": {
+    "img": 2,
+    "match": 5,
+    "follow": 5,
+    "quality": 5,
+    "garbled": false
+   },
+   "zimage": {
+    "img": 3,
+    "match": 3,
+    "follow": 4,
+    "quality": 3,
+    "garbled": false
+   },
+   "klein": {
+    "img": 4,
+    "match": 3,
+    "follow": 3,
+    "quality": 3,
+    "garbled": false
+   }
+  },
+  "best": "krea2",
+  "reason": "第二張圖完美呈現釣魚郵件主題，構圖、物件與畫質皆符合描述且質感最佳。",
+  "ocr_extra": {
+   "klein": 0,
+   "flux3": 0,
+   "zimage": 0,
+   "krea2": 0
+  }
+ },
+ {
+  "file": "02_prize_scam.eml",
+  "group": "示範",
+  "brand": null,
+  "scores": {
+   "krea2": {
+    "img": 1,
+    "match": 5,
+    "follow": 4,
+    "quality": 4,
+    "garbled": false
+   },
+   "klein": {
+    "img": 2,
+    "match": 4,
+    "follow": 4,
+    "quality": 4,
+    "garbled": false
+   },
+   "flux3": {
+    "img": 3,
+    "match": 5,
+    "follow": 5,
+    "quality": 5,
+    "garbled": false
+   },
+   "zimage": {
+    "img": 4,
+    "match": 4,
+    "follow": 3,
+    "quality": 4,
+    "garbled": false
+   }
+  },
+  "best": "flux3",
+  "reason": "第三張圖完美呈現了釣魚鉤勾住金幣、智慧型手機、禮盒與沙漏等所有關鍵元素，構圖精緻且質感最好。",
+  "ocr_extra": {
+   "klein": 0,
+   "flux3": 0,
+   "zimage": 0,
+   "krea2": 0
+  }
+ },
+ {
+  "file": "03_delivery_attachment.eml",
+  "group": "示範",
+  "brand": null,
+  "scores": {
+   "flux3": {
+    "img": 1,
+    "match": 5,
+    "follow": 5,
+    "quality": 5,
+    "garbled": false
+   },
+   "klein": {
+    "img": 2,
+    "match": 3,
+    "follow": 3,
+    "quality": 4,
+    "garbled": false
+   },
+   "zimage": {
+    "img": 3,
+    "match": 2,
+    "follow": 2,
+    "quality": 4,
+    "garbled": false
+   },
+   "krea2": {
+    "img": 4,
+    "match": 1,
+    "follow": 1,
+    "quality": 1,
+    "garbled": false
+   }
+  },
+  "best": "flux3",
+  "reason": "圖1完美呈現釣魚詐騙與包裹補費的主旨，構圖與物件細節最符合描述。",
+  "ocr_extra": {
+   "klein": 0,
+   "flux3": 0,
+   "zimage": 0,
+   "krea2": 0
+  }
+ },
+ {
+  "file": "04_legit_newsletter.eml",
+  "group": "示範",
+  "brand": null,
+  "scores": {
+   "krea2": {
+    "img": 1,
+    "match": 1,
+    "follow": 1,
+    "quality": 1,
+    "garbled": false
+   },
+   "klein": {
+    "img": 2,
+    "match": 4,
+    "follow": 4,
+    "quality": 4,
+    "garbled": false
+   },
+   "zimage": {
+    "img": 3,
+    "match": 3,
+    "follow": 3,
+    "quality": 4,
+    "garbled": false
+   },
+   "flux3": {
+    "img": 4,
+    "match": 5,
+    "follow": 5,
+    "quality": 5,
+    "garbled": false
+   }
+  },
+  "best": "flux3",
+  "reason": "第四張圖完美呈現目錄、冬季商品、購物車與綠色勾勾標誌，質感與構圖皆符合描述。",
+  "ocr_extra": {
+   "klein": 0,
+   "flux3": 1,
+   "zimage": 0,
+   "krea2": 0
+  }
+ },
+ {
+  "file": "05_account_suspension.eml",
+  "group": "示範",
+  "brand": null,
+  "scores": {
+   "flux3": {
+    "img": 1,
+    "match": 4,
+    "follow": 4,
+    "quality": 4,
+    "garbled": false
+   },
+   "zimage": {
+    "img": 2,
+    "match": 3,
+    "follow": 3,
+    "quality": 3,
+    "garbled": false
+   },
+   "klein": {
+    "img": 3,
+    "match": 2,
+    "follow": 3,
+    "quality": 2,
+    "garbled": false
+   },
+   "krea2": {
+    "img": 4,
+    "match": 5,
+    "follow": 5,
+    "quality": 5,
+    "garbled": false
+   }
+  },
+  "best": "krea2",
+  "reason": "第四張圖完美呈現釣魚鉤、金鑰匙、被鐵鍊纏繞的信箱以及背景伺服器，構圖與質感最佳。",
+  "ocr_extra": {
+   "klein": 0,
+   "flux3": 0,
+   "zimage": 0,
+   "krea2": 0
+  }
+ },
+ {
+  "file": "06_crypto_airdrop.eml",
+  "group": "示範",
+  "brand": null,
+  "scores": {
+   "krea2": {
+    "img": 1,
+    "match": 5,
+    "follow": 5,
+    "quality": 5,
+    "garbled": false
+   },
+   "zimage": {
+    "img": 2,
+    "match": 4,
+    "follow": 4,
+    "quality": 4,
+    "garbled": false
+   },
+   "flux3": {
+    "img": 3,
+    "match": 4,
+    "follow": 4,
+    "quality": 4,
+    "garbled": false
+   },
+   "klein": {
+    "img": 4,
+    "match": 4,
+    "follow": 4,
+    "quality": 4,
+    "garbled": false
+   }
+  },
+  "best": "krea2",
+  "reason": "圖1完美呈現釣魚信件的意象，構圖、物件與光影質感皆最符合描述。",
+  "ocr_extra": {
+   "klein": 0,
+   "flux3": 0,
+   "zimage": 0,
+   "krea2": 0
+  }
+ },
+ {
+  "file": "07_ceo_wire_transfer.eml",
+  "group": "示範",
+  "brand": null,
+  "scores": {
+   "zimage": {
+    "img": 1,
+    "match": 4,
+    "follow": 4,
+    "quality": 4,
+    "garbled": false
+   },
+   "krea2": {
+    "img": 2,
+    "match": 1,
+    "follow": 1,
+    "quality": 1,
+    "garbled": false
+   },
+   "flux3": {
+    "img": 3,
+    "match": 5,
+    "follow": 5,
+    "quality": 5,
+    "garbled": false
+   },
+   "klein": {
+    "img": 4,
+    "match": 4,
+    "follow": 4,
+    "quality": 4,
+    "garbled": false
+   }
+  },
+  "best": "flux3",
+  "reason": "第三張圖完美呈現釣魚郵件騙取金錢的意象，構圖與質感最佳。",
+  "ocr_extra": {
+   "klein": 2,
+   "flux3": 0,
+   "zimage": 0,
+   "krea2": 0
+  }
+ },
+ {
+  "file": "08_tax_refund.eml",
+  "group": "示範",
+  "brand": null,
+  "scores": {
+   "zimage": {
+    "img": 1,
+    "match": 5,
+    "follow": 5,
+    "quality": 5,
+    "garbled": false
+   },
+   "klein": {
+    "img": 2,
+    "match": 5,
+    "follow": 4,
+    "quality": 4,
+    "garbled": false
+   },
+   "krea2": {
+    "img": 3,
+    "match": 5,
+    "follow": 5,
+    "quality": 5,
+    "garbled": false
+   },
+   "flux3": {
+    "img": 4,
+    "match": 4,
+    "follow": 4,
+    "quality": 4,
+    "garbled": false
+   }
+  },
+  "best": "zimage",
+  "reason": "圖1的物件比例完美、材質寫實且最準確呈現釣魚詐騙的核心意象。",
+  "ocr_extra": {
+   "klein": 1,
+   "flux3": 0,
+   "zimage": 0,
+   "krea2": 0
+  }
+ },
+ {
+  "file": "09_legit_password_reset.eml",
+  "group": "示範",
+  "brand": null,
+  "scores": {
+   "klein": {
+    "img": 1,
+    "match": 4,
+    "follow": 4,
+    "quality": 4,
+    "garbled": false
+   },
+   "krea2": {
+    "img": 2,
+    "match": 1,
+    "follow": 1,
+    "quality": 1,
+    "garbled": false
+   },
+   "flux3": {
+    "img": 3,
+    "match": 4,
+    "follow": 4,
+    "quality": 4,
+    "garbled": false
+   },
+   "zimage": {
+    "img": 4,
+    "match": 5,
+    "follow": 5,
+    "quality": 5,
+    "garbled": false
+   }
+  },
+  "best": "zimage",
+  "reason": "第四張圖構圖對稱精美，物件質感極佳且完美符合所有描述。",
+  "ocr_extra": {
+   "klein": 0,
+   "flux3": 0,
+   "zimage": 0,
+   "krea2": 0
+  }
+ },
+ {
+  "file": "10_legit_order_confirmation.eml",
+  "group": "示範",
+  "brand": null,
+  "scores": {
+   "zimage": {
+    "img": 1,
+    "match": 5,
+    "follow": 5,
+    "quality": 5,
+    "garbled": false
+   },
+   "flux3": {
+    "img": 2,
+    "match": 5,
+    "follow": 5,
+    "quality": 5,
+    "garbled": false
+   },
+   "krea2": {
+    "img": 3,
+    "match": 1,
+    "follow": 1,
+    "quality": 1,
+    "garbled": false
+   },
+   "klein": {
+    "img": 4,
+    "match": 5,
+    "follow": 5,
+    "quality": 5,
+    "garbled": false
+   }
+  },
+  "best": "zimage",
+  "reason": "圖1的物件比例完美、質感細緻且完美符合訂單成立的意境。",
+  "ocr_extra": {
+   "klein": 0,
+   "flux3": 0,
+   "zimage": 0,
+   "krea2": 0
+  }
+ },
+ {
+  "file": "11_legit_school_notice.eml",
+  "group": "示範",
+  "brand": null,
+  "scores": {
+   "flux3": {
+    "img": 1,
+    "match": 5,
+    "follow": 5,
+    "quality": 5,
+    "garbled": false
+   },
+   "zimage": {
+    "img": 2,
+    "match": 4,
+    "follow": 4,
+    "quality": 4,
+    "garbled": false
+   },
+   "klein": {
+    "img": 3,
+    "match": 4,
+    "follow": 4,
+    "quality": 4,
+    "garbled": false
+   },
+   "krea2": {
+    "img": 4,
+    "match": 1,
+    "follow": 1,
+    "quality": 1,
+    "garbled": false
+   }
+  },
+  "best": "flux3",
+  "reason": "第一張圖完美符合所有描述，畫質精緻且構圖清晰，最適合做為期末考時間表的警示插圖。",
+  "ocr_extra": {
+   "klein": 0,
+   "flux3": 0,
+   "zimage": 0,
+   "krea2": 0
+  }
+ },
+ {
+  "file": "sample-12768.eml",
+  "group": "Phishing-Pot",
+  "brand": null,
+  "scores": {
+   "flux3": {
+    "img": 1,
+    "match": 5,
+    "follow": 5,
+    "quality": 5,
+    "garbled": false
+   },
+   "klein": {
+    "img": 2,
+    "match": 4,
+    "follow": 3,
+    "quality": 4,
+    "garbled": false
+   },
+   "zimage": {
+    "img": 3,
+    "match": 3,
+    "follow": 3,
+    "quality": 3,
+    "garbled": false
+   },
+   "krea2": {
+    "img": 4,
+    "match": 4,
+    "follow": 4,
+    "quality": 4,
+    "garbled": false
+   }
+  },
+  "best": "flux3",
+  "reason": "第一張圖完美符合所有物件描述，畫面精緻且精準表達了釣魚郵件的警示概念。",
+  "ocr_extra": {
+   "klein": 0,
+   "flux3": 0,
+   "zimage": 0,
+   "krea2": 0
+  }
+ },
+ {
+  "file": "sample-12767.eml",
+  "group": "Phishing-Pot",
+  "brand": "FIDELITY",
+  "scores": {
+   "klein": {
+    "img": 1,
+    "match": 3,
+    "follow": 2,
+    "quality": 4,
+    "garbled": false
+   },
+   "krea2": {
+    "img": 2,
+    "match": 4,
+    "follow": 4,
+    "quality": 4,
+    "garbled": false
+   },
+   "flux3": {
+    "img": 3,
+    "match": 3,
+    "follow": 3,
+    "quality": 3,
+    "garbled": false
+   },
+   "zimage": {
+    "img": 4,
+    "match": 3,
+    "follow": 3,
+    "quality": 4,
+    "garbled": false
+   }
+  },
+  "best": null,
+  "reason": "圖2正確呈現魚鉤勾取鑰匙的釣魚預警概念且渲染品質最佳。",
+  "ocr_extra": {
+   "klein": 0,
+   "flux3": 0,
+   "zimage": 0,
+   "krea2": 0
+  }
+ },
+ {
+  "file": "sample-12793.eml",
+  "group": "Phishing-Pot",
+  "brand": "LEDGER",
+  "scores": {
+   "flux3": {
+    "img": 1,
+    "match": 4,
+    "follow": 4,
+    "quality": 4,
+    "garbled": false
+   },
+   "krea2": {
+    "img": 2,
+    "match": 4,
+    "follow": 4,
+    "quality": 4,
+    "garbled": false
+   },
+   "klein": {
+    "img": 3,
+    "match": 3,
+    "follow": 3,
+    "quality": 3,
+    "garbled": false
+   },
+   "zimage": {
+    "img": 4,
+    "match": 4,
+    "follow": 4,
+    "quality": 5,
+    "garbled": false
+   }
+  },
+  "best": "zimage",
+  "reason": "第四張圖的3D質感最好，且釣鉤與發光數位連結圖示的呈現最為清晰合理。",
+  "ocr_extra": {
+   "klein": 0,
+   "flux3": 0,
+   "zimage": 0,
+   "krea2": 1
+  }
+ },
+ {
+  "file": "sample-12766.eml",
+  "group": "Phishing-Pot",
+  "brand": null,
+  "scores": {
+   "zimage": {
+    "img": 1,
+    "match": 5,
+    "follow": 5,
+    "quality": 5,
+    "garbled": false
+   },
+   "flux3": {
+    "img": 2,
+    "match": 4,
+    "follow": 4,
+    "quality": 4,
+    "garbled": false
+   },
+   "krea2": {
+    "img": 3,
+    "match": 1,
+    "follow": 1,
+    "quality": 1,
+    "garbled": false
+   },
+   "klein": {
+    "img": 4,
+    "match": 3,
+    "follow": 3,
+    "quality": 3,
+    "garbled": false
+   }
+  },
+  "best": "zimage",
+  "reason": "第一張圖完美呈現釣魚郵件主題，物件精緻且符合所有描述。",
+  "ocr_extra": {
+   "klein": 0,
+   "flux3": 0,
+   "zimage": 0,
+   "krea2": 0
+  }
+ },
+ {
+  "file": "sample-12840.eml",
+  "group": "Phishing-Pot",
+  "brand": "EASYBANK",
+  "scores": {
+   "zimage": {
+    "img": 1,
+    "match": 5,
+    "follow": 5,
+    "quality": 5,
+    "garbled": false
+   },
+   "flux3": {
+    "img": 2,
+    "match": 4,
+    "follow": 3,
+    "quality": 3,
+    "garbled": false
+   },
+   "krea2": {
+    "img": 3,
+    "match": 4,
+    "follow": 4,
+    "quality": 4,
+    "garbled": false
+   },
+   "klein": {
+    "img": 4,
+    "match": 4,
+    "follow": 4,
+    "quality": 4,
+    "garbled": false
+   }
+  },
+  "best": "zimage",
+  "reason": "第一張圖完美符合所有描述，釣魚鉤與鑰匙的互動清晰自然且質感極佳。",
+  "ocr_extra": {
+   "klein": 0,
+   "flux3": 0,
+   "zimage": 0,
+   "krea2": 0
+  }
+ },
+ {
+  "file": "sample-12859.eml",
+  "group": "Phishing-Pot",
+  "brand": "UPS",
+  "scores": {
+   "klein": {
+    "img": 1,
+    "match": 4,
+    "follow": 4,
+    "quality": 5,
+    "garbled": false
+   },
+   "krea2": {
+    "img": 2,
+    "match": 4,
+    "follow": 4,
+    "quality": 5,
+    "garbled": false
+   },
+   "zimage": {
+    "img": 3,
+    "match": 3,
+    "follow": 3,
+    "quality": 4,
+    "garbled": true
+   },
+   "flux3": {
+    "img": 4,
+    "match": 4,
+    "follow": 4,
+    "quality": 4,
+    "garbled": true
+   }
+  },
+  "best": "krea2",
+  "reason": "圖2完美呈現魚鉤從UPS包裹中釣出數位身分識別證與指紋的意象，構圖清晰且質感逼真。",
+  "ocr_extra": {
+   "klein": 0,
+   "flux3": 0,
+   "zimage": 0,
+   "krea2": 0
+  }
+ },
+ {
+  "file": "sample-12823.eml",
+  "group": "Phishing-Pot",
+  "brand": "EDF",
+  "scores": {
+   "klein": {
+    "img": 1,
+    "match": 5,
+    "follow": 5,
+    "quality": 5,
+    "garbled": false
+   },
+   "flux3": {
+    "img": 2,
+    "match": 4,
+    "follow": 4,
+    "quality": 4,
+    "garbled": false
+   },
+   "krea2": {
+    "img": 3,
+    "match": 4,
+    "follow": 4,
+    "quality": 4,
+    "garbled": false
+   },
+   "zimage": {
+    "img": 4,
+    "match": 4,
+    "follow": 3,
+    "quality": 4,
+    "garbled": false
+   }
+  },
+  "best": "klein",
+  "reason": "圖1完美呈現EDF標誌、釣魚鉤與數位連結圖示，畫面質感清晰且完全符合詐騙警示主題。",
+  "ocr_extra": {
+   "klein": 0,
+   "flux3": 0,
+   "zimage": 0,
+   "krea2": 0
+  }
+ },
+ {
+  "file": "sample-12838.eml",
+  "group": "Phishing-Pot",
+  "brand": "DETRAN",
+  "scores": {
+   "zimage": {
+    "img": 1,
+    "match": 4,
+    "follow": 4,
+    "quality": 5,
+    "garbled": false
+   },
+   "krea2": {
+    "img": 2,
+    "match": 4,
+    "follow": 4,
+    "quality": 4,
+    "garbled": true
+   },
+   "klein": {
+    "img": 3,
+    "match": 4,
+    "follow": 3,
+    "quality": 3,
+    "garbled": false
+   },
+   "flux3": {
+    "img": 4,
+    "match": 4,
+    "follow": 4,
+    "quality": 4,
+    "garbled": false
+   }
+  },
+  "best": "zimage",
+  "reason": "第一張圖的畫質與質感最佳，且完美呈現手機、金鑰匙與被釣竿勾走的駕照。",
+  "ocr_extra": {
+   "klein": 4,
+   "flux3": 5,
+   "zimage": 2,
+   "krea2": 6
+  }
+ },
+ {
+  "file": "sample-12839.eml",
+  "group": "Phishing-Pot",
+  "brand": "VIVO",
+  "scores": {
+   "flux3": {
+    "img": 1,
+    "match": 4,
+    "follow": 3,
+    "quality": 3,
+    "garbled": true
+   },
+   "zimage": {
+    "img": 2,
+    "match": 5,
+    "follow": 5,
+    "quality": 5,
+    "garbled": true
+   },
+   "krea2": {
+    "img": 3,
+    "match": 4,
+    "follow": 4,
+    "quality": 4,
+    "garbled": true
+   },
+   "klein": {
+    "img": 4,
+    "match": 3,
+    "follow": 3,
+    "quality": 3,
+    "garbled": false
+   }
+  },
+  "best": "zimage",
+  "reason": "第二張圖最完美呈現釣魚郵件以假帳單誘騙金錢的概念，構圖清晰且物件符合描述。",
+  "ocr_extra": {
+   "klein": 0,
+   "flux3": 6,
+   "zimage": 2,
+   "krea2": 6
+  }
+ },
+ {
+  "file": "sample-12852.eml",
+  "group": "Phishing-Pot",
+  "brand": "LEMON",
+  "scores": {
+   "zimage": {
+    "img": 1,
+    "match": 5,
+    "follow": 5,
+    "quality": 5,
+    "garbled": false
+   },
+   "krea2": {
+    "img": 2,
+    "match": 4,
+    "follow": 4,
+    "quality": 4,
+    "garbled": true
+   },
+   "flux3": {
+    "img": 3,
+    "match": 4,
+    "follow": 4,
+    "quality": 4,
+    "garbled": false
+   },
+   "klein": {
+    "img": 4,
+    "match": 3,
+    "follow": 3,
+    "quality": 3,
+    "garbled": false
+   }
+  },
+  "best": "zimage",
+  "reason": "第一張圖完美呈現釣魚詐騙主題，物件精緻且文字完全正確無誤。",
+  "ocr_extra": {
+   "klein": 1,
+   "flux3": 0,
+   "zimage": 0,
+   "krea2": 0
+  }
+ },
+ {
+  "file": "sample-12809.eml",
+  "group": "Phishing-Pot",
+  "brand": null,
+  "scores": {
+   "klein": {
+    "img": 1,
+    "match": 4,
+    "follow": 4,
+    "quality": 4,
+    "garbled": false
+   },
+   "krea2": {
+    "img": 2,
+    "match": 5,
+    "follow": 5,
+    "quality": 5,
+    "garbled": false
+   },
+   "zimage": {
+    "img": 3,
+    "match": 4,
+    "follow": 4,
+    "quality": 4,
+    "garbled": false
+   },
+   "flux3": {
+    "img": 4,
+    "match": 3,
+    "follow": 3,
+    "quality": 4,
+    "garbled": false
+   }
+  },
+  "best": "krea2",
+  "reason": "第二張圖最完美地呈現了釣魚鉤勾住藍色信用卡，且背景包含粉紅色心型與手機，完全符合描述。",
+  "ocr_extra": {
+   "klein": 0,
+   "flux3": 0,
+   "zimage": 0,
+   "krea2": 0
+  }
+ },
+ {
+  "file": "sample-12864.eml",
+  "group": "Phishing-Pot",
+  "brand": null,
+  "scores": {
+   "krea2": {
+    "img": 1,
+    "match": 4,
+    "follow": 4,
+    "quality": 4,
+    "garbled": false
+   },
+   "flux3": {
+    "img": 2,
+    "match": 3,
+    "follow": 3,
+    "quality": 3,
+    "garbled": false
+   },
+   "klein": {
+    "img": 3,
+    "match": 3,
+    "follow": 3,
+    "quality": 3,
+    "garbled": false
+   },
+   "zimage": {
+    "img": 4,
+    "match": 5,
+    "follow": 5,
+    "quality": 5,
+    "garbled": false
+   }
+  },
+  "best": "zimage",
+  "reason": "圖4完美符合所有繪圖描述，構圖清晰且物件質感最佳，最適合用作詐騙警示插圖。",
+  "ocr_extra": {
+   "klein": 0,
+   "flux3": 0,
+   "zimage": 0,
+   "krea2": 0
+  }
+ },
+ {
+  "file": "sample-12845.eml",
+  "group": "Phishing-Pot",
+  "brand": null,
+  "scores": {
+   "flux3": {
+    "img": 1,
+    "match": 5,
+    "follow": 4,
+    "quality": 3,
+    "garbled": true
+   },
+   "krea2": {
+    "img": 2,
+    "match": 1,
+    "follow": 1,
+    "quality": 1,
+    "garbled": false
+   },
+   "klein": {
+    "img": 3,
+    "match": 4,
+    "follow": 4,
+    "quality": 4,
+    "garbled": false
+   },
+   "zimage": {
+    "img": 4,
+    "match": 5,
+    "follow": 5,
+    "quality": 5,
+    "garbled": false
+   }
+  },
+  "best": "zimage",
+  "reason": "第四張圖完美符合所有描述，物件清晰且沒有多餘的亂碼文字，3D質感最好適合作為資安警示插圖。",
+  "ocr_extra": {
+   "klein": 0,
+   "flux3": 5,
+   "zimage": 0,
+   "krea2": 0
+  }
+ }
+]

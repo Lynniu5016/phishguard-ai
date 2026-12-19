@@ -1,0 +1,19 @@
+Authentication-Results: mx.example.com; spf=fail
+ smtp.mailfrom=bulk-sender-88.cc; dkim=none; dmarc=fail
+ header.from=etax-refund-tw.cc
+Return-Path: <bounce@bulk-sender-88.cc>
+From: =?utf-8?b?6LKh5pS/6YOo56iF5YuZ5YWl5Y+j57ay?= <refund@etax-refund-tw.cc>
+To: user@example.com
+Subject: =?utf-8?b?44CQ6YCA56iF6YCa55+l44CR5oKo5pyJ5LiA562GIE5UJDMsMjY4IA==?=
+ =?utf-8?b?57ac5omA56iF6YCA56iF5bCa5pyq6aCY5Y+W?=
+Date: Mon, 07 Dec 2026 09:12:33 +0800
+Message-ID: <08_tax_refund@demo.phishguard>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: base64
+MIME-Version: 1.0
+
+57aT57O757Wx5qC4566X77yM5oKo5pyJ5LiA562G57ac5ZCI5omA5b6X56iF6YCA56iF5qy+5bCa
+5pyq6aCY5Y+W44CC6KuL5pa8IDMg5pel5YWn6bue5pOK5LiL5pa56YCj57WQ5aGr5a+r6Lqr5YiG
+6K2J5a2X6Jmf6IiH6YqA6KGM5biz5oi277yM5Lul5L6/6YCA5qy+5YWl5biz77yaCmh0dHBzOi8v
+dGlueXVybC5jb20vZXRheC1yZWZ1bmQtMjAyNgrpgL7mnJ/mnKrovqbnkIblsIfoppblkIzmlL7m
+o4TjgIIK

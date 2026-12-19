@@ -1,0 +1,813 @@
+[
+ {
+  "group": "示範",
+  "file": "01_bank_login_phish.eml",
+  "level": "高",
+  "headline": "假冒銀行通知您的帳戶已被凍結",
+  "summary": "這是一封偽裝成銀行的釣魚郵件，目的是騙取您的網路銀行帳號、密碼與信用卡資料。請勿點擊信中任何連結，以免帳戶遭盜用。",
+  "image": "/static/generated/sd_40a4d433aa91.png",
+  "card": "/static/generated/card_40a4d433aa91.png",
+  "prompt": "a big shiny silver fishing hook on a fishing line pulling a shiny golden key out of a heavy steel padlock wrapped in thick rusted chains in the center, a miniature navy blue bank building with marble columns in the background, blank unlabeled objects, no text, clean modern 3d render, realistic materials, soft global illumination, plain background, soft cool gray background",
+  "mode": null,
+  "brand": null,
+  "scene_type": null,
+  "story": "假冒的全球信託銀行利用帳戶凍結的恐慌，試圖在24小時期限內勾走使用者的帳號密碼與信用卡資訊。",
+  "action": "login",
+  "annot": "/static/generated/annot_dc795198377e.png",
+  "ocr": [
+   {
+    "brand_score": null,
+    "extra_text": [],
+    "all_text": []
+   },
+   {
+    "brand_score": null,
+    "extra_text": [],
+    "all_text": []
+   }
+  ],
+  "retry": null,
+  "source": "visual_brief",
+  "s": 40.1
+ },
+ {
+  "group": "示範",
+  "file": "02_prize_scam.eml",
+  "level": "高",
+  "headline": "假冒幸運抽獎領取 iPhone 詐騙",
+  "summary": "這是一封典型的中獎詐騙郵件，利用「免費獲得 iPhone」作為誘餌，意圖騙取您的個人資料與小額運費。請勿點擊任何連結，這是一個陷阱。",
+  "image": "/static/generated/sd_52fd3373d3d9.png",
+  "card": "/static/generated/card_52fd3373d3d9.png",
+  "prompt": "a big shiny silver fishing hook on a fishing line pulling a small stack of gold coins out of a brand new glossy smartphone in a gift box with gold sparkles in the center, an hourglass with red sand running out in the foreground, blank unlabeled objects, no text, clean modern 3d render, realistic materials, soft global illumination, plain background, soft lavender background",
+  "mode": null,
+  "brand": null,
+  "scene_type": null,
+  "story": "這封偽裝成幸運抽獎的郵件，利用48小時限時領取手機與支付運費為餌，意圖竊取您的信用卡資料。",
+  "action": "pay_fee",
+  "annot": "/static/generated/annot_af4e01b55bdb.png",
+  "ocr": [
+   {
+    "brand_score": null,
+    "extra_text": [],
+    "all_text": []
+   },
+   {
+    "brand_score": null,
+    "extra_text": [],
+    "all_text": []
+   }
+  ],
+  "retry": null,
+  "source": "visual_brief",
+  "s": 30.5
+ },
+ {
+  "group": "示範",
+  "file": "03_delivery_attachment.eml",
+  "level": "高",
+  "headline": "假冒物流包裹配送失敗詐騙",
+  "summary": "這是一封典型的物流詐騙郵件，利用包裹配送失敗的藉口，誘騙您點擊不明連結或開啟危險附件。請勿相信此類郵件，以免個資外洩或遭植入惡意程式。",
+  "image": "/static/generated/sd_cf1dada2bbdf.png",
+  "card": "/static/generated/card_cf1dada2bbdf.png",
+  "prompt": "a big shiny silver fishing hook on a fishing line pulling a small stack of gold coins out of a brown cardboard shipping box with a broken seal in the center, a small yellow delivery truck in the background, blank unlabeled objects, no text, clean modern 3d render, realistic materials, soft global illumination, plain background, warm sand beige background",
+  "mode": null,
+  "brand": null,
+  "scene_type": null,
+  "story": "假冒物流公司聲稱包裹因地址錯誤無法配送，並以 24 小時內補繳運費為由，試圖竊取收件人的信用卡資訊。",
+  "action": "pay_fee",
+  "annot": "/static/generated/annot_3eaa81d9f1a4.png",
+  "ocr": [
+   {
+    "brand_score": null,
+    "extra_text": [],
+    "all_text": []
+   },
+   {
+    "brand_score": null,
+    "extra_text": [],
+    "all_text": []
+   }
+  ],
+  "retry": null,
+  "source": "visual_brief",
+  "s": 30.7
+ },
+ {
+  "group": "示範",
+  "file": "04_legit_newsletter.eml",
+  "level": "低",
+  "headline": "Example Store 十二月電子報",
+  "summary": "這是一封正常的電子報，經過系統驗證，寄件者身份與網域皆符合官方紀錄，無異常跡象。",
+  "image": "/static/generated/sd_b5f226119d17.png",
+  "card": "/static/generated/card_b5f226119d17.png",
+  "prompt": "a glossy catalog featuring colorful winter merchandise in the center, a small round glossy green check mark badge in the corner, a shopping cart with a vibrant red handle in the background, blank unlabeled objects, no text, clean modern 3d render, realistic materials, soft global illumination, plain background, soft pale mint background",
+  "mode": null,
+  "brand": null,
+  "scene_type": null,
+  "story": "這是一封來自 Example Store 的正常十二月電子報，內容整理了本月的商品資訊與門市活動供用戶參考。",
+  "action": "none",
+  "annot": "/static/generated/annot_d02921f70d51.png",
+  "ocr": [
+   {
+    "brand_score": null,
+    "extra_text": [],
+    "all_text": []
+   },
+   {
+    "brand_score": null,
+    "extra_text": [],
+    "all_text": []
+   }
+  ],
+  "retry": null,
+  "source": "visual_brief",
+  "s": 28.0
+ },
+ {
+  "group": "示範",
+  "file": "05_account_suspension.eml",
+  "level": "高",
+  "headline": "假冒信箱管理員通知容量已滿",
+  "summary": "這是一封典型的釣魚郵件，利用「信箱容量不足」的恐慌心理，誘騙您點擊連結並輸入帳號密碼。請勿點擊任何連結，該郵件並非來自您的電子郵件服務商。",
+  "image": "/static/generated/sd_4e67379860a5.png",
+  "card": "/static/generated/card_4e67379860a5.png",
+  "prompt": "a big shiny silver fishing hook on a fishing line pulling a shiny golden key out of a digital mailbox icon wrapped in heavy rusted iron chains in the center, a dark grey server rack with blinking blue lights in the background, blank unlabeled objects, no text, clean modern 3d render, realistic materials, soft global illumination, plain background, soft steel blue background",
+  "mode": null,
+  "brand": null,
+  "scene_type": null,
+  "story": "這封郵件假冒系統管理員，聲稱信箱容量已滿 98% 並威脅將在今日午夜停用帳號，企圖誘騙使用者輸入密碼以進行擴充。",
+  "action": "login",
+  "annot": "/static/generated/annot_a27c9e3f271c.png",
+  "ocr": [
+   {
+    "brand_score": null,
+    "extra_text": [],
+    "all_text": []
+   },
+   {
+    "brand_score": null,
+    "extra_text": [],
+    "all_text": []
+   }
+  ],
+  "retry": null,
+  "source": "visual_brief",
+  "s": 23.3
+ },
+ {
+  "group": "示範",
+  "file": "06_crypto_airdrop.eml",
+  "level": "高",
+  "headline": "假冒加密貨幣空投詐騙",
+  "summary": "這是一封典型的加密貨幣詐騙郵件，利用「領取獎勵」作為誘餌，企圖騙取您的錢包助記詞。一旦您輸入助記詞，攻擊者就能完全控制您的錢包並轉走所有資產。",
+  "image": "/static/generated/sd_109c46714d97.png",
+  "card": "/static/generated/card_109c46714d97.png",
+  "prompt": "a big shiny silver fishing hook on a fishing line pulling a small open treasure chest full of gold coins out of a large glowing stack of golden digital coins in the center, a dark purple fox head emblem in the background, blank unlabeled objects, no text, clean modern 3d render, realistic materials, soft global illumination, plain background, deep navy blue background",
+  "mode": null,
+  "brand": null,
+  "scene_type": null,
+  "story": "這封郵件偽裝成錢包獎勵中心，以領取 2,500 USDT 空投為誘餌，並利用 72 小時倒數施壓，試圖勾走你的錢包助記詞。",
+  "action": "connect_wallet",
+  "annot": "/static/generated/annot_63e4ab8ffac5.png",
+  "ocr": [
+   {
+    "brand_score": null,
+    "extra_text": [],
+    "all_text": []
+   },
+   {
+    "brand_score": null,
+    "extra_text": [],
+    "all_text": []
+   }
+  ],
+  "retry": null,
+  "source": "visual_brief",
+  "s": 32.5
+ },
+ {
+  "group": "示範",
+  "file": "07_ceo_wire_transfer.eml",
+  "level": "高",
+  "headline": "假冒總經理急件匯款詐騙",
+  "summary": "這是一封典型的「商業郵件詐騙」，攻擊者冒充公司總經理，利用急迫感要求你匯款給不明帳戶。請務必提高警覺，這極可能是詐騙。",
+  "image": "/static/generated/sd_f639e13e2099.png",
+  "card": "/static/generated/card_f639e13e2099.png",
+  "prompt": "a big shiny silver fishing hook on a fishing line pulling thick bundles of cash out of a sealed envelope with a red wax seal in the center, an empty black executive leather chair in the background, blank unlabeled objects, no text, clean modern 3d render, realistic materials, soft global illumination, plain background, soft stone gray background",
+  "mode": null,
+  "brand": null,
+  "scene_type": null,
+  "story": "假冒的陳總經理以開會為由要求保密並匯款 48 萬元，實際上是想騙取公司資金。",
+  "action": "transfer_money",
+  "annot": "/static/generated/annot_1c766e61876d.png",
+  "ocr": [
+   {
+    "brand_score": null,
+    "extra_text": [
+     "ARSEX",
+     "Олнднки инітти",
+     "BESDNYARTOSA"
+    ],
+    "all_text": [
+     "ARSEX",
+     "Олнднки инітти",
+     "BESDNYARTOSA"
+    ]
+   },
+   {
+    "brand_score": null,
+    "extra_text": [],
+    "all_text": []
+   }
+  ],
+  "retry": null,
+  "source": "visual_brief",
+  "s": 43.3
+ },
+ {
+  "group": "示範",
+  "file": "08_tax_refund.eml",
+  "level": "高",
+  "headline": "假冒財政部退稅詐騙",
+  "summary": "這是一封假冒財政部名義的釣魚郵件，企圖騙取您的身分證字號與銀行帳戶資訊。請勿點擊郵件中的任何連結，政府機關絕不會透過簡訊或郵件要求您輸入銀行帳戶資訊來領取退稅。",
+  "image": "/static/generated/sd_dd93ec6b7f5a.png",
+  "card": "/static/generated/card_dd93ec6b7f5a.png",
+  "prompt": "a big shiny silver fishing hook on a fishing line pulling a glowing fingerprint on a small glass panel out of a stack of crisp banknotes tied with a golden ribbon in the center, a miniature government building with a dome in the background, blank unlabeled objects, no text, clean modern 3d render, realistic materials, soft global illumination, plain background, soft stone gray background",
+  "mode": null,
+  "brand": null,
+  "scene_type": null,
+  "story": "這封假冒財政部的退稅通知，以 3,268 元退稅為誘餌，並透過 3 日期限施壓，試圖勾走您的身分證與銀行個資。",
+  "action": "give_personal_info",
+  "annot": "/static/generated/annot_11486bbffbea.png",
+  "ocr": [
+   {
+    "brand_score": null,
+    "extra_text": [],
+    "all_text": []
+   },
+   {
+    "brand_score": null,
+    "extra_text": [],
+    "all_text": []
+   }
+  ],
+  "retry": null,
+  "source": "visual_brief",
+  "s": 38.7
+ },
+ {
+  "group": "示範",
+  "file": "09_legit_password_reset.eml",
+  "level": "低",
+  "headline": "Example 官方密碼重設通知",
+  "summary": "這是一封由 Example 官方發出的正常密碼重設通知。系統驗證顯示該郵件通過了所有安全檢查，確認來自官方伺服器。",
+  "image": "/static/generated/sd_b734fd0e8fb4.png",
+  "card": "/static/generated/card_b734fd0e8fb4.png",
+  "prompt": "a clean white envelope with a red wax seal in the center, a small round glossy green check mark badge in the corner, a smartphone with a blank glowing screen in the background, blank unlabeled objects, no text, clean modern 3d render, realistic materials, soft global illumination, plain background, soft pale mint background",
+  "mode": null,
+  "brand": null,
+  "scene_type": null,
+  "story": "這是來自 Example 官方的安全通知，確認您在 14:01 申請的密碼重設請求，若非本人操作可直接忽略。",
+  "action": "none",
+  "annot": "/static/generated/annot_06fd068fccc8.png",
+  "ocr": [
+   {
+    "brand_score": null,
+    "extra_text": [
+     "COPE"
+    ],
+    "all_text": [
+     "COPE"
+    ]
+   },
+   {
+    "brand_score": null,
+    "extra_text": [],
+    "all_text": []
+   }
+  ],
+  "retry": null,
+  "source": "visual_brief",
+  "s": 36.0
+ },
+ {
+  "group": "示範",
+  "file": "10_legit_order_confirmation.eml",
+  "level": "低",
+  "headline": "Example Shop 訂單確認通知",
+  "summary": "這是一封正常的訂單確認信。經過系統檢查，寄件者身分驗證完全通過，且網域註冊時間長達數十年，沒有發現任何詐騙跡象。",
+  "image": "/static/generated/sd_d00c97e74531.png",
+  "card": "/static/generated/card_d00c97e74531.png",
+  "prompt": "a cardboard delivery box wrapped in brown shipping tape in the center, a small round glossy green check mark badge in the corner, a shopping cart made of polished chrome in the background, blank unlabeled objects, no text, clean modern 3d render, realistic materials, soft global illumination, plain background, soft pale mint background",
+  "mode": null,
+  "brand": null,
+  "scene_type": null,
+  "story": "這是一封關於訂單編號 20261207-0042 的正常購物通知，金額為 1280 元，商品預計將於 12 月 10 日送達。",
+  "action": "none",
+  "annot": "/static/generated/annot_b51d139a083a.png",
+  "ocr": [
+   {
+    "brand_score": null,
+    "extra_text": [],
+    "all_text": []
+   },
+   {
+    "brand_score": null,
+    "extra_text": [],
+    "all_text": []
+   }
+  ],
+  "retry": null,
+  "source": "visual_brief",
+  "s": 49.1
+ },
+ {
+  "group": "示範",
+  "file": "11_legit_school_notice.eml",
+  "level": "低",
+  "headline": "教務處期末考公告",
+  "summary": "這是一封來自學校教務處的正常通知郵件。經過系統驗證，寄件者身份與網域皆符合學校官方設定，沒有發現任何釣魚跡象。",
+  "image": "/static/generated/sd_8b11ea2a1788.png",
+  "card": "/static/generated/card_8b11ea2a1788.png",
+  "prompt": "an hourglass with red sand running out in the center, a small round glossy green check mark badge in the corner, a small school building with a bell tower in the background, blank unlabeled objects, no text, clean modern 3d render, realistic materials, soft global illumination, plain background, soft pale mint background",
+  "mode": null,
+  "brand": null,
+  "scene_type": null,
+  "story": "這是教務處發出的正規期末考時間表公告，提醒同學於 1/5 至 1/9 期間留意考場資訊。",
+  "action": "none",
+  "annot": "/static/generated/annot_1bab04f3f759.png",
+  "ocr": [
+   {
+    "brand_score": null,
+    "extra_text": [],
+    "all_text": []
+   },
+   {
+    "brand_score": null,
+    "extra_text": [],
+    "all_text": []
+   }
+  ],
+  "retry": null,
+  "source": "visual_brief",
+  "s": 34.3
+ },
+ {
+  "group": "Phishing-Pot",
+  "file": "sample-12768.eml",
+  "level": "高",
+  "headline": "假冒雲端服務帳號凍結通知",
+  "summary": "這是一封典型的釣魚郵件，偽裝成雲端儲存服務通知您付款失敗，意圖騙取您的信用卡資訊或帳號密碼。請勿點擊信中任何連結，以免個資外洩。",
+  "image": "/static/generated/sd_67af22ecd42a.png",
+  "card": "/static/generated/card_67af22ecd42a.png",
+  "prompt": "a big shiny silver fishing hook on a fishing line pulling a plain blue credit card with only a gold chip and no numbers out of a smartphone with a blank glowing screen in the center, a glossy blue cloud icon made of smooth translucent glass in the background, blank unlabeled objects, no text, clean modern 3d render, realistic materials, soft global illumination, plain background, soft steel blue background",
+  "mode": null,
+  "brand": null,
+  "scene_type": null,
+  "story": "這封偽裝成雲端服務的郵件，以刪除照片影片為威脅，試圖用釣魚連結勾走使用者的信用卡資訊。",
+  "action": "give_card",
+  "annot": "/static/generated/annot_1ef9e0b20310.png",
+  "ocr": [
+   {
+    "brand_score": null,
+    "extra_text": [],
+    "all_text": []
+   },
+   {
+    "brand_score": null,
+    "extra_text": [],
+    "all_text": []
+   }
+  ],
+  "retry": null,
+  "source": "visual_brief",
+  "s": 42.3
+ },
+ {
+  "group": "Phishing-Pot",
+  "file": "sample-12767.eml",
+  "level": "高",
+  "headline": "假冒富達投資（Fidelity）帳戶對帳單通知",
+  "summary": "這是一封偽裝成富達投資（Fidelity）的釣魚郵件，目的是誘騙您點擊連結並輸入帳號密碼。雖然郵件看起來很正式，但寄件者網域與官方不符，且連結隱藏了真實去向。",
+  "image": "/static/generated/sd_81c102b83c92.png",
+  "card": "/static/generated/card_81c102b83c92.png",
+  "prompt": "A smartphone displays a solid blue background with a large white key icon in the center and the text \"FIDELITY\" at the top, Beside the phone lies a realistic paper envelope with a wax seal, as a silver fishhook descends to snatch the key icon away from the screen, clean modern 3d render, realistic materials, soft global illumination, plain background, no other text, soft slate blue background",
+  "mode": "v9",
+  "brand": "FIDELITY",
+  "scene_type": "screen",
+  "story": "這封偽裝成富達投資（Fidelity）的對帳單通知，利用帳戶更新的急迫感，試圖透過釣魚頁面竊取使用者的登入憑證。",
+  "action": "login",
+  "annot": "/static/generated/annot_5ca6af947b38.png",
+  "ocr": [
+   {
+    "brand_score": 1.0,
+    "extra_text": [
+     "9"
+    ],
+    "all_text": [
+     "FIDELITY",
+     "9"
+    ]
+   },
+   {
+    "brand_score": 1.0,
+    "extra_text": [],
+    "all_text": [
+     "FIDELITY",
+     "?"
+    ]
+   }
+  ],
+  "retry": null,
+  "source": "visual_brief",
+  "s": 20.4
+ },
+ {
+  "group": "Phishing-Pot",
+  "file": "sample-12793.eml",
+  "level": "高",
+  "headline": "假冒 Ledger 硬體錢包更新通知",
+  "summary": "這是一封偽裝成加密貨幣錢包 Ledger 的釣魚郵件。攻擊者利用「裝置需要緊急更新」的藉口，誘騙您點擊惡意連結，目的是竊取您的加密貨幣資產。",
+  "image": "/static/generated/sd_3ec96bc8eac0.png",
+  "card": "/static/generated/card_3ec96bc8eac0.png",
+  "prompt": "A sleek metallic hardware wallet is placed on a dark surface, featuring the embossed brand name \"LEDGER\" on its side, A sharp silver fishing hook is shown snagging a glowing digital link icon floating just above the device, pulling it away into the shadows, clean modern 3d render, realistic materials, soft global illumination, plain background, no other text, deep navy blue background",
+  "mode": "v9",
+  "brand": "LEDGER",
+  "scene_type": "object",
+  "story": "這張圖描繪了 LEDGER 硬體錢包被釣魚郵件盯上，透過假冒的緊急更新連結，試圖勾走使用者的資產安全。",
+  "action": "click_link",
+  "annot": "/static/generated/annot_f5329098c04d.png",
+  "ocr": [
+   {
+    "brand_score": 0.0,
+    "extra_text": [],
+    "all_text": []
+   },
+   {
+    "brand_score": 1.0,
+    "extra_text": [],
+    "all_text": [
+     "LEDGER"
+    ]
+   }
+  ],
+  "retry": null,
+  "source": "visual_brief",
+  "s": 32.3
+ },
+ {
+  "group": "Phishing-Pot",
+  "file": "sample-12766.eml",
+  "level": "高",
+  "headline": "假冒帳號安全通知的釣魚郵件",
+  "summary": "這是一封偽裝成帳號安全通知的釣魚信，試圖透過恐嚇手法誘騙您撥打詐騙電話或點擊不明連結。信件內容前後矛盾，且夾雜了不相關的求職資訊，顯然是惡意拼湊的詐騙訊息。",
+  "image": "/static/generated/sd_d822aa8ddddb.png",
+  "card": "/static/generated/card_d822aa8ddddb.png",
+  "prompt": "a big shiny silver fishing hook on a fishing line pulling a retro red telephone handset out of a glowing smartphone in the center, a dark grey metallic cryptocurrency hardware wallet in the background, blank unlabeled objects, no text, clean modern 3d render, realistic materials, soft global illumination, plain background, soft slate blue background",
+  "mode": null,
+  "brand": null,
+  "scene_type": null,
+  "story": "釣魚郵件謊稱有來自加拿大的 iPhone 變更請求，並以帳號異常為由，誘導受害者撥打假冒的客服電話以竊取帳號密碼。",
+  "action": "call_phone",
+  "annot": "/static/generated/annot_58eb5e421149.png",
+  "ocr": [
+   {
+    "brand_score": null,
+    "extra_text": [],
+    "all_text": []
+   },
+   {
+    "brand_score": null,
+    "extra_text": [],
+    "all_text": []
+   }
+  ],
+  "retry": null,
+  "source": "visual_brief",
+  "s": 42.6
+ },
+ {
+  "group": "Phishing-Pot",
+  "file": "sample-12840.eml",
+  "level": "高",
+  "headline": "假冒 Easybank 銀行兩步驟驗證釣魚",
+  "summary": "這是一封偽裝成銀行發出的釣魚郵件，目的是騙取您的帳號密碼。寄件人名稱雖然寫著銀行，但郵件地址完全不對，請勿點擊信中連結。",
+  "image": "/static/generated/sd_202b360f983b.png",
+  "card": "/static/generated/card_202b360f983b.png",
+  "prompt": "A smartphone displays a solid blue background with the brand \"EASYBANK\" and a large golden key icon in the center, Next to the phone, a silver fishing hook is pulling a golden key away from the screen, symbolizing the theft of credentials via the phishing link, clean modern 3d render, realistic materials, soft global illumination, plain background, no other text, soft cool gray background",
+  "mode": "v9",
+  "brand": "EASYBANK",
+  "scene_type": "screen",
+  "story": "這封釣魚信假冒 Easybank 名義，誘騙使用者點擊連結進行兩步驟驗證，試圖竊取銀行帳戶的登入資訊。",
+  "action": "login",
+  "annot": "/static/generated/annot_1281cbe74786.png",
+  "ocr": [
+   {
+    "brand_score": 1.0,
+    "extra_text": [],
+    "all_text": [
+     "EASYBANK"
+    ]
+   },
+   {
+    "brand_score": 0.769,
+    "extra_text": [],
+    "all_text": [
+     "EASY",
+     "SBANK"
+    ]
+   }
+  ],
+  "retry": null,
+  "source": "visual_brief",
+  "s": 35.9
+ },
+ {
+  "group": "Phishing-Pot",
+  "file": "sample-12859.eml",
+  "level": "高",
+  "headline": "假冒 UPS 能源補助詐騙",
+  "summary": "這是一封冒充 UPS 的釣魚郵件，利用「能源補助」作為誘餌，試圖騙取您的個人資料。郵件內容與寄件者資訊完全不符，請勿點擊任何連結。",
+  "image": "/static/generated/sd_b581cd672c14.png",
+  "card": "/static/generated/card_b581cd672c14.png",
+  "prompt": "A realistic brown cardboard shipping box labeled \"UPS\" sits on a wooden table, A silver fishhook is forcefully pulling a small, glowing digital identification card out of the box, symbolizing the theft of personal information, The scene is clean, sharp, and focused on the interaction between the parcel and the hook, a glowing fingerprint on a small glass panel caught on the fishing hook, clean modern 3d render, realistic materials, soft global illumination, plain background, no other text, warm sand beige background",
+  "mode": "v9",
+  "brand": "UPS",
+  "scene_type": "object",
+  "story": "這張圖描繪了冒充 UPS 的詐騙信件，利用能源補助的話術引誘用戶輸入個人資料，實際上卻是為了竊取敏感資訊。",
+  "action": "give_personal_info",
+  "annot": "/static/generated/annot_8c8d29b1dcea.png",
+  "ocr": [
+   {
+    "brand_score": 1.0,
+    "extra_text": [],
+    "all_text": [
+     "UPS",
+     "UPS"
+    ]
+   },
+   {
+    "brand_score": 1.0,
+    "extra_text": [],
+    "all_text": [
+     "UPS",
+     "UPS"
+    ]
+   }
+  ],
+  "retry": null,
+  "source": "visual_brief",
+  "s": 18.4
+ },
+ {
+  "group": "Phishing-Pot",
+  "file": "sample-12823.eml",
+  "level": "高",
+  "headline": "假冒法國電力公司 EDF 贈送電視詐騙",
+  "summary": "這是一封假冒法國電力公司（EDF）名義的釣魚郵件，謊稱贈送免費電視來誘騙您點擊連結。請勿點擊任何連結，這類郵件旨在竊取您的個人資料或安裝惡意軟體。",
+  "image": "/static/generated/sd_f39c49ac39da.png",
+  "card": "/static/generated/card_f39c49ac39da.png",
+  "prompt": "A sleek rendered -inch LED television sits on a wooden pedestal, with the brand name \"EDF\" printed on the frame, A silver fishhook hangs from above, snagging a glowing digital link icon floating in front of the screen, representing the deceptive offer of a free gift, clean modern 3d render, realistic materials, soft global illumination, plain background, no other text, soft lavender background",
+  "mode": "v9",
+  "brand": "EDF",
+  "scene_type": "object",
+  "story": "這張圖描繪了偽裝成 EDF 電力公司贈送 LG 電視的釣魚陷阱，用免費家電作為誘餌誘騙使用者點擊惡意連結。",
+  "action": "click_link",
+  "annot": "/static/generated/annot_fec4d0724f5a.png",
+  "ocr": [
+   {
+    "brand_score": 1.0,
+    "extra_text": [],
+    "all_text": [
+     "EDF",
+     "EDE"
+    ]
+   },
+   {
+    "brand_score": 1.0,
+    "extra_text": [],
+    "all_text": [
+     "EDF"
+    ]
+   }
+  ],
+  "retry": null,
+  "source": "visual_brief",
+  "s": 34.4
+ },
+ {
+  "group": "Phishing-Pot",
+  "file": "sample-12838.eml",
+  "level": "高",
+  "headline": "假冒交通監理站通知駕照吊銷",
+  "summary": "這是一封偽裝成政府單位的釣魚郵件，利用「駕照即將被吊銷」的恐慌感，誘騙您點擊連結並輸入個人資料。請勿點擊信中任何按鈕，這是一個竊取帳號資訊的陷阱。",
+  "image": "/static/generated/sd_2a04c33e7f6c.png",
+  "card": "/static/generated/card_2a04c33e7f6c.png",
+  "prompt": "A smartphone screen displays a solid color background with a large golden key icon in the center representing the login action, while a realistic physical driver license with the name \"DETRAN\" printed on it lies beside the phone, being snatched away by a sharp silver fishing hook, clean modern 3d render, realistic materials, soft global illumination, plain background, no other text, soft steel blue background",
+  "mode": "v9",
+  "brand": "DETRAN",
+  "scene_type": "screen",
+  "story": "這封釣魚郵件冒充交通監理單位，利用駕照即將吊銷的恐嚇訊息，誘騙駕駛點擊連結登入以竊取個資。",
+  "action": "login",
+  "annot": "/static/generated/annot_793162a94a53.png",
+  "ocr": [
+   {
+    "brand_score": 1.0,
+    "extra_text": [
+     "MER(13/",
+     "CAMNEROSNA",
+     "ESARLRO"
+    ],
+    "all_text": [
+     "MER(13/",
+     "DETR.AN",
+     "CAMNEROSNA",
+     "ESARLRO"
+    ]
+   },
+   {
+    "brand_score": 0.923,
+    "extra_text": [
+     "КУДАННИ"
+    ],
+    "all_text": [
+     "КУДАННИ",
+     "DETRAAN"
+    ]
+   }
+  ],
+  "retry": null,
+  "source": "visual_brief",
+  "s": 20.0
+ },
+ {
+  "group": "Phishing-Pot",
+  "file": "sample-12839.eml",
+  "level": "高",
+  "headline": "假冒 Vivo 電信帳單催繳詐騙",
+  "summary": "這是一封偽裝成 Vivo 電信的釣魚郵件，謊稱您的帳單逾期未繳，企圖誘騙您點擊連結進入假網站，進而竊取您的個人資料或信用卡資訊。",
+  "image": "/static/generated/sd_8d7fab229d44.png",
+  "card": "/static/generated/card_8d7fab229d44.png",
+  "prompt": "A realistic rendered paper invoice with the brand \"VIVO\" printed in bold at the top, A silver fishhook is forcefully piercing the paper, hooking and lifting a pile of gold coins representing the payment, set against a clean, neutral studio background, clean modern 3d render, realistic materials, soft global illumination, plain background, no other text, soft stone gray background",
+  "mode": "v9",
+  "brand": "VIVO",
+  "scene_type": "object",
+  "story": "這是一封假冒 VIVO 電信的催繳帳單，利用停話威脅誘騙受害者點擊連結繳款，實際上卻是為了騙取金錢。",
+  "action": "pay_fee",
+  "annot": "/static/generated/annot_8d1a2c02d062.png",
+  "ocr": [
+   {
+    "brand_score": 1.0,
+    "extra_text": [],
+    "all_text": [
+     "VIVO"
+    ]
+   },
+   {
+    "brand_score": 1.0,
+    "extra_text": [],
+    "all_text": [
+     "VIVO"
+    ]
+   }
+  ],
+  "retry": null,
+  "source": "visual_brief",
+  "s": 22.2
+ },
+ {
+  "group": "Phishing-Pot",
+  "file": "sample-12852.eml",
+  "level": "高",
+  "headline": "假冒 Lemon Casino 中獎通知詐騙",
+  "summary": "這是一封典型的釣魚郵件，利用「高額獎金」作為誘餌，試圖引誘您點擊連結。郵件內容充滿誇大不實的獲利承諾，目的是騙取您的個人資料或銀行帳號。",
+  "image": "/static/generated/sd_ae4f2a3d7056.png",
+  "card": "/static/generated/card_ae4f2a3d7056.png",
+  "prompt": "A luxurious golden casino chip with the brand name \"LEMON\" engraved on it sits on a velvet table, A sharp silver fishing hook is hooked into the chip, pulling it away, Next to it, a gift box overflows with shiny gold coins, representing the fake prize, a glowing blue chain link caught on the fishing hook, clean modern 3d render, realistic materials, soft global illumination, plain background, no other text, soft lavender background",
+  "mode": "v9",
+  "brand": "LEMON",
+  "scene_type": "object",
+  "story": "這張圖描繪了一枚印有「LEMON」的賭場籌碼被魚鉤釣起，象徵受害者被誘人的 3,000 歐元獎金與免費轉盤機會所吸引，最終落入釣魚陷阱。",
+  "action": "click_link",
+  "annot": "/static/generated/annot_458db10cef1a.png",
+  "ocr": [
+   {
+    "brand_score": 1.0,
+    "extra_text": [],
+    "all_text": [
+     "LEMON)"
+    ]
+   },
+   {
+    "brand_score": 1.0,
+    "extra_text": [
+     "TSL"
+    ],
+    "all_text": [
+     "LEMON",
+     "TSL"
+    ]
+   }
+  ],
+  "retry": null,
+  "source": "visual_brief",
+  "s": 22.9
+ },
+ {
+  "group": "Phishing-Pot",
+  "file": "sample-12809.eml",
+  "level": "高",
+  "headline": "假冒交友軟體誘騙點擊",
+  "summary": "這是一封典型的交友詐騙釣魚信。攻擊者利用「附近有女性想認識你」的誘餌，試圖引導你點擊連結，進而竊取個資或安裝惡意軟體。",
+  "image": "/static/generated/sd_7569e451202f.png",
+  "card": "/static/generated/card_7569e451202f.png",
+  "prompt": "a big shiny silver fishing hook on a fishing line pulling a plain blue credit card with only a gold chip and no numbers out of a vibrant pink heart shaped digital profile icon in the center, a smartphone with a blank glowing screen in the background, blank unlabeled objects, no text, clean modern 3d render, realistic materials, soft global illumination, plain background, soft warm gray background",
+  "mode": null,
+  "brand": null,
+  "scene_type": null,
+  "story": "這封信偽裝成有女性在附近想今晚見面的交友邀請，意圖引誘受害者點擊並竊取信用卡資訊。",
+  "action": "give_card",
+  "annot": "/static/generated/annot_d0e7822652fc.png",
+  "ocr": [
+   {
+    "brand_score": null,
+    "extra_text": [],
+    "all_text": []
+   },
+   {
+    "brand_score": null,
+    "extra_text": [],
+    "all_text": []
+   }
+  ],
+  "retry": null,
+  "source": "visual_brief",
+  "s": 27.8
+ },
+ {
+  "group": "Phishing-Pot",
+  "file": "sample-12864.eml",
+  "level": "高",
+  "headline": "假冒醫療奇蹟的釣魚詐騙",
+  "summary": "這是一封典型的醫療詐騙郵件，利用誇大的「居家療法」吸引病患點擊。郵件內容完全不可信，目的是誘騙您進入惡意網站以竊取個資或推銷無效產品。",
+  "image": "/static/generated/sd_7c1b47f6dd7b.png",
+  "card": "/static/generated/card_7c1b47f6dd7b.png",
+  "prompt": "a big shiny silver fishing hook on a fishing line pulling a glowing blue chain link out of a glowing glass jar of yellow medicinal ointment in the center, a white medical coat with a stethoscope draped over a chair in the background, blank unlabeled objects, no text, clean modern 3d render, realistic materials, soft global illumination, plain background, soft warm gray background",
+  "mode": null,
+  "brand": null,
+  "scene_type": null,
+  "story": "這封信利用好萊塢影星背書與30秒肺部重置儀式作為誘餌，意圖竊取使用者的個人資料。",
+  "action": "click_link",
+  "annot": "/static/generated/annot_5db34d7c61dc.png",
+  "ocr": [
+   {
+    "brand_score": null,
+    "extra_text": [],
+    "all_text": []
+   },
+   {
+    "brand_score": null,
+    "extra_text": [],
+    "all_text": []
+   }
+  ],
+  "retry": null,
+  "source": "visual_brief",
+  "s": 24.7
+ },
+ {
+  "group": "Phishing-Pot",
+  "file": "sample-12845.eml",
+  "level": "高",
+  "headline": "假冒企業名義的加密貨幣提領詐騙",
+  "summary": "這是一封偽裝成日本企業諮詢回覆的釣魚郵件，內容卻突兀地夾帶加密貨幣提領通知。攻擊者利用免費網頁平台誘騙您點擊連結，意圖竊取您的帳號資訊或錢包權限。",
+  "image": "/static/generated/sd_cb3fad5b104f.png",
+  "card": "/static/generated/card_cb3fad5b104f.png",
+  "prompt": "a big shiny silver fishing hook on a fishing line pulling a small open treasure chest full of gold coins out of a glowing digital display in the center, a professional blue and white corporate office folder in the background, blank unlabeled objects, no text, clean modern 3d render, realistic materials, soft global illumination, plain background, deep navy blue background",
+  "mode": null,
+  "brand": null,
+  "scene_type": null,
+  "story": "這封偽裝成アイケア企業回覆的信件，以高額加密貨幣餘額為誘餌，試圖透過連結竊取使用者的錢包私鑰。",
+  "action": "connect_wallet",
+  "annot": "/static/generated/annot_ecfec730ad0a.png",
+  "ocr": [
+   {
+    "brand_score": null,
+    "extra_text": [
+     "COCtEL"
+    ],
+    "all_text": [
+     "COCtEL"
+    ]
+   },
+   {
+    "brand_score": null,
+    "extra_text": [],
+    "all_text": []
+   }
+  ],
+  "retry": null,
+  "source": "visual_brief",
+  "s": 37.0
+ }
+]

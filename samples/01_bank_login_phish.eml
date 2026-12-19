@@ -1,0 +1,45 @@
+Received: from mass-mailer-77.xyz (unknown [185.220.101.45]) by mx.example.com
+ with ESMTP id 4Abc; Mon, 07 Dec 2026 09:12:35 +0800
+Authentication-Results: mx.example.com; spf=fail (sender IP is 185.220.101.45)
+ smtp.mailfrom=mass-mailer-77.xyz; dkim=fail (signature verification failed)
+ header.d=globaltrust-secure.top; dmarc=fail (p=NONE)
+ header.from=globaltrust-secure.top
+Return-Path: <bounce@mass-mailer-77.xyz>
+From: =?utf-8?b?5YWo55CD5L+h6KiX6YqA6KGMIOWuouacjeS4reW/gw==?=
+ <service@globaltrust-secure.top>
+To: user@example.com
+Reply-To: verify-team@mail-collector.xyz
+Subject: =?utf-8?b?44CQ6YeN6KaB6YCa55+l44CR5oKo55qE57ay6Lev6YqA6KGM5biz5oi2?=
+ =?utf-8?b?5bey6KKr5YeN57WQ77yM6KuL5pa8MjTlsI/mmYLlhaflrozmiJDpqZforYk=?=
+Date: Mon, 07 Dec 2026 09:12:33 +0800
+Message-ID: <01_bank_login_phish@demo.phishguard>
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============3058808984382033908=="
+
+--===============3058808984382033908==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: base64
+
+6Kaq5oSb55qE5a6i5oi25oKo5aW977yaCuezu+e1seWBtea4rOWIsOaCqOeahOW4s+aItuacieeV
+sOW4uOeZu+WFpe+8jOW4s+aItuW3suiiq+aaq+aZguWHjee1kOOAguiri+eri+WNs+m7nuaTiuS4
+i+aWuemAo+e1kOeZu+WFpempl+itieaCqOeahOW4s+aItu+8jOS4puabtOaWsOWvhueivOiIh+S/
+oeeUqOWNoeizh+aWme+8jOmAvuacn+W4s+aItuWwh+iiq+WBnOeUqOOAggpodHRwOi8vZ2xvYmFs
+dHJ1c3QtYmFuay5zZWN1cmUtdmVyaWZ5LnRvcC9sb2dpbgrlhajnkIPkv6HoqJfpioDooYwg5pWs
+5LiKCg==
+
+--===============3058808984382033908==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: base64
+MIME-Version: 1.0
+
+PHA+6Kaq5oSb55qE5a6i5oi25oKo5aW977yaPC9wPjxwPuezu+e1seWBtea4rOWIsOaCqOeahOW4
+s+aItuaciTxiPueVsOW4uOeZu+WFpTwvYj7vvIzluLPmiLblt7LooqvmmqvmmYLlh43ntZDjgILo
+q4s8YiBzdHlsZT0iY29sb3I6cmVkIj7nq4vljbM8L2I+6bue5pOK5LiL5pa56YCj57WQ55m75YWl
+6amX6K2J5oKo55qE5biz5oi277yM5Lim5pu05paw5a+G56K86IiH5L+h55So5Y2h6LOH5paZ77yM
+6YC+5pyf5biz5oi25bCH6KKr5YGc55So44CCPC9wPjxwPjxhIGhyZWY9Imh0dHA6Ly9nbG9iYWx0
+cnVzdC1iYW5rLnNlY3VyZS12ZXJpZnkudG9wL2xvZ2luP2lkPTg4MTIiPmh0dHBzOi8vd3d3Lmds
+b2JhbHRydXN0YmFuay5jb20udHcvdmVyaWZ5PC9hPjwvcD48cD7lhajnkIPkv6HoqJfpioDooYwg
+5pWs5LiKPC9wPgo=
+
+--===============3058808984382033908==--

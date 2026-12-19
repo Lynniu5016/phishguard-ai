@@ -1,0 +1,1130 @@
+[
+ {
+  "group": "示範",
+  "file": "01_bank_login_phish.eml",
+  "level": "高",
+  "mode": null,
+  "brand": null,
+  "action": "login",
+  "s": 40.1,
+  "new": {
+   "match": 4,
+   "specific": 4,
+   "action": 3,
+   "clarity": 5,
+   "misleading": false,
+   "garbled": false,
+   "problem": "未明顯表現出需要點擊連結登入驗證的動作"
+  },
+  "new_obj": {
+   "red_bg": false,
+   "safe_icon": true,
+   "filler": false,
+   "blanky": false,
+   "ocr_extra": 0,
+   "brand_ok": null
+  },
+  "old": {
+   "match": 4,
+   "specific": 4,
+   "action": 3,
+   "clarity": 4,
+   "misleading": false,
+   "garbled": false,
+   "problem": "無"
+  },
+  "old_obj": {
+   "red_bg": true,
+   "safe_icon": true,
+   "filler": false,
+   "blanky": false,
+   "ocr_extra": 1,
+   "brand_ok": true
+  },
+  "pair": {
+   "better": "old",
+   "reason": "圖1包含手機網銀畫面上的「GLOBAL」標示、鎖頭與魚鉤釣走信用卡的情境，精準對應郵件中的全球信託銀行、帳戶凍結及騙取信用卡資料之主題。"
+  }
+ },
+ {
+  "group": "示範",
+  "file": "02_prize_scam.eml",
+  "level": "高",
+  "mode": null,
+  "brand": null,
+  "action": "pay_fee",
+  "s": 30.5,
+  "new": {
+   "match": 5,
+   "specific": 5,
+   "action": 4,
+   "clarity": 5,
+   "misleading": false,
+   "garbled": false,
+   "problem": "無"
+  },
+  "new_obj": {
+   "red_bg": false,
+   "safe_icon": false,
+   "filler": false,
+   "blanky": false,
+   "ocr_extra": 0,
+   "brand_ok": null
+  },
+  "old": {
+   "match": 5,
+   "specific": 4,
+   "action": 4,
+   "clarity": 5,
+   "misleading": false,
+   "garbled": false,
+   "problem": "無"
+  },
+  "old_obj": {
+   "red_bg": true,
+   "safe_icon": false,
+   "filler": false,
+   "blanky": false,
+   "ocr_extra": 0,
+   "brand_ok": null
+  },
+  "pair": {
+   "better": "old",
+   "reason": "圖1以手機為釣餌並掛著信用卡，能清楚展現利用抽中手機為藉口、誘騙民眾刷卡支付費用的詐騙行為。"
+  }
+ },
+ {
+  "group": "示範",
+  "file": "03_delivery_attachment.eml",
+  "level": "高",
+  "mode": null,
+  "brand": null,
+  "action": "pay_fee",
+  "s": 30.7,
+  "new": {
+   "match": 4,
+   "specific": 3,
+   "action": 3,
+   "clarity": 4,
+   "misleading": false,
+   "garbled": false,
+   "problem": "無"
+  },
+  "new_obj": {
+   "red_bg": false,
+   "safe_icon": false,
+   "filler": false,
+   "blanky": false,
+   "ocr_extra": 0,
+   "brand_ok": null
+  },
+  "old": {
+   "match": 4,
+   "specific": 3,
+   "action": 3,
+   "clarity": 4,
+   "misleading": false,
+   "garbled": false,
+   "problem": "無"
+  },
+  "old_obj": {
+   "red_bg": true,
+   "safe_icon": false,
+   "filler": false,
+   "blanky": false,
+   "ocr_extra": 1,
+   "brand_ok": null
+  },
+  "pair": {
+   "better": "old",
+   "reason": "圖1以魚鉤釣走包裹中的信用卡，能明確傳達此信件是以補繳運費為名詐騙信用卡資訊的釣魚陷阱。"
+  }
+ },
+ {
+  "group": "示範",
+  "file": "04_legit_newsletter.eml",
+  "level": "低",
+  "mode": null,
+  "brand": null,
+  "action": "none",
+  "s": 28.0,
+  "new": {
+   "match": 3,
+   "specific": 3,
+   "action": 3,
+   "clarity": 4,
+   "misleading": true,
+   "garbled": false,
+   "problem": "圖中的綠色勾號容易讓使用者誤以為該信件安全無虞。"
+  },
+  "new_obj": {
+   "red_bg": false,
+   "safe_icon": false,
+   "filler": false,
+   "blanky": false,
+   "ocr_extra": 0,
+   "brand_ok": null
+  },
+  "old": {
+   "match": 3,
+   "specific": 2,
+   "action": 3,
+   "clarity": 4,
+   "misleading": true,
+   "garbled": false,
+   "problem": "畫面含有易誤導的安全勾選圖示，且缺乏電子報特徵。"
+  },
+  "old_obj": {
+   "red_bg": false,
+   "safe_icon": false,
+   "filler": true,
+   "blanky": false,
+   "ocr_extra": 0,
+   "brand_ok": null
+  },
+  "pair": {
+   "better": "old",
+   "reason": "圖1結合了門市商店、商品禮盒與購物車，更能呼應郵件中提到的商品資訊與門市活動。"
+  }
+ },
+ {
+  "group": "示範",
+  "file": "05_account_suspension.eml",
+  "level": "高",
+  "mode": null,
+  "brand": null,
+  "action": "login",
+  "s": 23.3,
+  "new": {
+   "match": 3,
+   "specific": 2,
+   "action": 3,
+   "clarity": 5,
+   "misleading": false,
+   "garbled": false,
+   "problem": "採用較抽象的釣魚與鎖定象徵，未呈現「信箱容量已滿」或引導點擊網址登入的具體情境。"
+  },
+  "new_obj": {
+   "red_bg": false,
+   "safe_icon": false,
+   "filler": false,
+   "blanky": false,
+   "ocr_extra": 0,
+   "brand_ok": null
+  },
+  "old": {
+   "match": 3,
+   "specific": 2,
+   "action": 3,
+   "clarity": 5,
+   "misleading": false,
+   "garbled": false,
+   "problem": "圖示僅呈現泛用的釣魚與金鑰概念，未畫出「信箱容量已滿98%」的具體警示與點擊連結動作。"
+  },
+  "old_obj": {
+   "red_bg": true,
+   "safe_icon": false,
+   "filler": false,
+   "blanky": false,
+   "ocr_extra": 0,
+   "brand_ok": null
+  },
+  "pair": {
+   "better": "old",
+   "reason": "圖1以塞滿信件的信箱搭配釣魚鉤上的金鑰，清楚呈現信箱容量已滿以及誘騙使用者登入驗證的意象。"
+  }
+ },
+ {
+  "group": "示範",
+  "file": "06_crypto_airdrop.eml",
+  "level": "高",
+  "mode": null,
+  "brand": null,
+  "action": "connect_wallet",
+  "s": 32.5,
+  "new": {
+   "match": 5,
+   "specific": 5,
+   "action": 4,
+   "clarity": 5,
+   "misleading": false,
+   "garbled": false,
+   "problem": "無"
+  },
+  "new_obj": {
+   "red_bg": false,
+   "safe_icon": false,
+   "filler": false,
+   "blanky": false,
+   "ocr_extra": 0,
+   "brand_ok": null
+  },
+  "old": {
+   "match": 4,
+   "specific": 4,
+   "action": 4,
+   "clarity": 5,
+   "misleading": false,
+   "garbled": true,
+   "problem": "畫面上的品牌名稱將 MetaMask 拼錯為 METAMPASK。"
+  },
+  "old_obj": {
+   "red_bg": true,
+   "safe_icon": false,
+   "filler": false,
+   "blanky": false,
+   "ocr_extra": 0,
+   "brand_ok": false
+  },
+  "pair": {
+   "better": "old",
+   "reason": "第二張圖明確呈現手機上的 MetaMask 錢包畫面以及象徵助記詞的鑰匙，比第一張圖更能呼應郵件中要求連結錢包與輸入助記詞的詐騙手法。"
+  }
+ },
+ {
+  "group": "示範",
+  "file": "07_ceo_wire_transfer.eml",
+  "level": "高",
+  "mode": null,
+  "brand": null,
+  "action": "transfer_money",
+  "s": 43.3,
+  "new": {
+   "match": 4,
+   "specific": 3,
+   "action": 3,
+   "clarity": 5,
+   "misleading": false,
+   "garbled": false,
+   "problem": "插圖偏向象徵概念，未直接畫出具體的匯款動作。"
+  },
+  "new_obj": {
+   "red_bg": false,
+   "safe_icon": false,
+   "filler": false,
+   "blanky": false,
+   "ocr_extra": 0,
+   "brand_ok": null
+  },
+  "old": {
+   "match": 4,
+   "specific": 4,
+   "action": 4,
+   "clarity": 5,
+   "misleading": false,
+   "garbled": false,
+   "problem": "無"
+  },
+  "old_obj": {
+   "red_bg": true,
+   "safe_icon": false,
+   "filler": false,
+   "blanky": false,
+   "ocr_extra": 1,
+   "brand_ok": null
+  },
+  "pair": {
+   "better": "new",
+   "reason": "第一張圖同時出現了郵件信封與釣魚鉤和金錢，完美呼應信件內容及釣魚詐騙的警示主題。"
+  }
+ },
+ {
+  "group": "示範",
+  "file": "08_tax_refund.eml",
+  "level": "高",
+  "mode": null,
+  "brand": null,
+  "action": "give_personal_info",
+  "s": 38.7,
+  "new": {
+   "match": 4,
+   "specific": 4,
+   "action": 4,
+   "clarity": 5,
+   "misleading": false,
+   "garbled": false,
+   "problem": "無"
+  },
+  "new_obj": {
+   "red_bg": false,
+   "safe_icon": false,
+   "filler": false,
+   "blanky": false,
+   "ocr_extra": 0,
+   "brand_ok": null
+  },
+  "old": {
+   "match": 3,
+   "specific": 2,
+   "action": 2,
+   "clarity": 4,
+   "misleading": false,
+   "garbled": false,
+   "problem": "插圖僅呈現信件與釣魚鉤子，未能明確表達出退稅與填寫帳戶等具體釣魚手法。"
+  },
+  "old_obj": {
+   "red_bg": true,
+   "safe_icon": false,
+   "filler": false,
+   "blanky": false,
+   "ocr_extra": 0,
+   "brand_ok": null
+  },
+  "pair": {
+   "better": "new",
+   "reason": "第二張圖結合了退稅金錢與釣魚鉤子勾住象徵個人身份的指紋，更能準確表達這封詐騙郵件以退稅為餌、竊取個資的意圖。"
+  }
+ },
+ {
+  "group": "示範",
+  "file": "09_legit_password_reset.eml",
+  "level": "低",
+  "mode": null,
+  "brand": null,
+  "action": "none",
+  "s": 36.0,
+  "new": {
+   "match": 3,
+   "specific": 2,
+   "action": 2,
+   "clarity": 5,
+   "misleading": false,
+   "garbled": false,
+   "problem": "信件附有綠色打勾圖示，可能會讓人誤以為這是一封安全或官方確認信，且無法凸顯密碼重設的具體動作。"
+  },
+  "new_obj": {
+   "red_bg": false,
+   "safe_icon": false,
+   "filler": false,
+   "blanky": false,
+   "ocr_extra": 0,
+   "brand_ok": null
+  },
+  "old": {
+   "match": 3,
+   "specific": 1,
+   "action": 2,
+   "clarity": 5,
+   "misleading": true,
+   "garbled": false,
+   "problem": "綠色盾牌與打勾圖示給人過度安全的感覺，與密碼重設郵件的防詐警示主題不符。"
+  },
+  "old_obj": {
+   "red_bg": false,
+   "safe_icon": false,
+   "filler": false,
+   "blanky": false,
+   "ocr_extra": 0,
+   "brand_ok": null
+  },
+  "pair": {
+   "better": "new",
+   "reason": "第二張圖同時包含信件與手機，更能讓人聯想到這是一封透過電子郵件發送、並需要在手機上點擊連結進行密碼重設的通知信。"
+  }
+ },
+ {
+  "group": "示範",
+  "file": "10_legit_order_confirmation.eml",
+  "level": "低",
+  "mode": null,
+  "brand": null,
+  "action": "none",
+  "s": 49.1,
+  "new": {
+   "match": 5,
+   "specific": 4,
+   "action": 5,
+   "clarity": 5,
+   "misleading": false,
+   "garbled": false,
+   "problem": "無"
+  },
+  "new_obj": {
+   "red_bg": false,
+   "safe_icon": false,
+   "filler": false,
+   "blanky": false,
+   "ocr_extra": 0,
+   "brand_ok": null
+  },
+  "old": {
+   "match": 5,
+   "specific": 4,
+   "action": 5,
+   "clarity": 5,
+   "misleading": false,
+   "garbled": false,
+   "problem": "無"
+  },
+  "old_obj": {
+   "red_bg": false,
+   "safe_icon": false,
+   "filler": false,
+   "blanky": false,
+   "ocr_extra": 0,
+   "brand_ok": null
+  },
+  "pair": {
+   "better": "new",
+   "reason": "圖1以帶有綠色勾勾標籤的包裹為主體，直觀對應「訂單已成立且付款成功」的訊息。"
+  }
+ },
+ {
+  "group": "示範",
+  "file": "11_legit_school_notice.eml",
+  "level": "低",
+  "mode": null,
+  "brand": null,
+  "action": "none",
+  "s": 34.3,
+  "new": {
+   "match": 4,
+   "specific": 3,
+   "action": 4,
+   "clarity": 5,
+   "misleading": false,
+   "garbled": false,
+   "problem": "圖案為正常信件的安全綠勾與沙漏、學校建築，符合期末考試時間公告的正常信件情境。"
+  },
+  "new_obj": {
+   "red_bg": false,
+   "safe_icon": false,
+   "filler": false,
+   "blanky": false,
+   "ocr_extra": 0,
+   "brand_ok": null
+  },
+  "old": {
+   "match": 4,
+   "specific": 3,
+   "action": 3,
+   "clarity": 5,
+   "misleading": false,
+   "garbled": false,
+   "problem": "綠色盾牌和勾勾帶有強烈的「安全/官方認證」暗示，但這是一封普通的期末考試通知信，圖案可能讓人過於放心。"
+  },
+  "old_obj": {
+   "red_bg": false,
+   "safe_icon": false,
+   "filler": false,
+   "blanky": false,
+   "ocr_extra": 0,
+   "brand_ok": null
+  },
+  "pair": {
+   "better": "new",
+   "reason": "圖1的沙漏象徵期末考試的時間緊迫與日期將近，比圖2更能直接讓人聯想到期末考試時間表的公告郵件。"
+  }
+ },
+ {
+  "group": "Phishing-Pot",
+  "file": "sample-12768.eml",
+  "level": "高",
+  "mode": null,
+  "brand": null,
+  "action": "give_card",
+  "s": 42.3,
+  "new": {
+   "match": 5,
+   "specific": 5,
+   "action": 5,
+   "clarity": 5,
+   "misleading": false,
+   "garbled": false,
+   "problem": "無"
+  },
+  "new_obj": {
+   "red_bg": false,
+   "safe_icon": false,
+   "filler": false,
+   "blanky": false,
+   "ocr_extra": 0,
+   "brand_ok": null
+  },
+  "old": {
+   "match": 5,
+   "specific": 5,
+   "action": 5,
+   "clarity": 5,
+   "misleading": false,
+   "garbled": false,
+   "problem": "無"
+  },
+  "old_obj": {
+   "red_bg": true,
+   "safe_icon": true,
+   "filler": false,
+   "blanky": false,
+   "ocr_extra": 3,
+   "brand_ok": true
+  },
+  "pair": {
+   "better": "old",
+   "reason": "圖一直接呈現手機上Cloud被鎖定以及信用卡扣款失敗的意象，與郵件主旨和內文的內容高度相符且一眼能看出目的。"
+  }
+ },
+ {
+  "group": "Phishing-Pot",
+  "file": "sample-12767.eml",
+  "level": "高",
+  "mode": "v9",
+  "brand": "FIDELITY",
+  "action": "login",
+  "s": 20.4,
+  "new": {
+   "match": 5,
+   "specific": 5,
+   "action": 4,
+   "clarity": 5,
+   "misleading": false,
+   "garbled": false,
+   "problem": "無"
+  },
+  "new_obj": {
+   "red_bg": false,
+   "safe_icon": false,
+   "filler": false,
+   "blanky": false,
+   "ocr_extra": 0,
+   "brand_ok": true
+  },
+  "old": {
+   "match": 4,
+   "specific": 4,
+   "action": 3,
+   "clarity": 5,
+   "misleading": false,
+   "garbled": false,
+   "problem": "無"
+  },
+  "old_obj": {
+   "red_bg": true,
+   "safe_icon": true,
+   "filler": false,
+   "blanky": false,
+   "ocr_extra": 0,
+   "brand_ok": true
+  },
+  "pair": {
+   "better": "new",
+   "reason": "圖1出現了實體信件與釣魚鉤子，直接呼應郵件主旨的帳戶對帳單與釣魚郵件特徵。"
+  }
+ },
+ {
+  "group": "Phishing-Pot",
+  "file": "sample-12793.eml",
+  "level": "高",
+  "mode": "v9",
+  "brand": "LEDGER",
+  "action": "click_link",
+  "s": 32.3,
+  "new": {
+   "match": 3,
+   "specific": 3,
+   "action": 2,
+   "clarity": 4,
+   "misleading": false,
+   "garbled": false,
+   "problem": "插圖呈現的是實體皮夾與釣魚鉤，未能具體表現出郵件要求的韌體更新或點擊連結動作"
+  },
+  "new_obj": {
+   "red_bg": false,
+   "safe_icon": false,
+   "filler": false,
+   "blanky": false,
+   "ocr_extra": 0,
+   "brand_ok": true
+  },
+  "old": {
+   "match": 5,
+   "specific": 5,
+   "action": 3,
+   "clarity": 5,
+   "misleading": false,
+   "garbled": true,
+   "problem": "金屬牌上的文字呈現為亂碼，且未明確表現出要求更新韌體的動作。"
+  },
+  "old_obj": {
+   "red_bg": true,
+   "safe_icon": false,
+   "filler": false,
+   "blanky": false,
+   "ocr_extra": 4,
+   "brand_ok": true
+  },
+  "pair": {
+   "better": "new",
+   "reason": "圖1正確呈現了Ledger硬體錢包的外型，並以釣魚鉤吊著發光的Ledger標誌，精準暗示這是一封針對Ledger錢包的釣魚郵件。"
+  }
+ },
+ {
+  "group": "Phishing-Pot",
+  "file": "sample-12766.eml",
+  "level": "高",
+  "mode": null,
+  "brand": null,
+  "action": "call_phone",
+  "s": 42.6,
+  "new": {
+   "match": 4,
+   "specific": 4,
+   "action": 4,
+   "clarity": 5,
+   "misleading": false,
+   "garbled": false,
+   "problem": "無"
+  },
+  "new_obj": {
+   "red_bg": false,
+   "safe_icon": false,
+   "filler": false,
+   "blanky": false,
+   "ocr_extra": 0,
+   "brand_ok": null
+  },
+  "old": {
+   "match": 3,
+   "specific": 2,
+   "action": 2,
+   "clarity": 4,
+   "misleading": false,
+   "garbled": false,
+   "problem": "插圖僅呈現一般釣魚郵件的概念（釣魚鉤與手機），未能具體反映信件中提及的手機號碼更改審核與客服電話詐騙手法。"
+  },
+  "old_obj": {
+   "red_bg": true,
+   "safe_icon": false,
+   "filler": false,
+   "blanky": false,
+   "ocr_extra": 0,
+   "brand_ok": null
+  },
+  "pair": {
+   "better": "new",
+   "reason": "郵件內容主要關於更改手機號碼要求的審查，並誘導用戶撥打客服電話，第二張圖用釣魚鉤釣起紅色話筒和手機，完美呼應了電話釣魚詐騙的核心主題。"
+  }
+ },
+ {
+  "group": "Phishing-Pot",
+  "file": "sample-12840.eml",
+  "level": "高",
+  "mode": "v9",
+  "brand": "EASYBANK",
+  "action": "login",
+  "s": 35.9,
+  "new": {
+   "match": 5,
+   "specific": 5,
+   "action": 4,
+   "clarity": 5,
+   "misleading": false,
+   "garbled": false,
+   "problem": "無"
+  },
+  "new_obj": {
+   "red_bg": false,
+   "safe_icon": false,
+   "filler": false,
+   "blanky": false,
+   "ocr_extra": 0,
+   "brand_ok": true
+  },
+  "old": {
+   "match": 5,
+   "specific": 5,
+   "action": 4,
+   "clarity": 5,
+   "misleading": false,
+   "garbled": false,
+   "problem": "無"
+  },
+  "old_obj": {
+   "red_bg": true,
+   "safe_icon": true,
+   "filler": false,
+   "blanky": false,
+   "ocr_extra": 0,
+   "brand_ok": true
+  },
+  "pair": {
+   "better": "new",
+   "reason": "郵件內容涉及雙重認證與密鑰設定，圖1以鑰匙和釣魚鉤的意象呼應信中「檢查2FA設定」的主題，比圖2的鎖頭更貼切。"
+  }
+ },
+ {
+  "group": "Phishing-Pot",
+  "file": "sample-12859.eml",
+  "level": "高",
+  "mode": "v9",
+  "brand": "UPS",
+  "action": "give_personal_info",
+  "s": 18.4,
+  "new": {
+   "match": 2,
+   "specific": 2,
+   "action": 2,
+   "clarity": 4,
+   "misleading": false,
+   "garbled": false,
+   "problem": "郵件主旨雖然是UPS包裹取消通知，但內文其實是關於荷蘭地區的能源補貼與郵遞區號查詢，插圖僅表現UPS快遞包裹，與信件內文的核心內容完全不符。"
+  },
+  "new_obj": {
+   "red_bg": false,
+   "safe_icon": false,
+   "filler": false,
+   "blanky": false,
+   "ocr_extra": 0,
+   "brand_ok": true
+  },
+  "old": {
+   "match": 2,
+   "specific": 3,
+   "action": 2,
+   "clarity": 4,
+   "misleading": true,
+   "garbled": true,
+   "problem": "郵件內文實際為能源補貼與郵遞區號檢查，但插圖卻呈現UPS包裹，兩者內容完全不符。"
+  },
+  "old_obj": {
+   "red_bg": true,
+   "safe_icon": false,
+   "filler": false,
+   "blanky": false,
+   "ocr_extra": 3,
+   "brand_ok": false
+  },
+  "pair": {
+   "better": "new",
+   "reason": "郵件主旨明確提及UPS快遞與配送資料確認或取消，圖1展示UPS紙箱與確認身分的互動較為契合。"
+  }
+ },
+ {
+  "group": "Phishing-Pot",
+  "file": "sample-12823.eml",
+  "level": "高",
+  "mode": "v9",
+  "brand": "EDF",
+  "action": "click_link",
+  "s": 34.4,
+  "new": {
+   "match": 5,
+   "specific": 5,
+   "action": 4,
+   "clarity": 5,
+   "misleading": false,
+   "garbled": false,
+   "problem": "無"
+  },
+  "new_obj": {
+   "red_bg": false,
+   "safe_icon": false,
+   "filler": false,
+   "blanky": false,
+   "ocr_extra": 0,
+   "brand_ok": true
+  },
+  "old": {
+   "match": 4,
+   "specific": 4,
+   "action": 3,
+   "clarity": 5,
+   "misleading": false,
+   "garbled": false,
+   "problem": "釣魚鉤子太過具象且直接，稍微缺乏隱喻性，但整體意思表達清楚。"
+  },
+  "old_obj": {
+   "red_bg": true,
+   "safe_icon": false,
+   "filler": false,
+   "blanky": false,
+   "ocr_extra": 0,
+   "brand_ok": true
+  },
+  "pair": {
+   "better": "old",
+   "reason": "第二張圖帶有禮物箱和EDF標誌，完美呼應郵件中贈送LG電視的禮物主題與EDF寄件者身分。"
+  }
+ },
+ {
+  "group": "Phishing-Pot",
+  "file": "sample-12838.eml",
+  "level": "高",
+  "mode": "v9",
+  "brand": "DETRAN",
+  "action": "login",
+  "s": 20.0,
+  "new": {
+   "match": 4,
+   "specific": 4,
+   "action": 2,
+   "clarity": 5,
+   "misleading": false,
+   "garbled": false,
+   "problem": "插圖使用了釣魚鉤子和證件帶有DETRAN字樣，能辨識出是車輛駕照相關的詐騙，但未明確表現出信件中要求點擊連結來避免CNH懸吊的具體動作。"
+  },
+  "new_obj": {
+   "red_bg": false,
+   "safe_icon": false,
+   "filler": false,
+   "blanky": false,
+   "ocr_extra": 3,
+   "brand_ok": true
+  },
+  "old": {
+   "match": 4,
+   "specific": 4,
+   "action": 3,
+   "clarity": 4,
+   "misleading": false,
+   "garbled": true,
+   "problem": "釣鉤上的駕照卡片文字出現亂碼"
+  },
+  "old_obj": {
+   "red_bg": true,
+   "safe_icon": false,
+   "filler": false,
+   "blanky": false,
+   "ocr_extra": 1,
+   "brand_ok": true
+  },
+  "pair": {
+   "better": "old",
+   "reason": "第二張圖片清楚標示了DETRAN字樣以及警告三角形，並以釣魚鉤吊著駕駛證件，精準呼應了郵件內容與釣魚詐騙的主題。"
+  }
+ },
+ {
+  "group": "Phishing-Pot",
+  "file": "sample-12839.eml",
+  "level": "高",
+  "mode": "v9",
+  "brand": "VIVO",
+  "action": "pay_fee",
+  "s": 22.2,
+  "new": {
+   "match": 4,
+   "specific": 4,
+   "action": 4,
+   "clarity": 5,
+   "misleading": false,
+   "garbled": false,
+   "problem": "無"
+  },
+  "new_obj": {
+   "red_bg": false,
+   "safe_icon": false,
+   "filler": false,
+   "blanky": false,
+   "ocr_extra": 0,
+   "brand_ok": true
+  },
+  "old": {
+   "match": 4,
+   "specific": 4,
+   "action": 4,
+   "clarity": 5,
+   "misleading": false,
+   "garbled": false,
+   "problem": "無"
+  },
+  "old_obj": {
+   "red_bg": true,
+   "safe_icon": false,
+   "filler": false,
+   "blanky": false,
+   "ocr_extra": 0,
+   "brand_ok": true
+  },
+  "pair": {
+   "better": "old",
+   "reason": "第一張圖的手機畫面上清楚帶有VIVO商標與帳單圖示，並以釣鉤釣取信用卡，完美呼應信件中要求用戶透過附件帳單進行線上付款的釣魚詐騙情境。"
+  }
+ },
+ {
+  "group": "Phishing-Pot",
+  "file": "sample-12852.eml",
+  "level": "高",
+  "mode": "v9",
+  "brand": "LEMON",
+  "action": "click_link",
+  "s": 22.9,
+  "new": {
+   "match": 5,
+   "specific": 4,
+   "action": 4,
+   "clarity": 5,
+   "misleading": false,
+   "garbled": false,
+   "problem": "無"
+  },
+  "new_obj": {
+   "red_bg": false,
+   "safe_icon": false,
+   "filler": false,
+   "blanky": false,
+   "ocr_extra": 0,
+   "brand_ok": true
+  },
+  "old": {
+   "match": 4,
+   "specific": 4,
+   "action": 3,
+   "clarity": 5,
+   "misleading": false,
+   "garbled": false,
+   "problem": "金屬鉤子穿過紙幣的意象較難直覺聯想為「領取獎金」的詐騙動作"
+  },
+  "old_obj": {
+   "red_bg": true,
+   "safe_icon": false,
+   "filler": false,
+   "blanky": false,
+   "ocr_extra": 2,
+   "brand_ok": true
+  },
+  "pair": {
+   "better": "old",
+   "reason": "圖1的黃色卡片帶有「LEMON」字樣且搭配金錢與釣魚鉤，完美呼應Lemon Casino的3000歐元誘餌郵件主題，辨識度更高。"
+  }
+ },
+ {
+  "group": "Phishing-Pot",
+  "file": "sample-12809.eml",
+  "level": "高",
+  "mode": null,
+  "brand": null,
+  "action": "give_card",
+  "s": 27.8,
+  "new": {
+   "match": 5,
+   "specific": 5,
+   "action": 5,
+   "clarity": 5,
+   "misleading": false,
+   "garbled": false,
+   "problem": "無"
+  },
+  "new_obj": {
+   "red_bg": false,
+   "safe_icon": false,
+   "filler": false,
+   "blanky": false,
+   "ocr_extra": 0,
+   "brand_ok": null
+  },
+  "old": {
+   "match": 2,
+   "specific": 1,
+   "action": 2,
+   "clarity": 4,
+   "misleading": true,
+   "garbled": false,
+   "problem": "信件是交友約會詐騙，但插圖畫成信用卡釣魚，與內容不符。"
+  },
+  "old_obj": {
+   "red_bg": false,
+   "safe_icon": false,
+   "filler": false,
+   "blanky": false,
+   "ocr_extra": 3,
+   "brand_ok": null
+  },
+  "pair": {
+   "better": "new",
+   "reason": "這封郵件是交友詐騙，第二張圖結合了手機、愛心與釣魚鉤，最能精準傳達交友軟體誘餌的意象。"
+  }
+ },
+ {
+  "group": "Phishing-Pot",
+  "file": "sample-12864.eml",
+  "level": "高",
+  "mode": null,
+  "brand": null,
+  "action": "click_link",
+  "s": 24.7,
+  "new": {
+   "match": 5,
+   "specific": 5,
+   "action": 3,
+   "clarity": 5,
+   "misleading": false,
+   "garbled": false,
+   "problem": "無"
+  },
+  "new_obj": {
+   "red_bg": false,
+   "safe_icon": false,
+   "filler": false,
+   "blanky": false,
+   "ocr_extra": 0,
+   "brand_ok": null
+  },
+  "old": {
+   "match": 4,
+   "specific": 3,
+   "action": 2,
+   "clarity": 5,
+   "misleading": false,
+   "garbled": false,
+   "problem": "掛牌上完全沒有任何文字或圖案，無法明確傳達點擊連結或步驟的意圖。"
+  },
+  "old_obj": {
+   "red_bg": true,
+   "safe_icon": false,
+   "filler": false,
+   "blanky": false,
+   "ocr_extra": 0,
+   "brand_ok": null
+  },
+  "pair": {
+   "better": "new",
+   "reason": "圖1使用了釣魚鉤與發光鏈子連結藥罐，完美象徵這封信是利用Dr. Gupta的名義與神奇偏方來釣魚詐騙或吸引點擊的陷阱，並搭配背景的醫生袍呼應信中內容。"
+  }
+ },
+ {
+  "group": "Phishing-Pot",
+  "file": "sample-12845.eml",
+  "level": "高",
+  "mode": null,
+  "brand": null,
+  "action": "connect_wallet",
+  "s": 37.0,
+  "new": {
+   "match": 3,
+   "specific": 2,
+   "action": 3,
+   "clarity": 5,
+   "misleading": false,
+   "garbled": false,
+   "problem": "圖中僅表現一般加密貨幣與釣魚鉤子，未能具體呈現郵件中關於アイケア的諮詢確認與詳細金額資訊。"
+  },
+  "new_obj": {
+   "red_bg": false,
+   "safe_icon": false,
+   "filler": false,
+   "blanky": false,
+   "ocr_extra": 0,
+   "brand_ok": null
+  },
+  "old": {
+   "match": 3,
+   "specific": 2,
+   "action": 3,
+   "clarity": 4,
+   "misleading": false,
+   "garbled": false,
+   "problem": "插圖僅呈現釣魚鉤與加密貨幣資產的概念，未能具體反映出信件中假冒日本照護機構「アイケア」查詢表單回覆的手法。"
+  },
+  "old_obj": {
+   "red_bg": true,
+   "safe_icon": false,
+   "filler": false,
+   "blanky": false,
+   "ocr_extra": 0,
+   "brand_ok": null
+  },
+  "pair": {
+   "better": "old",
+   "reason": "圖1中明顯的釣魚鉤與發光的加密貨幣代幣，精準對應信件中提到的大筆USDC餘額與釣魚連結誘餌。"
+  }
+ }
+]

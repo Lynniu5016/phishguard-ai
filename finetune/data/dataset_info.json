@@ -1,0 +1,10 @@
+{
+  "phishguard_sft": {
+    "file_name": "phishguard_sft.json",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  }
+}

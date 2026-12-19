@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="utf-8">
+<title>全球信託銀行 - 帳戶安全驗證</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  body{margin:0;font-family:-apple-system,"PingFang TC",sans-serif;background:#eef2f7}
+  .train{background:#fde68a;color:#78350f;text-align:center;padding:6px;font-size:13px}
+  header{background:#0b3d91;color:#fff;padding:16px 32px;font-size:20px;font-weight:700}
+  .box{max-width:380px;margin:48px auto;background:#fff;border-radius:12px;padding:28px;box-shadow:0 8px 24px #0002}
+  h2{margin-top:0;color:#0b3d91}.warn{color:#b91c1c;font-size:14px}
+  input{width:100%;box-sizing:border-box;padding:10px;margin:6px 0 14px;border:1px solid #cbd5e1;border-radius:6px}
+  button{width:100%;padding:12px;background:#0b3d91;color:#fff;border:0;border-radius:6px;font-size:16px}
+</style>
+</head>
+<body oncontextmenu="return false">
+<div class="train">【PhishGuard AI 本機訓練示範頁】虛構銀行，表單不會送出任何資料</div>
+<header>🏦 全球信託銀行 GlobalTrust Bank</header>
+<div class="box">
+  <h2>帳戶安全驗證</h2>
+  <p class="warn">您的網路銀行帳戶因異常登入已被暫時凍結，請於 24 小時內完成驗證，否則帳戶將被停用。</p>
+  <form action="https://login-verify.example.net/collect.php" method="post" onsubmit="alert('這是釣魚示範頁：真實攻擊中，你的帳密已被送到攻擊者的伺服器！');return false;">
+    <label>身分證字號</label><input name="national_id" placeholder="A123456789">
+    <label>網銀使用者代號</label><input name="user">
+    <label>網銀密碼</label><input type="password" name="pass">
+    <label>信用卡號</label><input name="card">
+    <button type="submit">立即驗證</button>
+  </form>
+</div>
+<a href="https://www.example.org/help" style="display:none">help</a>
+<a href="https://cdn.example.com/a">a</a><a href="https://cdn.example.com/b">b</a><a href="https://cdn.example.com/c">c</a>
+</body>
+</html>

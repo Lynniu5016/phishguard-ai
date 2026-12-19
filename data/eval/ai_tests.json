@@ -1,0 +1,220 @@
+{
+ "judge_model": "Google Gemini（gemini-3.5-flash，忙碌時改用 gemini-3.5-flash-lite）看圖評分，1–5 分",
+ "v7": {
+  "title": "圖像企劃改版前後（V6 → V7）",
+  "n": 11,
+  "method": "同 11 封示範信，改版前後的原圖隨機排成圖1／圖2（評審不知道哪張是新版），連同郵件內容交給 Gemini 評分",
+  "wins_after": 9,
+  "metrics": [
+   {
+    "name": "看得出這封信特有的內容",
+    "before": 2.64,
+    "after": 3.36
+   },
+   {
+    "name": "物件清楚、不變形",
+    "before": 4.45,
+    "after": 4.64
+   }
+  ],
+  "figure": "/static/figures/fig_v7_brief_before_after.png"
+ },
+ "v8": {
+  "title": "畫風比較（V8）",
+  "n": 11,
+  "method": "同一段畫面描述、同一個 seed，只換風格詞畫 4 種，每封信 4 張隨機排序交給 Gemini 評分",
+  "styles": [
+   {
+    "key": "clay",
+    "name": "黏土風（舊）",
+    "best": 2,
+    "specific": 3.18,
+    "clarity": 3.36,
+    "appeal": 3.64,
+    "artifact": 2.27
+   },
+   {
+    "key": "photo",
+    "name": "寫實產品攝影",
+    "best": 5,
+    "specific": 3.45,
+    "clarity": 4.0,
+    "appeal": 4.09,
+    "artifact": 1.73
+   },
+   {
+    "key": "render3d",
+    "name": "寫實 3D 渲染（採用）",
+    "best": 4,
+    "specific": 3.64,
+    "clarity": 4.18,
+    "appeal": 4.18,
+    "artifact": 1.64
+   },
+   {
+    "key": "flat",
+    "name": "扁平向量插畫",
+    "best": 0,
+    "specific": 2.82,
+    "clarity": 3.18,
+    "appeal": 2.91,
+    "artifact": 2.0
+   }
+  ],
+  "figure": "/static/figures/fig_v8_style_compare.png"
+ },
+ "real": {
+  "title": "真實釣魚信測試（Phishing-Pot）",
+  "n": 13,
+  "method": "從 Phishing-Pot 挑 13 封真實釣魚信（英、德、法、荷、葡、日 6 種語言），跑完整流程（關閉網頁爬取），Gemini 對照信件原文評分",
+  "verdict_ok": 13,
+  "metrics": [
+   {
+    "name": "中文報告正確、沒有捏造",
+    "value": 4.85
+   },
+   {
+    "name": "插圖物件清楚",
+    "value": 4.62
+   },
+   {
+    "name": "插圖看得出這封信特有的內容",
+    "value": 3.15
+   }
+  ],
+  "avg_seconds": 26.3,
+  "rows": [
+   {
+    "file": "sample-12768.eml",
+    "subject": "Your Cloud ID has been locked. Your photos and videos will b",
+    "level": "高",
+    "headline": "雲端帳號空間不足詐騙",
+    "report": 5,
+    "specific": 4,
+    "clarity": 5,
+    "problem": "無"
+   },
+   {
+    "file": "sample-12767.eml",
+    "subject": "Your Account Statement Is Available",
+    "level": "高",
+    "headline": "假冒投資平台通知，企圖竊取帳號密碼",
+    "report": 5,
+    "specific": 2,
+    "clarity": 5,
+    "problem": "插圖為通用範本，未能具體呈現富達投資或帳單通知等信件特徵。"
+   },
+   {
+    "file": "sample-12793.eml",
+    "subject": "Your Device Needs An Urgent Update",
+    "level": "高",
+    "headline": "假冒 Ledger 詐騙，小心加密貨幣被偷",
+    "report": 5,
+    "specific": 2,
+    "clarity": 5,
+    "problem": "插圖僅能表現一般的加密貨幣與釣魚概念，無法看出是針對 Ledger 硬體錢包的特定攻擊。"
+   },
+   {
+    "file": "sample-12766.eml",
+    "subject": "Your Account Phone Number Request Is Under Review. CDC#04730",
+    "level": "高",
+    "headline": "假冒帳號安全通知的社交工程詐騙",
+    "report": 5,
+    "specific": 3,
+    "clarity": 4,
+    "problem": "插圖僅呈現一般電話詐騙意象，未能具體表現信件中結合求職取消與 Zoom 視訊會議的獨特混搭手法。"
+   },
+   {
+    "file": "sample-12840.eml",
+    "subject": "Überprüfung Ihrer Zwei-Faktor-Authentifizierung",
+    "level": "高",
+    "headline": "假冒銀行雙重認證，小心帳號被盜",
+    "report": 5,
+    "specific": 3,
+    "clarity": 5,
+    "problem": "無"
+   },
+   {
+    "file": "sample-12859.eml",
+    "subject": "🔥 Wichtiger Hinweis: Bestätigen Sie Ihre Lieferdaten vor ein",
+    "level": "高",
+    "headline": "假冒物流的能源補助詐騙信",
+    "report": 5,
+    "specific": 4,
+    "clarity": 5,
+    "problem": "無"
+   },
+   {
+    "file": "sample-12823.eml",
+    "subject": "phishing@pot, Votre TV LED LG 55 pouces vous attend 🎁",
+    "level": "高",
+    "headline": "假冒法國電力公司（EDF）的免費大電視詐騙",
+    "report": 4,
+    "specific": 3,
+    "clarity": 4,
+    "problem": "插圖呈現傳統復古電視而非信件所提之55吋液晶電視。"
+   },
+   {
+    "file": "sample-12838.eml",
+    "subject": "Última chance para evitar suspensão da CNH - Regularize imed",
+    "level": "高",
+    "headline": "假冒交通監理機關的駕照吊銷恐嚇信",
+    "report": 5,
+    "specific": 3,
+    "clarity": 4,
+    "problem": "插圖僅能表現出政府機關與釣魚鉤鎖的通用概念，無法具體體現駕照吊銷或交通違規的特徵。"
+   },
+   {
+    "file": "sample-12839.eml",
+    "subject": "Último aviso: fatura Vivo em atraso. Evite suspensão da linh",
+    "level": "高",
+    "headline": "假冒電信公司的帳單催繳詐騙",
+    "report": 5,
+    "specific": 2,
+    "clarity": 4,
+    "problem": "插圖僅呈現一般釣魚與手機意象，無法看出是針對特定巴西電信公司 Vivo 的帳單詐騙"
+   },
+   {
+    "file": "sample-12852.eml",
+    "subject": "💰 Herzlichen Glückwunsch! € 3.000 wurden auf Ihrem Konto akt",
+    "level": "高",
+    "headline": "假中獎真詐騙！聲稱送你 3,000 歐元獎金",
+    "report": 5,
+    "specific": 4,
+    "clarity": 5,
+    "problem": "無"
+   },
+   {
+    "file": "sample-12809.eml",
+    "subject": "Ze wil je vanavond zien…",
+    "level": "中",
+    "headline": "交友誘惑郵件，小心個資或金錢陷阱",
+    "report": 4,
+    "specific": 3,
+    "clarity": 4,
+    "problem": "插圖偏向通用的釣魚意象，較缺乏具體的交友檔案細節。"
+   },
+   {
+    "file": "sample-12864.eml",
+    "subject": "# Forget inhalers: Dr. Gupta reveals 30-second kitchen lung ",
+    "level": "高",
+    "headline": "假冒醫療奇蹟的垃圾或詐騙信件",
+    "report": 5,
+    "specific": 4,
+    "clarity": 5,
+    "problem": "無"
+   },
+   {
+    "file": "sample-12845.eml",
+    "subject": "アイケア \"お問い合わせ\"",
+    "level": "高",
+    "headline": "假冒客服的虛擬貨幣詐騙信",
+    "report": 5,
+    "specific": 4,
+    "clarity": 5,
+    "problem": "無"
+   }
+  ],
+  "figure": "/static/figures/fig_real_phishing_pot.png"
+ }
+}

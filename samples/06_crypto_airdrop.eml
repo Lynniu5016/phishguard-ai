@@ -1,0 +1,16 @@
+Authentication-Results: mx.example.com; spf=none
+ smtp.mailfrom=wallet-claim-bonus.click; dkim=none; dmarc=none
+Return-Path: <airdrop@wallet-claim-bonus.click>
+From: "Wallet Rewards" <airdrop@wallet-claim-bonus.click>
+To: user@example.com
+Subject: =?utf-8?b?5oKo5pyJIDIsNTAwIFVTRFQg56m65oqV5bCa5pyq6aCY5Y+W?=
+Date: Mon, 07 Dec 2026 09:12:33 +0800
+Message-ID: <06_crypto_airdrop@demo.phishguard>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: base64
+MIME-Version: 1.0
+
+5oGt5Zac77yB5oKo55qE6Yyi5YyF5Zyw5Z2A56ym5ZCI5pys5pyf56m65oqV6LOH5qC877yM5Y+v
+6aCY5Y+WIDIsNTAwIFVTRFTjgILoq4vpgKPntZAgTWV0YU1hc2sg6Yyi5YyF5Lim6Ly45YWl5Yqp
+6KiY6Kme5a6M5oiQ6amX6K2J77yaCmh0dHBzOi8vd2FsbGV0LWNsYWltLWJvbnVzLmNsaWNrL2Nv
+bm5lY3QKNzIg5bCP5pmC5YWn5pyq6aCY5Y+W5bCH6Ieq5YuV5aSx5pWI44CCCg==

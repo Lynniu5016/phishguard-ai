@@ -1,0 +1,20 @@
+# 金鑰與本機設定（絕對不能上傳）
+.env
+.claude/
+
+# 虛擬環境、Python、模型（太大，照 README 安裝會自動下載）
+.venv/
+.venv-flux/
+.python/
+models/
+
+# 執行時產生的資料（分析紀錄可能含個資；Phishing-Pot 真實釣魚信不重新散布）
+data/*
+!data/eval/
+app/static/generated/*
+!app/static/generated/.gitkeep
+
+# 其他
+__pycache__/
+.pytest_cache/
+.DS_Store

@@ -1,0 +1,7 @@
+# 圖像生成（選用，較大）：Stable Diffusion via Diffusers
+torch>=2.1
+diffusers>=0.27
+transformers>=4.38
+accelerate>=0.27
+safetensors>=0.4
+pillow>=10.0
