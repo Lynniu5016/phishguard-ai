@@ -166,7 +166,10 @@ function render(d, opts = {}) {
   $("#findings").innerHTML = (rep.key_findings || []).map((f) => `<li><span class="sev ${esc(f.severity)}">${{ high: "高", medium: "中", low: "低" }[f.severity] || "?"}</span><div><b>${esc(f.title)}</b>${esc(f.explanation)}</div></li>`).join("") || "<li>未發現明顯可疑跡象</li>";
   $("#recs").innerHTML = (rep.recommendations || []).map((r) => `<li>${esc(r)}</li>`).join("");
   $("#tip").textContent = rep.education_tip;
-  $("#llmMeta").textContent = `報告生成：${rep.llm_provider}${rep.llm_error ? "（錯誤：" + rep.llm_error + "）" : ""}｜耗時 ${d.timings.total ?? d.timings.total_text}s（解析 ${d.timings.parse}s・情資/爬蟲 ${d.timings.intel_and_crawl}s・LLM ${d.timings.llm}s・圖像 ${d.timings.image !== undefined ? d.timings.image + "s" : "生成中"}）`;
+  const tm = d.timings || {};
+  const parts = [["解析", tm.parse], ["情資/爬蟲", tm.intel_and_crawl], ["LLM", tm.llm]].filter(([, v]) => v !== undefined).map(([k, v]) => `${k} ${v}s`);
+  parts.push(`圖像 ${tm.image !== undefined ? tm.image + "s" : "生成中"}`);
+  $("#llmMeta").textContent = `報告生成：${rep.llm_provider}${rep.llm_error ? "（錯誤：" + rep.llm_error + "）" : ""}｜耗時 ${tm.total ?? tm.total_text}s（${parts.join("・")}）`;
 
   lastResult = d;
   $("#helpBox").classList.toggle("hidden", rep.risk_level === "低");

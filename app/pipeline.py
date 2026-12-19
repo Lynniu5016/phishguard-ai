@@ -131,6 +131,7 @@ async def analyze(*, raw_email: Optional[bytes] = None, url: Optional[str] = Non
         _BACKGROUND.add(task)
         task.add_done_callback(_BACKGROUND.discard)
         return ev
+    ev["timings"] = timings      # 先放進去，圖像階段再補上 brief／image／total
     await _image_phase(ev, prelim, generate_image, t0, False)
     if save:
         _save_history(ev)
