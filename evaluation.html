@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PhishGuard AI｜批次評估結果</title>
+<link rel="stylesheet" href="style.css?v=apple9">
+<style>.demo-banner{background:#f5f1e8;color:#5b5040;font-size:13px;line-height:1.6;text-align:center;padding:10px 16px;border-bottom:1px solid #e7dfcf}.demo-banner a{color:#7a5c2e;text-decoration:underline}</style></head>
+<body>
+<nav class="globalnav"><div class="gn-inner"><a class="gn-brand" href="index.html">PhishGuard AI</a><div class="gn-links"><a href="index.html">分析</a><a href="evaluation.html" class="active">批次評估</a></div></div></nav><div class="demo-banner">展示版：只能查看預先分析好的範例（樣本庫示範信、簡訊範例按鈕）。要分析自己的訊息，請用 <a href="https://colab.research.google.com/github/Lynniu5016/phishguard-ai/blob/main/notebooks/PhishGuard_AI_Colab.ipynb" target="_blank" rel="noopener">Colab 版</a>或照 <a href="https://github.com/Lynniu5016/phishguard-ai" target="_blank" rel="noopener">GitHub</a> 的說明在自己電腦執行。</div>
+<header class="hero">
+  <p class="eyebrow">批次評估</p>
+  <h1>用數字說話。</h1>
+  <p class="hero-sub" id="evalSub">載入中…</p>
+</header>
+<main>
+  <section class="metric-row" id="metrics"></section>
+  <div class="grid eval-grid">
+    <section class="panel"><h2>判定分布</h2><div id="levels"></div><h2>攻擊手法分布（釣魚信）</h2><div id="attacks"></div></section>
+    <section class="panel"><h2>最常見的可疑跡象</h2><div id="indicators"></div></section>
+  </div>
+  <section class="panel" id="llmPanel" hidden><h2>LLM 抽樣評估</h2><div id="llm"></div></section>
+  <section class="panel" id="aiPanel" hidden>
+    <h2>圖文生成品質測試</h2>
+    <p class="meta" id="aiJudge"></p>
+    <div id="aiReal"></div>
+    <div id="aiV7"></div>
+    <div id="aiV8"></div>
+  </section>
+  <section class="panel"><h2>漏判與誤報（誠實列出）</h2><div id="misses"></div></section>
+  <section class="panel">
+    <h2>逐封結果 <small class="meta">點欄位可篩選</small></h2>
+    <div class="filter-row">
+      <select id="fGroup"><option value="">全部來源</option><option>示範樣本</option><option>Phishing-Pot</option></select>
+      <select id="fLabel"><option value="">全部標籤</option><option value="phishing">釣魚信</option><option value="legit">正常信</option></select>
+      <select id="fOk"><option value="">全部結果</option><option value="ok">判斷正確</option><option value="bad">判斷錯誤</option></select>
+    </div>
+    <table class="ind-table" id="rows"></table>
+  </section>
+</main>
+<script src="demo-shim.js"></script>
+<script>
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const bars = (obj, total, cls = "") => Object.entries(obj).map(([k, v]) =>
+  `<div class="bar-row"><span class="bar-label">${esc(k)}</span><span class="bar ${cls}"><i style="width:${(100 * v / total).toFixed(1)}%"></i></span><b>${v}</b></div>`).join("");
+let DATA;
+function correct(r) { return (r.label === "phishing") === !!r.flagged; }
+function renderRows() {
+  const g = $("#fGroup").value, l = $("#fLabel").value, ok = $("#fOk").value;
+  const rows = DATA.rows.filter((r) => !r.error && (!g || r.group === g) && (!l || r.label === l)
+    && (!ok || (ok === "ok") === correct(r)));
+  $("#rows").innerHTML = "<tr><th>檔案</th><th>來源</th><th>標籤</th><th>判定</th><th>分數</th><th>攻擊手法</th><th>主旨</th><th>結果</th></tr>" +
+    rows.map((r) => `<tr><td>${esc(r.file)}</td><td>${esc(r.group)}</td><td>${r.label === "legit" ? "正常" : "釣魚"}</td>
+      <td><span class="lvl ${esc(r.level)}">${esc(r.level)}</span></td><td>${r.score}</td><td>${esc(r.attack)}</td>
+      <td>${esc(r.subject)}</td><td>${correct(r) ? "✅" : "❌"}</td></tr>`).join("");
+}
+(async () => {
+  const res = await fetch("/api/evaluation");
+  DATA = await res.json();
+  if (!res.ok) { $("#evalSub").textContent = DATA.error; return; }
+  const m = DATA.metrics;
+  $("#evalSub").textContent = `評估時間 ${DATA.created_at}｜Phishing-Pot 真實釣魚信 ${m.phishing - DATA.demo_phishing} 封＋示範釣魚信 ${DATA.demo_phishing} 封＋示範正常信 ${m.legit} 封｜規則引擎、RDAP ${DATA.settings.rdap ? "開" : "關"}`;
+  const card = (t, v, sub, cls = "") => `<div class="metric ${cls}"><small>${t}</small><b>${v}</b><span>${sub}</span></div>`;
+  $("#metrics").innerHTML = card("釣魚信偵測率", m.detection_rate + "%", `${m.tp} / ${m.tp + m.fn} 封判為中、高風險`, "good")
+    + card("正常信誤報率", m.false_positive_rate + "%", `${m.fp} / ${m.fp + m.tn} 封被誤判`, m.fp ? "bad" : "good")
+    + card("準確率", m.accuracy + "%", `共 ${m.total} 封`)
+    + card("平均風險分數", `${m.avg_score_phishing} / ${m.avg_score_legit}`, "釣魚信 / 正常信")
+    + card("平均分析時間", m.avg_seconds + " 秒", "每封（規則引擎）");
+  const lv = (g) => ["高", "中", "低"].reduce((o, k) => (o[`${g === "phishing" ? "釣魚信" : "正常信"}・${k}`] = (m.levels[g] || {})[k] || 0, o), {});
+  $("#levels").innerHTML = bars(lv("phishing"), m.phishing, "red") + bars(lv("legit"), Math.max(1, m.legit), "green");
+  $("#attacks").innerHTML = bars(m.attacks, m.phishing);
+  $("#indicators").innerHTML = bars(Object.fromEntries(m.top_indicators), m.phishing, "amber");
+  if (DATA.llm) {
+    const L = DATA.llm; $("#llmPanel").hidden = false;
+    $("#llm").innerHTML = `<p>模型：<b>${esc(L.provider)} / ${esc(L.model)}</b>，抽樣 ${L.n} 封｜JSON 結構正確 <b>${L.json_ok}/${L.n}</b>｜與規則引擎判定一致 <b>${L.agree}/${L.json_ok}</b>｜平均 ${L.avg_latency} 秒、${L.avg_tokens ?? "-"} tokens</p>`
+      + `<table class="ind-table"><tr><th>檔案</th><th>規則</th><th>LLM</th><th>LLM 標題</th></tr>${L.rows.map((r) =>
+        `<tr><td>${esc(r.file)}</td><td>${esc(r.rule_level)}</td><td>${esc(r.llm_level || "")}</td><td>${esc(r.headline || r.error || "")}</td></tr>`).join("")}</table>`;
+  }
+  if (DATA.ai_tests) {
+    const A = DATA.ai_tests; $("#aiPanel").hidden = false;
+    $("#aiJudge").textContent = `評審：${A.judge_model}。評審也是 AI、樣本數不大，數字作為參考。`;
+    const fig = (u) => `<a href="${u}" target="_blank"><img class="eval-fig" src="${u}" alt="對照圖"></a>`;
+    const R = A.real;
+    $("#aiReal").innerHTML = `<h3>${esc(R.title)}</h3><p class="meta">${esc(R.method)}</p>
+      <div class="metric-row">${`<div class="metric good"><small>風險等級合理</small><b>${R.verdict_ok}/${R.n}</b><span>真實釣魚信</span></div>`}
+      ${R.metrics.map((m) => `<div class="metric"><small>${esc(m.name)}</small><b>${m.value}</b><span>滿分 5</span></div>`).join("")}
+      <div class="metric"><small>平均耗時</small><b>${R.avg_seconds} 秒</b><span>報告＋圖卡</span></div></div>
+      <table class="ind-table"><tr><th>樣本</th><th>主旨</th><th>系統標題</th><th>報告</th><th>圖具體</th><th>圖清楚</th><th>評審意見</th></tr>${R.rows.map((r) =>
+        `<tr><td>${esc(r.file.replace("sample-", "").replace(".eml", ""))}</td><td>${esc(r.subject)}</td><td>${esc(r.headline)}</td><td>${r.report}</td><td>${r.specific}</td><td>${r.clarity}</td><td><small>${esc(r.problem)}</small></td></tr>`).join("")}</table>${fig(R.figure)}`;
+    const V = A.v7;
+    $("#aiV7").innerHTML = `<h3>${esc(V.title)}</h3><p class="meta">${esc(V.method)}</p>
+      <p>改版後勝出 <b>${V.wins_after}/${V.n}</b> 封｜` + V.metrics.map((m) => `${esc(m.name)} <b>${m.before} → ${m.after}</b>`).join("｜") + `</p>${fig(V.figure)}`;
+    const S8 = A.v8;
+    $("#aiV8").innerHTML = `<h3>${esc(S8.title)}</h3><p class="meta">${esc(S8.method)}</p>
+      <table class="ind-table"><tr><th>畫風</th><th>最佳次數</th><th>具體</th><th>清楚</th><th>質感</th><th>瑕疵（低＝好）</th></tr>${S8.styles.map((x) =>
+        `<tr><td>${esc(x.name)}</td><td>${x.best}/${S8.n}</td><td>${x.specific}</td><td>${x.clarity}</td><td>${x.appeal}</td><td>${x.artifact}</td></tr>`).join("")}</table>${fig(S8.figure)}`;
+  }
+  const miss = DATA.rows.filter((r) => !r.error && !correct(r));
+  $("#misses").innerHTML = miss.length ? "<ul>" + miss.map((r) => `<li><b>${r.label === "phishing" ? "漏判" : "誤報"}</b> ${esc(r.file)}（${esc(r.level)} ${r.score} 分）${esc(r.subject)}<br><small class="meta">偵測到：${esc(r.indicators.join("、") || "無")}</small></li>`).join("") + "</ul>" : "<p>無</p>";
+  ["#fGroup", "#fLabel", "#fOk"].forEach((s) => $(s).addEventListener("change", renderRows));
+  renderRows();
+})();
+</script>
+</body>
+</html>

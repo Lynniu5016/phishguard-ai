@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PhishGuard AI</title>
+<link rel="stylesheet" href="style.css?v=apple9">
+<style>.demo-banner{background:#f5f1e8;color:#5b5040;font-size:13px;line-height:1.6;text-align:center;padding:10px 16px;border-bottom:1px solid #e7dfcf}.demo-banner a{color:#7a5c2e;text-decoration:underline}</style></head>
+<body>
+<nav class="globalnav"><div class="gn-inner"><a class="gn-brand" href="index.html">PhishGuard AI</a><div class="gn-links"><a href="index.html" class="active">分析</a><a href="evaluation.html">批次評估</a></div></div></nav><div class="demo-banner">展示版：只能查看預先分析好的範例（樣本庫示範信、簡訊範例按鈕）。要分析自己的訊息，請用 <a href="https://colab.research.google.com/github/Lynniu5016/phishguard-ai/blob/main/notebooks/PhishGuard_AI_Colab.ipynb" target="_blank" rel="noopener">Colab 版</a>或照 <a href="https://github.com/Lynniu5016/phishguard-ai" target="_blank" rel="noopener">GitHub</a> 的說明在自己電腦執行。</div>
+<header class="hero">
+  <p class="eyebrow">PhishGuard AI</p>
+  <h1>看穿每一則詐騙訊息。</h1>
+  <p class="hero-sub">郵件、簡訊、LINE、網址都能查。把 SPF、仿冒網域、網頁行為與威脅情報，變成每個人都看得懂的白話警示與圖卡。</p>
+  <div id="status" class="status-bar"></div>
+</header>
+
+<main>
+  <!-- 流程指示 -->
+  <ol class="flow" id="flow">
+    <li data-step="1"><b>1. 輸入端</b><span>可疑郵件、簡訊／LINE 或網址</span></li>
+    <li data-step="2"><b>2. 特徵解析與文字生成</b><span>SPF/DKIM/DMARC・DOM・VirusTotal・LLM</span></li>
+    <li data-step="3"><b>3. 圖像生成與視覺化</b><span>LLM 畫面描述 → FLUX／Stable Diffusion</span></li>
+    <li data-step="4"><b>4. 輸出呈現</b><span>文字報告 + 視覺警示圖卡</span></li>
+  </ol>
+
+  <section class="panel input-panel">
+    <div class="tabs">
+      <button class="tab active" data-tab="eml">上傳郵件 (.eml)</button>
+      <button class="tab" data-tab="msg">簡訊／LINE 訊息</button>
+      <button class="tab" data-tab="raw">貼上郵件原始碼</button>
+      <button class="tab" data-tab="url">檢查網址</button>
+      <button class="tab" data-tab="sample">樣本庫</button>
+    </div>
+
+    <div class="tab-body" data-body="eml">
+      <label class="drop" id="drop">
+        <input type="file" id="emlFile" accept=".eml,message/rfc822,.txt" hidden>
+        <div class="drop-icon"></div>
+        <div id="dropText">拖曳 .eml 檔到這裡，或點擊選擇檔案</div>
+        <small>Gmail：開啟郵件 → ⋮ → 下載郵件；Outlook：另存新檔 .eml</small>
+      </label>
+    </div>
+    <div class="tab-body hidden" data-body="msg">
+      <textarea id="msgText" rows="6" placeholder="把可疑的簡訊、LINE、Messenger 訊息整段貼上（含網址、電話）"></textarea>
+      <div class="msg-row">
+        <input id="msgSender" type="text" placeholder="來源（選填）：例如 簡訊 0912-xxx-xxx、LINE「客服專員」">
+      </div>
+      <div class="chips" id="msgExamples">
+        <span class="meta">試試範例：</span>
+        <button type="button" class="chip" data-ex="etag">eTag 欠費</button>
+        <button type="button" class="chip" data-ex="atm">解除分期</button>
+        <button type="button" class="chip" data-ex="invest">投資群組</button>
+        <button type="button" class="chip" data-ex="post">郵局包裹</button>
+        <button type="button" class="chip" data-ex="ok">正常訊息</button>
+      </div>
+    </div>
+    <div class="tab-body hidden" data-body="raw">
+      <textarea id="rawEmail" rows="9" placeholder="貼上完整郵件原始碼（含標頭）。Gmail：⋮ → 顯示原始郵件"></textarea>
+    </div>
+    <div class="tab-body hidden" data-body="url">
+      <div class="url-row">
+        <input id="urlInput" type="text" placeholder="輸入可疑網址，例如 http://secure-login.example-bank.top/verify">
+      </div>
+      <small class="hint">想看 Playwright 動態解析？試試本機訓練頁：<a href="#" id="demoUrl">http://127.0.0.1:8000/demo/fake-login</a></small>
+    </div>
+    <div class="tab-body hidden" data-body="sample">
+      <div id="sampleList" class="sample-list">載入中…</div>
+    </div>
+
+    <p class="privacy" id="privacyNote">隱私提醒：分析時，郵件或訊息內容會送到雲端語言模型產生白話報告。使用免費方案時，服務商可能用這些內容改進產品，
+      請避免上傳含有個資、密碼或公司機密的內容（分析紀錄可隨時按「清除紀錄」刪除）；圖片在這台電腦上生成，不會上傳。</p>
+    <div class="options">
+      <label><input type="checkbox" id="optCrawl" checked> 動態爬取網頁 (Playwright)</label>
+      <label><input type="checkbox" id="optImage" checked> 生成警示圖卡</label>
+      <button id="analyzeBtn" class="primary">開始分析</button>
+    </div>
+  </section>
+
+  <section id="progress" class="panel hidden">
+    <div class="spinner"></div>
+    <div id="progressText">分析中…</div>
+  </section>
+
+  <section id="result" class="hidden">
+    <div id="verdict" class="verdict"></div>
+
+    <div class="grid">
+      <div class="col-main">
+        <div class="panel card-panel annot-panel" id="annotPanel">
+          <h2>可疑處標註 <small class="meta">程式直接標出，內容 100% 來自原文；點圖可放大</small></h2>
+          <div id="annotBox" class="card-box"></div>
+          <div class="card-actions"><a id="annotDownload" class="btn" download>下載標註圖</a></div>
+        </div>
+        <div class="panel">
+          <h2>風險分析報告</h2>
+          <p id="summary" class="summary"></p>
+          <h3>攻擊手法</h3>
+          <p id="technique"></p>
+          <h3>關鍵跡象（白話解釋）</h3>
+          <ul id="findings" class="findings"></ul>
+          <h3>建議你現在這樣做</h3>
+          <ol id="recs" class="recs"></ol>
+          <div class="tip" id="tip"></div>
+          <div class="actions-row no-print">
+            <button type="button" class="ghost" id="copyFamily">複製提醒，傳給家人</button>
+            <button type="button" class="ghost" id="printReport">列印／存成 PDF</button>
+            <span class="meta" id="copyDone"></span>
+          </div>
+          <div class="help-box hidden" id="helpBox">
+            <h3>如果已經點了連結、付了錢或給了資料</h3>
+            <ul>
+              <li><b>撥打 165 反詐騙專線</b>（免付費），或到 <a href="https://165.npa.gov.tw" target="_blank" rel="noopener">165 全民防騙網</a> 檢舉這則訊息或網址。</li>
+              <li><b>給了卡號或網銀帳密</b>：立刻打給發卡銀行（卡片背面的電話）停卡、改密碼。</li>
+              <li><b>給了帳號密碼</b>：馬上改密碼，並開啟兩步驟驗證；其他網站用同一組密碼也要一起改。</li>
+              <li><b>下載或打開了附件</b>：拔掉網路，用防毒軟體完整掃描；公司電腦請通知 IT 部門。</li>
+              <li>不要刪掉原始訊息，報案時是證據。Gmail 可在信件右上角 ⋮ 選「檢舉網路詐騙」。</li>
+            </ul>
+          </div>
+          <div class="meta" id="llmMeta"></div>
+        </div>
+
+        <div class="panel">
+          <h2>技術證據</h2>
+          <div id="authBadges" class="auth-badges"></div>
+          <details open><summary>規則引擎指標（<span id="indCount"></span>）</summary><table class="ind-table" id="indTable"></table></details>
+          <details><summary>郵件標頭與內容</summary><div id="emailInfo"></div></details>
+          <details><summary>網頁 DOM 特徵（Playwright）</summary><div id="domInfo"></div></details>
+          <details><summary>威脅情報（VirusTotal / RDAP）</summary><div id="intelInfo"></div></details>
+          <details><summary>原始 JSON</summary><pre id="rawJson"></pre></details>
+        </div>
+      </div>
+
+      <div class="col-side">
+        <div class="panel card-panel">
+          <h2>視覺警示圖卡</h2>
+          <div id="cardBox" class="card-box"></div>
+          <div class="card-actions"><a id="cardDownload" class="btn" download>下載圖卡</a></div>
+          <details><summary>圖像生成 Prompt</summary>
+            <div class="prompt-box"><b>Prompt</b><p id="imgPrompt"></p><b>Negative</b><p id="imgNeg"></p><small id="imgGen"></small></div>
+          </details>
+        </div>
+        <div class="panel" id="shotPanel">
+          <h2>可疑網頁截圖</h2>
+          <img id="shot" alt="screenshot" class="shot">
+        </div>
+      </div>
+    </div>
+
+    <div class="panel" id="tracePanel">
+      <h2>AI 生成紀錄 <small class="meta">（證明報告與圖卡由哪個模型、用什麼 Prompt 產生）</small></h2>
+      <div class="trace-grid">
+        <div>
+          <h3>文字生成（LLM）</h3>
+          <table class="kv-table" id="llmTraceTable"></table>
+          <details><summary>System Prompt（角色與規則）</summary><pre id="llmSys" class="trace-pre"></pre></details>
+          <details><summary>User Prompt（送給模型的證據）</summary><pre id="llmUser" class="trace-pre"></pre></details>
+          <details open><summary>模型原始輸出</summary><pre id="llmRaw" class="trace-pre"></pre></details>
+        </div>
+        <div>
+          <h3>圖像生成（FLUX／Stable Diffusion）</h3>
+          <table class="kv-table" id="imgTraceTable"></table>
+          <div class="thumbs" id="imgThumbs"></div>
+          <div id="imgBrief"></div>
+          <div id="imgCands"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel" id="historyPanel">
+    <div class="hist-head"><h2>分析紀錄</h2><button type="button" class="ghost small" id="clearHistory">清除紀錄</button></div>
+    <div id="history" class="history"></div>
+  </section>
+</main>
+
+<footer>
+  <div class="ft-inner"><span>一般使用者也能輕鬆理解</span><span>快速辨識釣魚詐騙</span><span>強化資安意識教育</span><span>提升整體資安防護力</span></div>
+  <p class="ft-note">PhishGuard AI・課程專題作品。分析結果僅供參考，請透過官方管道再次確認。</p>
+</footer>
+<script src="demo-shim.js"></script>
+<script src="app.js?v=apple9"></script>
+</body>
+</html>
