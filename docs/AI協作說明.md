@@ -75,7 +75,9 @@
 2. **寄件驗證**（`auth_checks.py`）：SPF＝寄件伺服器是否被授權、DKIM＝信件數位簽章、DMARC＝寄件人網域是否被冒用。優先讀收件伺服器的驗證結果，沒有才自己查 DNS。
 3. **規則引擎**（`app/reasoning/risk_scorer.py`）：每條可疑跡象依嚴重度加分（高 18、中 9、低 4），60 分以上高風險、30 分以上中風險；再依關鍵字判斷攻擊類型。
 4. **LLM 報告**（`llm_reporter.py`、`prompts.py`）：把整理好的證據＋System Prompt 送給 Gemini（太忙時自動改用備援模型），要求依 JSON 格式輸出白話報告與畫面描述；失敗時退回規則模板。
-5. **圖像生成**（`app/visual/`）：LLM 針對這封信寫「不含文字的視覺比喻」英文場景 → 程式清理（刪掉文字標籤、帶字物件、品牌與人物，釣魚信補上魚鉤）→ FLUX.2 klein 4B 在 Apple GPU 上畫 2 張 640px 圖（每張約 6.5 秒）→ CLIP 挑較符合描述的一張 → Pillow 疊上中文警語合成圖卡。沒有 FLUX 時改用 SDXL-Turbo＋固定的誘餌模板。
+5. **圖像生成**（`app/visual/`）：Gemini 先為這則訊息寫「圖像企劃」（`visual_brief.py`）；信裡寫出冒充的品牌時，把品牌名畫在物件上（V9）→ 程式清理 prompt（釣魚信補上魚鉤）→ **Z-Image Turbo**（4-bit）在 Apple GPU 上畫 1 張 640px 圖（每張約 18.5 秒）→ Pillow 疊上中文警語合成圖卡。沒有 Apple 晶片時（例如 Colab）改用 SDXL-Turbo（畫 4 張用 CLIP 挑）。2026/12/17 起這是附屬功能。
+5-1. **可疑處標註**（`annotate.py`）：程式直接把訊息排成畫面，把驗證失敗的網域、話術、可疑連結、危險附件標色編號，內容 100% 來自原文，不經 AI 繪圖。
+5-2. **簡訊／LINE 與其他檢查**（`pipeline.py`、`lookalike.py`、`ocr.py`）：自動辨識貼上的是郵件還是簡訊；比對 70 個常被冒充的官方網域找仿冒；讀取圖片裡的 QR Code；偵測偽裝副檔名的附件。
 6. **評估**（`scripts/evaluate.py`）：100 封 Phishing-Pot 真實釣魚信＋13 封示範信，計算偵測率、誤報率，列出漏判。
 
 ---
